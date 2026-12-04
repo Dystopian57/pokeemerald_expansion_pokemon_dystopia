@@ -600,100 +600,90 @@ PastBrendan::
 	setobjectxy 39, 16, 6
 # 388 "data/maps/PastLittlerootTown/scripts.pory"
 	waitse
-# 392 "data/maps/PastLittlerootTown/scripts.pory"
-	playse SE_M_EXPLOSION
-# 393 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8004, 2
+# 390 "data/maps/PastLittlerootTown/scripts.pory"
+	playse SE_ORB
 # 394 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8005, 6
+	setvar VAR_0x8004, 2
 # 395 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8006, 4
+	setvar VAR_0x8005, 6
 # 396 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8007, 4
+	setvar VAR_0x8006, 4
 # 397 "data/maps/PastLittlerootTown/scripts.pory"
-	special ShakeCamera
+	setvar VAR_0x8007, 4
 # 398 "data/maps/PastLittlerootTown/scripts.pory"
-	waitse
-# 399 "data/maps/PastLittlerootTown/scripts.pory"
-	fadescreenswapbuffers FADE_TO_WHITE
+	special ShakeCamera
 # 400 "data/maps/PastLittlerootTown/scripts.pory"
-	playse SE_M_SELF_DESTRUCT
-# 401 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8004, 2
+	fadescreenswapbuffers FADE_TO_WHITE
 # 402 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8005, 6
-# 403 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8006, 4
-# 404 "data/maps/PastLittlerootTown/scripts.pory"
-	setvar VAR_0x8007, 4
-# 405 "data/maps/PastLittlerootTown/scripts.pory"
-	special ShakeCamera
-# 406 "data/maps/PastLittlerootTown/scripts.pory"
-	waitse
-# 407 "data/maps/PastLittlerootTown/scripts.pory"
-	playse SE_M_SELF_DESTRUCT
-# 408 "data/maps/PastLittlerootTown/scripts.pory"
 	setvar VAR_0x8004, 2
-# 409 "data/maps/PastLittlerootTown/scripts.pory"
+# 403 "data/maps/PastLittlerootTown/scripts.pory"
 	setvar VAR_0x8005, 6
-# 410 "data/maps/PastLittlerootTown/scripts.pory"
+# 404 "data/maps/PastLittlerootTown/scripts.pory"
 	setvar VAR_0x8006, 4
-# 411 "data/maps/PastLittlerootTown/scripts.pory"
+# 405 "data/maps/PastLittlerootTown/scripts.pory"
 	setvar VAR_0x8007, 4
-# 412 "data/maps/PastLittlerootTown/scripts.pory"
+# 406 "data/maps/PastLittlerootTown/scripts.pory"
 	special ShakeCamera
+# 409 "data/maps/PastLittlerootTown/scripts.pory"
+	setvar VAR_0x8004, 2
+# 410 "data/maps/PastLittlerootTown/scripts.pory"
+	setvar VAR_0x8005, 6
+# 411 "data/maps/PastLittlerootTown/scripts.pory"
+	setvar VAR_0x8006, 4
+# 412 "data/maps/PastLittlerootTown/scripts.pory"
+	setvar VAR_0x8007, 4
 # 413 "data/maps/PastLittlerootTown/scripts.pory"
-	waitse
-# 416 "data/maps/PastLittlerootTown/scripts.pory"
-	applymovement 11, PastBrendan_Movement_0
+	special ShakeCamera
 # 417 "data/maps/PastLittlerootTown/scripts.pory"
-	waitmovement 11
+	applymovement 11, PastBrendan_Movement_0
 # 418 "data/maps/PastLittlerootTown/scripts.pory"
-	removeobject 11
+	waitmovement 11
 # 419 "data/maps/PastLittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PastRivalTrauma_Movement_0
+	removeobject 11
 # 420 "data/maps/PastLittlerootTown/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	applymovement OBJ_EVENT_ID_PLAYER, PastRivalTrauma_Movement_0
 # 421 "data/maps/PastLittlerootTown/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 422 "data/maps/PastLittlerootTown/scripts.pory"
 	removeobject OBJ_EVENT_ID_PLAYER
-# 423 "data/maps/PastLittlerootTown/scripts.pory"
-	clearflag FLAG_TEMP_HIDE_FOLLOWER
 # 424 "data/maps/PastLittlerootTown/scripts.pory"
-	setflag FLAG_SYS_POKENAV_GET
+	clearflag FLAG_TEMP_HIDE_FOLLOWER
 # 425 "data/maps/PastLittlerootTown/scripts.pory"
-	setflag FLAG_SYS_POKEDEX_GET
+	setflag FLAG_SYS_POKENAV_GET
 # 426 "data/maps/PastLittlerootTown/scripts.pory"
+	setflag FLAG_SYS_POKEDEX_GET
+# 427 "data/maps/PastLittlerootTown/scripts.pory"
 	setflag FLAG_SYS_POKEMON_GET
-# 429 "data/maps/PastLittlerootTown/scripts.pory"
+# 430 "data/maps/PastLittlerootTown/scripts.pory"
 	compare VAR_FLASHBACK_WAKEUPLOCATION, 1
 	goto_if_eq PastBrendan_2
 PastBrendan_1:
-# 432 "data/maps/PastLittlerootTown/scripts.pory"
+# 433 "data/maps/PastLittlerootTown/scripts.pory"
 	compare VAR_FLASHBACK_WAKEUPLOCATION, 2
 	goto_if_eq PastBrendan_4
 	return
 
 PastBrendan_2:
-# 430 "data/maps/PastLittlerootTown/scripts.pory"
+# 431 "data/maps/PastLittlerootTown/scripts.pory"
 	warpsilent MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 1
 	goto PastBrendan_1
 
 PastBrendan_4:
-# 433 "data/maps/PastLittlerootTown/scripts.pory"
+# 434 "data/maps/PastLittlerootTown/scripts.pory"
 	warpsilent MAP_POKE_INN_ROOM2, 2
 	return
 
 
 PastNoReturnAfterMankey::
-# 438 "data/maps/PastLittlerootTown/scripts.pory"
-	lock
 # 439 "data/maps/PastLittlerootTown/scripts.pory"
-	msgbox PastNoReturnAfterMankey_Text_0
+	lock
 # 440 "data/maps/PastLittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PastNightmareZoneReturn_Movement_0
+	msgbox PastNoReturnAfterMankey_Text_0
 # 441 "data/maps/PastLittlerootTown/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	applymovement OBJ_EVENT_ID_PLAYER, PastNightmareZoneReturn_Movement_0
 # 442 "data/maps/PastLittlerootTown/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 443 "data/maps/PastLittlerootTown/scripts.pory"
 	release
 	return
 
@@ -888,11 +878,11 @@ PastGruntsTakeMankey_Movement_8:
 	walk_right
 	step_end
 
-# 416 "data/maps/PastLittlerootTown/scripts.pory"
+# 417 "data/maps/PastLittlerootTown/scripts.pory"
 PastBrendan_Movement_0:
-# 416 "data/maps/PastLittlerootTown/scripts.pory"
+# 417 "data/maps/PastLittlerootTown/scripts.pory"
 	walk_down_affine
-# 416 "data/maps/PastLittlerootTown/scripts.pory"
+# 417 "data/maps/PastLittlerootTown/scripts.pory"
 	walk_down_affine
 	step_end
 
@@ -997,6 +987,6 @@ PastBrendan_Text_1:
 	.string "You are a failure.$"
 
 PastNoReturnAfterMankey_Text_0:
-# 439 "data/maps/PastLittlerootTown/scripts.pory"
+# 440 "data/maps/PastLittlerootTown/scripts.pory"
 	.string "Must... tell dad... to come have...\n"
 	.string "breakfast.$"

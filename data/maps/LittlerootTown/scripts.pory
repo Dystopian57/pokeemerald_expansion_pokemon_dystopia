@@ -2079,7 +2079,17 @@ releaseall
 
 script Littleroot_Car {
 lock
-msgbox (format("It seems like the car has not been used in a long time."))
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{	msgbox (format("It seems like the car has not been used in a long time.")) }
+
+
+	else
+	{
+    msgbox(format("The car must belong to someone from the lab. Better not scoop fuel from it..."))
+	}
+
+
 releaseall
 }
 

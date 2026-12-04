@@ -387,30 +387,31 @@ script PastBrendan {
     setobjectxy (39, 16, 6)
     waitse
 
+    playse (SE_ORB)
 
 
-        playse (SE_M_EXPLOSION)     
+        //playse (SE_M_EXPLOSION)     
             setvar(VAR_0x8004, 2)  //@ vertical pan
             setvar(VAR_0x8005, 6)  //@ horizontal pan
             setvar(VAR_0x8006, 4)  //@ num shakes
             setvar(VAR_0x8007, 4)  //@ shake delay
             special(ShakeCamera)
-        waitse
+        //waitse
     fadescreenswapbuffers (FADE_TO_WHITE)
-        playse (SE_M_SELF_DESTRUCT)     
+        //playse (SE_M_SELF_DESTRUCT)     
             setvar(VAR_0x8004, 2)  //@ vertical pan
             setvar(VAR_0x8005, 6)  //@ horizontal pan
             setvar(VAR_0x8006, 4)  //@ num shakes
             setvar(VAR_0x8007, 4)  //@ shake delay
             special(ShakeCamera)
-        waitse
-        playse (SE_M_SELF_DESTRUCT)   
+        //waitse
+        //playse (SE_M_SELF_DESTRUCT)   
             setvar(VAR_0x8004, 2)  //@ vertical pan
             setvar(VAR_0x8005, 6)  //@ horizontal pan
             setvar(VAR_0x8006, 4)  //@ num shakes
             setvar(VAR_0x8007, 4)  //@ shake delay
             special(ShakeCamera)
-        waitse
+        //waitse
 
 
 	applymovement(11, moves(walk_down_affine * 2))

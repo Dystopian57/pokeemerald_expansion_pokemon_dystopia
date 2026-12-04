@@ -241,302 +241,312 @@ OldaleWarehouseLoadtad_2:
 OldaleWarehouseForklift::
 # 151 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 152 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseForklift_Text_0
-# 153 "data/maps/OldaleWarehouse/scripts.pory"
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/OldaleWarehouse/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq OldaleWarehouseForklift_2
+# 160 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseForklift_Text_1
+OldaleWarehouseForklift_1:
+# 164 "data/maps/OldaleWarehouse/scripts.pory"
 	releaseall
 	return
 
+OldaleWarehouseForklift_2:
+# 155 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseForklift_Text_0
+	goto OldaleWarehouseForklift_1
+
 
 OldaleWarehouseSealedbox::
-# 157 "data/maps/OldaleWarehouse/scripts.pory"
+# 168 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 158 "data/maps/OldaleWarehouse/scripts.pory"
+# 169 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox OldaleWarehouseSealedbox_Text_0
-# 159 "data/maps/OldaleWarehouse/scripts.pory"
+# 170 "data/maps/OldaleWarehouse/scripts.pory"
 	releaseall
 	return
 
 
 OldaleWarehouseToColdStorageSign::
-# 163 "data/maps/OldaleWarehouse/scripts.pory"
+# 174 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 164 "data/maps/OldaleWarehouse/scripts.pory"
+# 175 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox OldaleWarehouseToColdStorageSign_Text_0
-# 165 "data/maps/OldaleWarehouse/scripts.pory"
+# 176 "data/maps/OldaleWarehouse/scripts.pory"
 	releaseall
 	return
 
 
 OldaleWarehouseToApplianceStorageSign::
-# 169 "data/maps/OldaleWarehouse/scripts.pory"
+# 180 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 170 "data/maps/OldaleWarehouse/scripts.pory"
+# 181 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox OldaleWarehouseToApplianceStorageSign_Text_0
-# 171 "data/maps/OldaleWarehouse/scripts.pory"
+# 182 "data/maps/OldaleWarehouse/scripts.pory"
 	releaseall
 	return
 
 
 OldaleWarehouseCarRebel2::
-# 177 "data/maps/OldaleWarehouse/scripts.pory"
+# 188 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_unset carrebelwarehouse, OldaleWarehouseCarRebel2_1
 	return
 
 OldaleWarehouseCarRebel2_1:
-# 178 "data/maps/OldaleWarehouse/scripts.pory"
-	lock
-# 179 "data/maps/OldaleWarehouse/scripts.pory"
-	playbgm MUS_MONSTERHOUSE, TRUE
-# 180 "data/maps/OldaleWarehouse/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 181 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel2_Text_0
-# 182 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_FLEE
-# 183 "data/maps/OldaleWarehouse/scripts.pory"
-	addobject 6
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel2_Movement_0
-# 185 "data/maps/OldaleWarehouse/scripts.pory"
-	waitmovement 6
-# 186 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel2_Text_1
-# 187 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_BALL_OPEN
-# 188 "data/maps/OldaleWarehouse/scripts.pory"
-	addobject 7
 # 189 "data/maps/OldaleWarehouse/scripts.pory"
-	setobjectxy 7, 7, 7
+	lock
 # 190 "data/maps/OldaleWarehouse/scripts.pory"
+	playbgm MUS_MONSTERHOUSE, TRUE
+# 191 "data/maps/OldaleWarehouse/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 192 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel2_Text_0
+# 193 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_FLEE
+# 194 "data/maps/OldaleWarehouse/scripts.pory"
+	addobject 6
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 6, OldaleWarehouseCarRebel2_Movement_0
+# 196 "data/maps/OldaleWarehouse/scripts.pory"
+	waitmovement 6
+# 197 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel2_Text_1
+# 198 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_BALL_OPEN
+# 199 "data/maps/OldaleWarehouse/scripts.pory"
+	addobject 7
+# 200 "data/maps/OldaleWarehouse/scripts.pory"
+	setobjectxy 7, 7, 7
+# 201 "data/maps/OldaleWarehouse/scripts.pory"
 	goto continuewarehousecarrrebel
 	return
 
 
 OldaleWarehouseCarRebel::
-# 195 "data/maps/OldaleWarehouse/scripts.pory"
+# 206 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_unset carrebelwarehouse, OldaleWarehouseCarRebel_2
-# 262 "data/maps/OldaleWarehouse/scripts.pory"
+# 273 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 OldaleWarehouseCarRebel_1:
-# 264 "data/maps/OldaleWarehouse/scripts.pory"
+# 275 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 	return
 
 OldaleWarehouseCarRebel_2:
-# 196 "data/maps/OldaleWarehouse/scripts.pory"
-	lock
-# 197 "data/maps/OldaleWarehouse/scripts.pory"
-	playbgm MUS_MONSTERHOUSE, TRUE
-# 198 "data/maps/OldaleWarehouse/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 199 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel2_Text_0
-# 200 "data/maps/OldaleWarehouse/scripts.pory"
-	closemessage
-# 201 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_FLEE
-# 202 "data/maps/OldaleWarehouse/scripts.pory"
-	addobject 6
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_0
-# 204 "data/maps/OldaleWarehouse/scripts.pory"
-	waitmovement 6
-# 205 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel2_Text_1
-# 206 "data/maps/OldaleWarehouse/scripts.pory"
-	closemessage
 # 207 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_BALL_OPEN
+	lock
 # 208 "data/maps/OldaleWarehouse/scripts.pory"
-	addobject 7
+	playbgm MUS_MONSTERHOUSE, TRUE
 # 209 "data/maps/OldaleWarehouse/scripts.pory"
-	setobjectxy 7, 6, 7
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 210 "data/maps/OldaleWarehouse/scripts.pory"
-continuewarehousecarrrebel:
+	msgbox OldaleWarehouseCarRebel2_Text_0
 # 211 "data/maps/OldaleWarehouse/scripts.pory"
-	waitse
+	closemessage
 # 212 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 7, OldaleWarehouseCarRebel_Movement_1
+	playse SE_FLEE
 # 213 "data/maps/OldaleWarehouse/scripts.pory"
-	playmoncry SPECIES_ELECTRIKE, CRY_MODE_HIGH_PITCH
+	addobject 6
 # 214 "data/maps/OldaleWarehouse/scripts.pory"
-	waitmovement 7
+	applymovement 6, OldaleWarehouseCarRebel_Movement_0
 # 215 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_0
+	waitmovement 6
 # 216 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel2_Text_1
+# 217 "data/maps/OldaleWarehouse/scripts.pory"
+	closemessage
+# 218 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_BALL_OPEN
+# 219 "data/maps/OldaleWarehouse/scripts.pory"
+	addobject 7
+# 220 "data/maps/OldaleWarehouse/scripts.pory"
+	setobjectxy 7, 6, 7
+# 221 "data/maps/OldaleWarehouse/scripts.pory"
+continuewarehousecarrrebel:
+# 222 "data/maps/OldaleWarehouse/scripts.pory"
+	waitse
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 7, OldaleWarehouseCarRebel_Movement_1
+# 224 "data/maps/OldaleWarehouse/scripts.pory"
+	playmoncry SPECIES_ELECTRIKE, CRY_MODE_HIGH_PITCH
+# 225 "data/maps/OldaleWarehouse/scripts.pory"
+	waitmovement 7
+# 226 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel_Text_0
+# 227 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_set FLAG_SYS_POKEDEX_GET, OldaleWarehouseCarRebel_6
 OldaleWarehouseCarRebel_5:
-# 218 "data/maps/OldaleWarehouse/scripts.pory"
-	closemessage
-# 219 "data/maps/OldaleWarehouse/scripts.pory"
-	fadeoutbgm 3
-# 220 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_M_TWISTER
-# 221 "data/maps/OldaleWarehouse/scripts.pory"
-	waitse
-# 222 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_M_METRONOME
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_2
-# 224 "data/maps/OldaleWarehouse/scripts.pory"
-	waitse
-# 225 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_1
-# 226 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_3
-# 227 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_2
 # 229 "data/maps/OldaleWarehouse/scripts.pory"
-	playmoncry SPECIES_ELECTRIKE, CRY_MODE_WEAK
-# 230 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 7, OldaleWarehouseCarRebel_Movement_4
-# 231 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_3
-# 233 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_3
-# 234 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_4
-# 235 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_4
-# 236 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_5
-# 238 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_LEDGE
-# 239 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 7, OldaleWarehouseCarRebel_Movement_5
-# 240 "data/maps/OldaleWarehouse/scripts.pory"
-	waitse
-# 244 "data/maps/OldaleWarehouse/scripts.pory"
-	playmoncry SPECIES_ELECTRIKE, CRY_MODE_NORMAL
-# 245 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox OldaleWarehouseCarRebel_Text_6
-# 246 "data/maps/OldaleWarehouse/scripts.pory"
 	closemessage
+# 230 "data/maps/OldaleWarehouse/scripts.pory"
+	fadeoutbgm 3
+# 231 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_M_TWISTER
+# 232 "data/maps/OldaleWarehouse/scripts.pory"
+	waitse
+# 233 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_M_METRONOME
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 6, OldaleWarehouseCarRebel_Movement_2
+# 235 "data/maps/OldaleWarehouse/scripts.pory"
+	waitse
+# 236 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel_Text_1
+# 237 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 6, OldaleWarehouseCarRebel_Movement_3
+# 238 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel_Text_2
+# 240 "data/maps/OldaleWarehouse/scripts.pory"
+	playmoncry SPECIES_ELECTRIKE, CRY_MODE_WEAK
+# 241 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 7, OldaleWarehouseCarRebel_Movement_4
+# 242 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel_Text_3
+# 244 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 6, OldaleWarehouseCarRebel_Movement_3
+# 245 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox OldaleWarehouseCarRebel_Text_4
+# 246 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 6, OldaleWarehouseCarRebel_Movement_4
 # 247 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 6, OldaleWarehouseCarRebel_Movement_6
+	msgbox OldaleWarehouseCarRebel_Text_5
 # 249 "data/maps/OldaleWarehouse/scripts.pory"
-	applymovement 7, OldaleWarehouseCarRebel_Movement_7
+	playse SE_LEDGE
 # 250 "data/maps/OldaleWarehouse/scripts.pory"
-	waitmovement 6
+	applymovement 7, OldaleWarehouseCarRebel_Movement_5
 # 251 "data/maps/OldaleWarehouse/scripts.pory"
-	playse SE_EXIT
-# 253 "data/maps/OldaleWarehouse/scripts.pory"
-	removeobject 6
-# 254 "data/maps/OldaleWarehouse/scripts.pory"
-	removeobject 7
+	waitse
+# 255 "data/maps/OldaleWarehouse/scripts.pory"
+	playmoncry SPECIES_ELECTRIKE, CRY_MODE_NORMAL
 # 256 "data/maps/OldaleWarehouse/scripts.pory"
-	setflag carrebelwarehouse
+	msgbox OldaleWarehouseCarRebel_Text_6
 # 257 "data/maps/OldaleWarehouse/scripts.pory"
-	setflag carrebelatDC
+	closemessage
 # 258 "data/maps/OldaleWarehouse/scripts.pory"
-	fadeinbgm 1
-# 259 "data/maps/OldaleWarehouse/scripts.pory"
-	playbgm MUS_UNDERPIZZA, TRUE
+	applymovement 6, OldaleWarehouseCarRebel_Movement_6
 # 260 "data/maps/OldaleWarehouse/scripts.pory"
+	applymovement 7, OldaleWarehouseCarRebel_Movement_7
+# 261 "data/maps/OldaleWarehouse/scripts.pory"
+	waitmovement 6
+# 262 "data/maps/OldaleWarehouse/scripts.pory"
+	playse SE_EXIT
+# 264 "data/maps/OldaleWarehouse/scripts.pory"
+	removeobject 6
+# 265 "data/maps/OldaleWarehouse/scripts.pory"
+	removeobject 7
+# 267 "data/maps/OldaleWarehouse/scripts.pory"
+	setflag carrebelwarehouse
+# 268 "data/maps/OldaleWarehouse/scripts.pory"
+	setflag carrebelatDC
+# 269 "data/maps/OldaleWarehouse/scripts.pory"
+	fadeinbgm 1
+# 270 "data/maps/OldaleWarehouse/scripts.pory"
+	playbgm MUS_UNDERPIZZA, TRUE
+# 271 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 	goto OldaleWarehouseCarRebel_1
 
 OldaleWarehouseCarRebel_6:
-# 217 "data/maps/OldaleWarehouse/scripts.pory"
+# 228 "data/maps/OldaleWarehouse/scripts.pory"
 	setseenmon SPECIES_ELECTRIKE
 	goto OldaleWarehouseCarRebel_5
 
 
 DevonWarehouseWorkerLoadtad::
-# 268 "data/maps/OldaleWarehouse/scripts.pory"
+# 279 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 269 "data/maps/OldaleWarehouse/scripts.pory"
+# 280 "data/maps/OldaleWarehouse/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 270 "data/maps/OldaleWarehouse/scripts.pory"
+# 281 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox DevonWarehouseWorkerLoadtad_Text_0
-# 271 "data/maps/OldaleWarehouse/scripts.pory"
+# 282 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 	return
 
 
 DevonWarehouseWorkerForklift::
-# 276 "data/maps/OldaleWarehouse/scripts.pory"
+# 287 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 277 "data/maps/OldaleWarehouse/scripts.pory"
+# 288 "data/maps/OldaleWarehouse/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 278 "data/maps/OldaleWarehouse/scripts.pory"
+# 289 "data/maps/OldaleWarehouse/scripts.pory"
 	applymovement 10, DevonWarehouseWorkerForklift_Movement_0
-# 279 "data/maps/OldaleWarehouse/scripts.pory"
+# 290 "data/maps/OldaleWarehouse/scripts.pory"
 	waitmovement 10
-# 280 "data/maps/OldaleWarehouse/scripts.pory"
+# 291 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox DevonWarehouseWorkerForklift_Text_0
-# 282 "data/maps/OldaleWarehouse/scripts.pory"
+# 293 "data/maps/OldaleWarehouse/scripts.pory"
 	applymovement 10, DevonWarehouseWorkerForklift_Movement_1
-# 283 "data/maps/OldaleWarehouse/scripts.pory"
+# 294 "data/maps/OldaleWarehouse/scripts.pory"
 	waitmovement 10
-# 284 "data/maps/OldaleWarehouse/scripts.pory"
+# 295 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 	return
 
 
 WarehouseParcelNPC::
-# 289 "data/maps/OldaleWarehouse/scripts.pory"
+# 300 "data/maps/OldaleWarehouse/scripts.pory"
 	lock
-# 290 "data/maps/OldaleWarehouse/scripts.pory"
+# 301 "data/maps/OldaleWarehouse/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 291 "data/maps/OldaleWarehouse/scripts.pory"
+# 302 "data/maps/OldaleWarehouse/scripts.pory"
 	applymovement 11, DevonWarehouseWorkerForklift_Movement_0
-# 292 "data/maps/OldaleWarehouse/scripts.pory"
-	waitmovement 11
-# 294 "data/maps/OldaleWarehouse/scripts.pory"
-	goto_if_set dailyloadtadparcelquest, WarehouseParcelNPC_2
 # 303 "data/maps/OldaleWarehouse/scripts.pory"
+	waitmovement 11
+# 305 "data/maps/OldaleWarehouse/scripts.pory"
+	goto_if_set dailyloadtadparcelquest, WarehouseParcelNPC_2
+# 314 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_WAREHOUSEPARCELQUEST, 0
 	goto_if_eq WarehouseParcelNPC_6
 WarehouseParcelNPC_5:
-# 356 "data/maps/OldaleWarehouse/scripts.pory"
+# 367 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_WAREHOUSEPARCELQUEST, 4
 	goto_if_lt WarehouseParcelNPC_10
 WarehouseParcelNPC_8:
-# 362 "data/maps/OldaleWarehouse/scripts.pory"
+# 373 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_WAREHOUSEPARCELQUEST, 4
 	goto_if_lt WarehouseParcelNPC_17
 WarehouseParcelNPC_1:
-# 388 "data/maps/OldaleWarehouse/scripts.pory"
+# 399 "data/maps/OldaleWarehouse/scripts.pory"
 endofdevonparcelquestnpc:
-# 389 "data/maps/OldaleWarehouse/scripts.pory"
+# 400 "data/maps/OldaleWarehouse/scripts.pory"
 	applymovement 11, DevonWarehouseWorkerForklift_Movement_1
-# 390 "data/maps/OldaleWarehouse/scripts.pory"
+# 401 "data/maps/OldaleWarehouse/scripts.pory"
 	waitmovement 11
-# 391 "data/maps/OldaleWarehouse/scripts.pory"
+# 402 "data/maps/OldaleWarehouse/scripts.pory"
 	release
 	return
 
 WarehouseParcelNPC_2:
-# 295 "data/maps/OldaleWarehouse/scripts.pory"
+# 306 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_0
-# 297 "data/maps/OldaleWarehouse/scripts.pory"
+# 308 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_1
 
 WarehouseParcelNPC_6:
-# 305 "data/maps/OldaleWarehouse/scripts.pory"
+# 316 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_set devondailyparcelquestexplained, WarehouseParcelNPC_14
 WarehouseParcelNPC_13:
-# 308 "data/maps/OldaleWarehouse/scripts.pory"
+# 319 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_unset devondailyparcelquestexplained, WarehouseParcelNPC_21
 WarehouseParcelNPC_20:
-# 312 "data/maps/OldaleWarehouse/scripts.pory"
+# 323 "data/maps/OldaleWarehouse/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, WarehouseParcelNPC_Text_3, WarehouseParcelNPC_Text_4
-# 313 "data/maps/OldaleWarehouse/scripts.pory"
+# 324 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WarehouseParcelNPC_28
 WarehouseParcelNPC_27:
-# 349 "data/maps/OldaleWarehouse/scripts.pory"
+# 360 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WarehouseParcelNPC_32
 	goto WarehouseParcelNPC_5
 
 WarehouseParcelNPC_9:
-# 358 "data/maps/OldaleWarehouse/scripts.pory"
+# 369 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_12
-# 359 "data/maps/OldaleWarehouse/scripts.pory"
+# 370 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_8
 
@@ -548,31 +558,31 @@ WarehouseParcelNPC_10:
 	goto WarehouseParcelNPC_8
 
 WarehouseParcelNPC_14:
-# 306 "data/maps/OldaleWarehouse/scripts.pory"
+# 317 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_1
 	goto WarehouseParcelNPC_13
 
 WarehouseParcelNPC_16:
-# 365 "data/maps/OldaleWarehouse/scripts.pory"
-gotparcelforparcelquest:
-# 366 "data/maps/OldaleWarehouse/scripts.pory"
-	msgbox WarehouseParcelNPC_Text_13
-# 368 "data/maps/OldaleWarehouse/scripts.pory"
-	addvar VAR_WAREHOUSEPARCELQUEST, + 1
-# 369 "data/maps/OldaleWarehouse/scripts.pory"
-	removeitem ITEM_PARCEL
-# 370 "data/maps/OldaleWarehouse/scripts.pory"
-	random 2
-# 371 "data/maps/OldaleWarehouse/scripts.pory"
-	copyvar VAR_TEMP_1, VAR_RESULT
-# 373 "data/maps/OldaleWarehouse/scripts.pory"
-	switch VAR_RESULT
-# 374 "data/maps/OldaleWarehouse/scripts.pory"
-	case 0, WarehouseParcelNPC_25
 # 376 "data/maps/OldaleWarehouse/scripts.pory"
+gotparcelforparcelquest:
+# 377 "data/maps/OldaleWarehouse/scripts.pory"
+	msgbox WarehouseParcelNPC_Text_13
+# 379 "data/maps/OldaleWarehouse/scripts.pory"
+	addvar VAR_WAREHOUSEPARCELQUEST, + 1
+# 380 "data/maps/OldaleWarehouse/scripts.pory"
+	removeitem ITEM_PARCEL
+# 381 "data/maps/OldaleWarehouse/scripts.pory"
+	random 2
+# 382 "data/maps/OldaleWarehouse/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 384 "data/maps/OldaleWarehouse/scripts.pory"
+	switch VAR_RESULT
+# 385 "data/maps/OldaleWarehouse/scripts.pory"
+	case 0, WarehouseParcelNPC_25
+# 387 "data/maps/OldaleWarehouse/scripts.pory"
 	case 1, WarehouseParcelNPC_26
 WarehouseParcelNPC_23:
-# 381 "data/maps/OldaleWarehouse/scripts.pory"
+# 392 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_WAREHOUSEPARCELQUEST, 4
 	goto_if_eq WarehouseParcelNPC_30
 	goto WarehouseParcelNPC_1
@@ -585,88 +595,88 @@ WarehouseParcelNPC_17:
 	goto WarehouseParcelNPC_1
 
 WarehouseParcelNPC_21:
-# 309 "data/maps/OldaleWarehouse/scripts.pory"
+# 320 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_2
 	goto WarehouseParcelNPC_20
 
 WarehouseParcelNPC_25:
-# 374 "data/maps/OldaleWarehouse/scripts.pory"
+# 385 "data/maps/OldaleWarehouse/scripts.pory"
 	giveitem ITEM_ULTRA_BALL, 5
-# 375 "data/maps/OldaleWarehouse/scripts.pory"
+# 386 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_14
 	goto WarehouseParcelNPC_23
 
 WarehouseParcelNPC_26:
-# 376 "data/maps/OldaleWarehouse/scripts.pory"
+# 387 "data/maps/OldaleWarehouse/scripts.pory"
 	giveitem ITEM_MAX_POTION
-# 377 "data/maps/OldaleWarehouse/scripts.pory"
+# 388 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_15
-# 378 "data/maps/OldaleWarehouse/scripts.pory"
+# 389 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_23
 
 WarehouseParcelNPC_28:
-# 314 "data/maps/OldaleWarehouse/scripts.pory"
+# 325 "data/maps/OldaleWarehouse/scripts.pory"
 	setvar VAR_WAREHOUSEPARCELQUEST, 1
-# 315 "data/maps/OldaleWarehouse/scripts.pory"
+# 326 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_unset devondailyparcelquestexplained, WarehouseParcelNPC_35
 WarehouseParcelNPC_34:
-# 342 "data/maps/OldaleWarehouse/scripts.pory"
+# 353 "data/maps/OldaleWarehouse/scripts.pory"
 	goto_if_set devondailyparcelquestexplained, WarehouseParcelNPC_37
 	goto WarehouseParcelNPC_27
 
 WarehouseParcelNPC_30:
-# 382 "data/maps/OldaleWarehouse/scripts.pory"
+# 393 "data/maps/OldaleWarehouse/scripts.pory"
 	setvar VAR_WAREHOUSEPARCELQUEST, 0
-# 383 "data/maps/OldaleWarehouse/scripts.pory"
+# 394 "data/maps/OldaleWarehouse/scripts.pory"
 	setflag dailyloadtadparcelquest
-# 384 "data/maps/OldaleWarehouse/scripts.pory"
+# 395 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_1
 
 WarehouseParcelNPC_32:
-# 350 "data/maps/OldaleWarehouse/scripts.pory"
+# 361 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_10
-# 351 "data/maps/OldaleWarehouse/scripts.pory"
+# 362 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_5
 
 WarehouseParcelNPC_35:
-# 317 "data/maps/OldaleWarehouse/scripts.pory"
+# 328 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_5
-# 324 "data/maps/OldaleWarehouse/scripts.pory"
+# 335 "data/maps/OldaleWarehouse/scripts.pory"
 	setflag devondailyparcelquestexplained
-# 326 "data/maps/OldaleWarehouse/scripts.pory"
+# 337 "data/maps/OldaleWarehouse/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, WarehouseParcelNPC_Text_6, WarehouseParcelNPC_Text_7
-# 327 "data/maps/OldaleWarehouse/scripts.pory"
+# 338 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WarehouseParcelNPC_40
 WarehouseParcelNPC_39:
-# 333 "data/maps/OldaleWarehouse/scripts.pory"
+# 344 "data/maps/OldaleWarehouse/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WarehouseParcelNPC_42
 	goto WarehouseParcelNPC_34
 
 WarehouseParcelNPC_37:
-# 343 "data/maps/OldaleWarehouse/scripts.pory"
+# 354 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_11
-# 345 "data/maps/OldaleWarehouse/scripts.pory"
+# 356 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_27
 
 WarehouseParcelNPC_40:
-# 329 "data/maps/OldaleWarehouse/scripts.pory"
+# 340 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_8
-# 330 "data/maps/OldaleWarehouse/scripts.pory"
+# 341 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_39
 
 WarehouseParcelNPC_42:
-# 334 "data/maps/OldaleWarehouse/scripts.pory"
+# 345 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_9
-# 336 "data/maps/OldaleWarehouse/scripts.pory"
+# 347 "data/maps/OldaleWarehouse/scripts.pory"
 	msgbox WarehouseParcelNPC_Text_10
-# 338 "data/maps/OldaleWarehouse/scripts.pory"
+# 349 "data/maps/OldaleWarehouse/scripts.pory"
 	goto endofdevonparcelquestnpc
 	goto WarehouseParcelNPC_34
 
@@ -697,131 +707,131 @@ OldaleWarehouseManchineTrigger_Movement_2:
 	face_left
 	step_end
 
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel2_Movement_0:
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_right
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 184 "data/maps/OldaleWarehouse/scripts.pory"
+# 195 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_0:
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
-# 203 "data/maps/OldaleWarehouse/scripts.pory"
+# 214 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_fast_up
 	step_end
 
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_1:
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_fast_up
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_fast_up
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_fast_up
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_fast_up
-# 212 "data/maps/OldaleWarehouse/scripts.pory"
+# 223 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_fast_up
 	step_end
 
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_2:
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	emote_question_mark
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_right
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_left
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_right
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_left
-# 223 "data/maps/OldaleWarehouse/scripts.pory"
+# 234 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 226 "data/maps/OldaleWarehouse/scripts.pory"
+# 237 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_3:
-# 226 "data/maps/OldaleWarehouse/scripts.pory"
+# 237 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 230 "data/maps/OldaleWarehouse/scripts.pory"
+# 241 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_4:
-# 230 "data/maps/OldaleWarehouse/scripts.pory"
+# 241 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 239 "data/maps/OldaleWarehouse/scripts.pory"
+# 250 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_5:
-# 239 "data/maps/OldaleWarehouse/scripts.pory"
+# 250 "data/maps/OldaleWarehouse/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_6:
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 247 "data/maps/OldaleWarehouse/scripts.pory"
+# 258 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
 	step_end
 
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 OldaleWarehouseCarRebel_Movement_7:
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
-# 249 "data/maps/OldaleWarehouse/scripts.pory"
+# 260 "data/maps/OldaleWarehouse/scripts.pory"
 	walk_down
 	step_end
 
-# 278 "data/maps/OldaleWarehouse/scripts.pory"
+# 289 "data/maps/OldaleWarehouse/scripts.pory"
 DevonWarehouseWorkerForklift_Movement_0:
-# 278 "data/maps/OldaleWarehouse/scripts.pory"
+# 289 "data/maps/OldaleWarehouse/scripts.pory"
 	face_player
 	step_end
 
-# 282 "data/maps/OldaleWarehouse/scripts.pory"
+# 293 "data/maps/OldaleWarehouse/scripts.pory"
 DevonWarehouseWorkerForklift_Movement_1:
-# 282 "data/maps/OldaleWarehouse/scripts.pory"
+# 293 "data/maps/OldaleWarehouse/scripts.pory"
 	face_down
 	step_end
 
@@ -860,74 +870,79 @@ OldaleWarehouseLoadtad_Text_1:
 	.string "The Loadtad has calmed down.$"
 
 OldaleWarehouseForklift_Text_0:
-# 152 "data/maps/OldaleWarehouse/scripts.pory"
+# 155 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "The forklift shows signs of misuse.$"
 
+OldaleWarehouseForklift_Text_1:
+# 160 "data/maps/OldaleWarehouse/scripts.pory"
+	.string "The forklift could have fuel to scoop,\n"
+	.string "but there's too many eyes around...$"
+
 OldaleWarehouseSealedbox_Text_0:
-# 158 "data/maps/OldaleWarehouse/scripts.pory"
+# 169 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "A sealed box. Better not to open it.$"
 
 OldaleWarehouseToColdStorageSign_Text_0:
-# 164 "data/maps/OldaleWarehouse/scripts.pory"
+# 175 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "To Cold Storage.$"
 
 OldaleWarehouseToApplianceStorageSign_Text_0:
-# 170 "data/maps/OldaleWarehouse/scripts.pory"
+# 181 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "To Appliance Storage.$"
 
 OldaleWarehouseCarRebel2_Text_0:
-# 181 "data/maps/OldaleWarehouse/scripts.pory"
+# 192 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Hey, YOU!$"
 
 OldaleWarehouseCarRebel2_Text_1:
-# 186 "data/maps/OldaleWarehouse/scripts.pory"
+# 197 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "You're in deep trouble now! My Electrike\n"
 	.string "is in TOP SHAPE!$"
 
 OldaleWarehouseCarRebel_Text_0:
-# 215 "data/maps/OldaleWarehouse/scripts.pory"
+# 226 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "IIIIIKE!$"
 
 OldaleWarehouseCarRebel_Text_1:
-# 225 "data/maps/OldaleWarehouse/scripts.pory"
+# 236 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Wait... where's everyone?$"
 
 OldaleWarehouseCarRebel_Text_2:
-# 227 "data/maps/OldaleWarehouse/scripts.pory"
+# 238 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Oh... you beat them? And they just...\n"
 	.string "left? Without telling me?$"
 
 OldaleWarehouseCarRebel_Text_3:
-# 231 "data/maps/OldaleWarehouse/scripts.pory"
+# 242 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Iiike...$"
 
 OldaleWarehouseCarRebel_Text_4:
-# 234 "data/maps/OldaleWarehouse/scripts.pory"
+# 245 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "... wow, what a bunch of losers - right,\n"
 	.string "Ike?$"
 
 OldaleWarehouseCarRebel_Text_5:
-# 236 "data/maps/OldaleWarehouse/scripts.pory"
+# 247 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Let's go back to Petalburg, buddy. We'll\n"
 	.string "make better pals.$"
 
 OldaleWarehouseCarRebel_Text_6:
-# 245 "data/maps/OldaleWarehouse/scripts.pory"
+# 256 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Iiike!$"
 
 DevonWarehouseWorkerLoadtad_Text_0:
-# 270 "data/maps/OldaleWarehouse/scripts.pory"
+# 281 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Easy now, boy... did the bad rebels scare\n"
 	.string "you?$"
 
 DevonWarehouseWorkerForklift_Text_0:
-# 280 "data/maps/OldaleWarehouse/scripts.pory"
+# 291 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Many forklifts have bumps all over... did\n"
 	.string "they use them to race or something?\p"
 	.string "Talk about childish...$"
 
 WarehouseParcelNPC_Text_0:
-# 295 "data/maps/OldaleWarehouse/scripts.pory"
+# 306 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "The Loadtads are getting a bit nervous,\n"
 	.string "so it's better to leave them alone for\l"
 	.string "today.\p"
@@ -935,25 +950,25 @@ WarehouseParcelNPC_Text_0:
 	.string "retrieve parcels again!$"
 
 WarehouseParcelNPC_Text_1:
-# 306 "data/maps/OldaleWarehouse/scripts.pory"
+# 317 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "You're back! Interested in getting\n"
 	.string "parcels from Loadtads?$"
 
 WarehouseParcelNPC_Text_2:
-# 309 "data/maps/OldaleWarehouse/scripts.pory"
+# 320 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Hey there! You look like a resourceful\n"
 	.string "trainer. Interested in a part-time job?$"
 
 WarehouseParcelNPC_Text_3:
-# 312 "data/maps/OldaleWarehouse/scripts.pory"
+# 323 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Sure$"
 
 WarehouseParcelNPC_Text_4:
-# 312 "data/maps/OldaleWarehouse/scripts.pory"
+# 323 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "No, thank you$"
 
 WarehouseParcelNPC_Text_5:
-# 317 "data/maps/OldaleWarehouse/scripts.pory"
+# 328 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Great! You may have noticed, many of\n"
 	.string "the Pokémon here are still hostile\l"
 	.string "after the Rebel incident.\p"
@@ -968,52 +983,52 @@ WarehouseParcelNPC_Text_5:
 	.string "you a reward. Deal?$"
 
 WarehouseParcelNPC_Text_6:
-# 326 "data/maps/OldaleWarehouse/scripts.pory"
+# 337 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Sounds good$"
 
 WarehouseParcelNPC_Text_7:
-# 326 "data/maps/OldaleWarehouse/scripts.pory"
+# 337 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Sounds boring$"
 
 WarehouseParcelNPC_Text_8:
-# 329 "data/maps/OldaleWarehouse/scripts.pory"
+# 340 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Great! Good luck with the parcel hunt!$"
 
 WarehouseParcelNPC_Text_9:
-# 334 "data/maps/OldaleWarehouse/scripts.pory"
+# 345 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Boring? Buddy, work is rarely fun!\n"
 	.string "That's why it's called work, and not ...\l"
 	.string "play-time!$"
 
 WarehouseParcelNPC_Text_10:
-# 336 "data/maps/OldaleWarehouse/scripts.pory"
+# 347 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Well, it's your loss. Come back if you\n"
 	.string "change your mind!$"
 
 WarehouseParcelNPC_Text_11:
-# 343 "data/maps/OldaleWarehouse/scripts.pory"
+# 354 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Great - well, you know how it goes! Get\n"
 	.string "me some of the parcels the Loadtads in\l"
 	.string "this floor have equipped!$"
 
 WarehouseParcelNPC_Text_12:
-# 358 "data/maps/OldaleWarehouse/scripts.pory"
+# 369 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "What, no luck getting those parcels\n"
 	.string "yet? Try a little harder!$"
 
 WarehouseParcelNPC_Text_13:
-# 366 "data/maps/OldaleWarehouse/scripts.pory"
+# 377 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Hey, good job getting that parcel!\n"
 	.string "Here's your reward!$"
 
 WarehouseParcelNPC_Text_14:
-# 375 "data/maps/OldaleWarehouse/scripts.pory"
+# 386 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Those are very rare balls - you won't\n"
 	.string "find them sold anywhere in the Rebel\l"
 	.string "Zone!$"
 
 WarehouseParcelNPC_Text_15:
-# 377 "data/maps/OldaleWarehouse/scripts.pory"
+# 388 "data/maps/OldaleWarehouse/scripts.pory"
 	.string "Very rare medicine - you won't find it\n"
 	.string "sold anywhere in the Rebel Zone!$"
 

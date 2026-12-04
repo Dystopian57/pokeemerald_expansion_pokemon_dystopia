@@ -383,7 +383,7 @@ MauvilleCity_GameCorner_EventScript_GachaCommon::
 	playbgm MUS_RG_CINNABAR, FALSE
 	special StartGacha
 	waitstate
-	savebgm MUS_DUMMY
+	savebgm MUS_RG_CINNABAR
 	fadedefaultbgm
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PARTY, MauvilleCity_GameCorner_EventScript_RecieveGachaMonParty
 	goto_if_eq VAR_RESULT, MON_GIVEN_TO_PC, MauvilleCity_GameCorner_EventScript_RecieveGachaMonPC

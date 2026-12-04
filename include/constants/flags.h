@@ -699,13 +699,13 @@
 #define rebelharborboxv  0x276 // Unused Flag
 #define rebelharborboxx  0x277 // Unused Flag
 #define rebelharborboxh  0x278 // Unused Flag
-#define FLAG_UNUSED_0x279  0x279 // Unused Flag
-#define FLAG_UNUSED_0x27A  0x27A // Unused Flag
-#define FLAG_UNUSED_0x27B  0x27B // Unused Flag
-#define FLAG_UNUSED_0x27C  0x27C // Unused Flag
-#define FLAG_UNUSED_0x27D  0x27D // Unused Flag
-#define FLAG_UNUSED_0x27E  0x27E // Unused Flag
-#define FLAG_UNUSED_0x27F  0x27F // Unused Flag
+#define angryfuelownertwo  0x279 // Unused Flag
+#define arcadelotcar3fuel  0x27A // Unused Flag
+#define route102excavatorfuel  0x27B // Unused Flag
+#define route102excavatormons  0x27C // Unused Flag
+#define petscrapyardtruckonefuel  0x27D // Unused Flag
+#define oldalecarfuel  0x27E // Unused Flag
+#define petscrapyardvantwofuel  0x27F // Unused Flag
 #define tableonefirstcorrectbreakfast  0x280 // Unused Flag
 #define tableonesecondcorrectbreakfast  0x281 // Unused Flag
 #define tabletwofirstcorrectbreakfast  0x282 // Unused Flag
@@ -732,20 +732,20 @@
 #define tablethreethirdcorrectbreakfast  0x297 // Unused Flag
 #define tablethreefourthcorrectbreakfast  0x298 // Unused Flag
 #define takeawaycorrectorder  0x299 // Unused Flag
-#define normandailydiremoneyoffer  0x29A // Unused Flag
+#define firstwallypatientcured  0x29A // Unused Flag
 #define takeawaytookorder  0x29B // Unused Flag
-#define FLAG_UNUSED_0x29C  0x29C // Unused Flag
-#define FLAG_UNUSED_0x29D  0x29D // Unused Flag
-#define FLAG_UNUSED_0x29E  0x29E // Unused Flag
-#define FLAG_UNUSED_0x29F  0x29F // Unused Flag
-#define FLAG_UNUSED_0x2A0  0x2A0 // Unused Flag
-#define FLAG_UNUSED_0x2A1  0x2A1 // Unused Flag
-#define FLAG_UNUSED_0x2A2  0x2A2 // Unused Flag
-#define FLAG_UNUSED_0x2A3  0x2A3 // Unused Flag
-#define FLAG_UNUSED_0x2A4  0x2A4 // Unused Flag
-#define FLAG_UNUSED_0x2A5  0x2A5 // Unused Flag
-#define FLAG_UNUSED_0x2A6  0x2A6 // Unused Flag
-#define FLAG_UNUSED_0x2A7  0x2A7 // Unused Flag
+#define acceptedwallyparttimequest  0x29C // Unused Flag
+#define wallydailysecondpoke  0x29D // Unused Flag
+#define wallysclinicgardevoir  0x29E // Unused Flag
+#define wallydailythirdpoke  0x29F // Unused Flag
+#define swinubatwallysclinic  0x2A0 // Unused Flag
+#define cuboneatwallysclinic  0x2A1 // Unused Flag
+#define scraggyatwallysclinic  0x2A2 // Unused Flag
+#define numelatwallysclinic  0x2A3 // Unused Flag
+#define shuckleatwallysclinic  0x2A4 // Unused Flag
+#define completedwallyparttimequest  0x2A5 // Unused Flag
+#define secondwallypatientcured  0x2A6 // Unused Flag
+#define thirdwallypatientcured  0x2A7 // Unused Flag
 #define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
 #define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
 #define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
@@ -1617,19 +1617,19 @@
 #define dailyunusedmaynotwork                           (DAILY_FLAGS_START + 0x15) // Unused Flag
 #define dailythimbleregg                           (DAILY_FLAGS_START + 0x16) // Unused Flag
 #define dailysanctumberry                           (DAILY_FLAGS_START + 0x17) // Unused Flag
-#define unuseddaily2                        (DAILY_FLAGS_START + 0x18) // Unused Flag
+#define dailywallyparttimequest                        (DAILY_FLAGS_START + 0x18) // Unused Flag
 #define dailyloadtadparcelquest                           (DAILY_FLAGS_START + 0x19) // Unused Flag
 #define petalburgriotstopped                           (DAILY_FLAGS_START + 0x1A) // Unused Flag
 #define moonballsale                           (DAILY_FLAGS_START + 0x1B) // Unused Flag
 #define loveballsale                           (DAILY_FLAGS_START + 0x1C) // Unused Flag
-#define unuseddaily4                           (DAILY_FLAGS_START + 0x1D) // Unused Flag
+#define dailypokepatientatwallysclinic                           (DAILY_FLAGS_START + 0x1D) // Unused Flag
 #define unuseddaily5                            (DAILY_FLAGS_START + 0x1E) // Unused Flag
 #define harborcartquestdailydone                           (DAILY_FLAGS_START + 0x1F) // Unused Flag
 #define harborloungequestdone                          (DAILY_FLAGS_START + 0x20) // Unused Flag
 #define harborloungebreakfastguestlotto                           (DAILY_FLAGS_START + 0x21) // Unused Flag
 #define harborloungelunchguestlotto                           (DAILY_FLAGS_START + 0x22) // Unused Flag
 #define harborloungedinnerguestlotto                           (DAILY_FLAGS_START + 0x23) // Unused Flag
-#define FLAG_UNUSED_0x944                           (DAILY_FLAGS_START + 0x24) // Unused Flag
+#define normandailydiremoneyoffer                           (DAILY_FLAGS_START + 0x24) // Unused Flag
 #define FLAG_UNUSED_0x945                           (DAILY_FLAGS_START + 0x25) // Unused Flag
 #define FLAG_UNUSED_0x946                           (DAILY_FLAGS_START + 0x26) // Unused Flag
 #define FLAG_UNUSED_0x947                           (DAILY_FLAGS_START + 0x27) // Unused Flag

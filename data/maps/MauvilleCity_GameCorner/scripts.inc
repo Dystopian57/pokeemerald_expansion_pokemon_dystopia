@@ -769,7 +769,7 @@ MauvilleCity_GameCorner_EventScript_GachaCommon::
 # 385 "data/maps/MauvilleCity_GameCorner/scripts.pory"
 	waitstate
 # 386 "data/maps/MauvilleCity_GameCorner/scripts.pory"
-	savebgm MUS_DUMMY
+	savebgm MUS_RG_CINNABAR
 # 387 "data/maps/MauvilleCity_GameCorner/scripts.pory"
 	fadedefaultbgm
 # 388 "data/maps/MauvilleCity_GameCorner/scripts.pory"

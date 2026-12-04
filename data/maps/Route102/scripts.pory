@@ -300,7 +300,7 @@ script Route102_ConstructionWorkerFRematch {
 		\pPlease battle me, or I'll die of\nboredom!"}
 
 	text ConstructionWorkerF102_Outro{
-		"Well, that was some short-lived fun.\pCouldn't you beat me more slowly?"}
+		"Well, that was some short-lived fun.\nCouldn't you beat me more slowly?"}
 
 	text ConstructionWorkerF102_Intro2{
 		"There you are - I've been preparing\nmy counterattack! CHAAARGE!"}
@@ -573,18 +573,182 @@ script Route102Scientistfollowchat {
 		release
 	}
 
+
+
 	script Route102Excavator {
-		lock
-		msgbox (format("An excavating machine. The elements have began to damage the paintjob."))
-		release
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox (format("An excavating machine. The elements have began to damage the paintjob.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (51, 8, 9)}
+	release
+
 	}
 
-	script Route102Bulldozer {
-		lock
-		msgbox (format("A bulldozer. There's no surrounding tracks - must have been stil for
-		some time."))
+
+
+
+	script Route102ExcavatorFuelScooper {
+	
+	lock
+
+	if (flag(route102excavatorfuel))
+
+	{msgbox(format("Already scoped fuel from this vehicle. Its tank is empty."))
+	goto (endoffuelscooper3)}
+
+	if (!flag(route102excavatorfuel))
+
+	{
+
+    if(var(VAR_FUELSCOOPERLEVEL) == 4)
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
+	goto (endoffuelscooper3)}
+
+	msgbox(format("This vehicle might have fuel...\nUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+
+			closemessage
+
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+
+
+			addvar (VAR_FUELSCOOPERLEVEL, + 1)
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 1){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 2){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 3){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three quarters full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 4){
+			playfanfare (MUS_RG_PHOTO)
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely full!"))
+			}
+
+			setflag (FLAG_TEMP_HIDE_FOLLOWER)
+			hidefollower
+
+			clearflag (route102excavatormons)
+			addobject (6)
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_left))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_left))
+			waitmovement
+
+			setvar(VAR_0x8004, 2)  //@ vertical pan
+			setvar(VAR_0x8005, 6)  //@ horizontal pan
+			setvar(VAR_0x8006, 4)  //@ num shakes
+			setvar(VAR_0x8007, 4)  //@ shake delay
+			playse (SE_M_DIG)
+			special(ShakeCamera)
+		
+			waitse
+
+			addobject (2)
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_left))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_left))
+			waitmovement
+
+			setvar(VAR_0x8004, 2)  //@ vertical pan
+			setvar(VAR_0x8005, 6)  //@ horizontal pan
+			setvar(VAR_0x8006, 4)  //@ num shakes
+			setvar(VAR_0x8007, 4)  //@ shake delay
+			playse (SE_M_DIG)
+			special(ShakeCamera)
+
+			waitse
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_right))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_right))
+			waitmovement
+
+
+			msgbox(format("Two Trapinch were nestling under the excavator!"))
+
+			playmoncry (SPECIES_TRAPINCH, CRY_MODE_HIGH_PITCH)
+
+			msgbox(format("Disturbed by the noise, they attack!"))
+
+			setwilddoubleflag
+			setwildbattle (SPECIES_TRAPINCH, 13, ITEM_NONE, SPECIES_TRAPINCH, 13, ITEM_NONE)
+			dowildbattle
+
+			setvar(VAR_0x8004, 2)  //@ vertical pan
+			setvar(VAR_0x8005, 6)  //@ horizontal pan
+			setvar(VAR_0x8006, 4)  //@ num shakes
+			setvar(VAR_0x8007, 4)  //@ shake delay
+			playse (SE_M_DIG)
+			special(ShakeCamera)
+			removeobject (2)
+			waitse
+
+			setvar(VAR_0x8004, 2)  //@ vertical pan
+			setvar(VAR_0x8005, 6)  //@ horizontal pan
+			setvar(VAR_0x8006, 4)  //@ num shakes
+			setvar(VAR_0x8007, 4)  //@ shake delay
+			playse (SE_M_DIG)
+			special(ShakeCamera)
+			removeobject (6)
+			waitse
+
+			setflag (route102excavatormons)
+			setflag (route102excavatorfuel)
+
+			clearflag (FLAG_TEMP_HIDE_FOLLOWER)
+
+			}
+
+			}
+
+		endoffuelscooper3:
 		release
+
+}
+
+
+
+
+
+	script Route102Bulldozer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{	msgbox (format("A bulldozer. There's no surrounding tracks - must have been stil for
+		some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel...
+	\pBut there's no way to reach the fuel cap and check."))
+	dofieldeffectsparkle (40, 11, 9)}
+	release
+
 	}
+
+	
 
 	script Route102Crane {
 		lock

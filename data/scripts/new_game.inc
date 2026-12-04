@@ -333,5 +333,15 @@ EventScript_ResetAllMapFlags::
 	setflag harborbreakfasttakeaway
 	setflag harborlunchtakeaway
 	setflag harbordinnertakeaway
+	setflag angryfuelownertwo
+	setflag route102excavatormons
+    setflag swinubatwallysclinic
+    setflag cuboneatwallysclinic
+    setflag numelatwallysclinic
+    setflag shuckleatwallysclinic
+    setflag scraggyatwallysclinic
+	setflag wallydailysecondpoke
+	setflag wallydailythirdpoke
+
 	call EventScript_ResetAllBerries
 	end

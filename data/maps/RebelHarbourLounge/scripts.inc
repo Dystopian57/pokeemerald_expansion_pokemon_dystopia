@@ -275,7 +275,7 @@ RebelHarborLoungeClerkOverCounter::
 # 175 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox RebelHarborLoungeClerkOverCounter_Text_0
 # 176 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborTouristAsksRebento_Movement_1
+	applymovement 4, RebelHarborLoungeClerkOverCounter_Movement_0
 # 177 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 # 178 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -381,7 +381,7 @@ harborloungeclerkrevieworders:
 # 411 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 412 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_5
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_3
 # 413 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 414 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -404,7 +404,7 @@ proceedtotable2:
 # 542 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 543 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_6
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_4
 # 544 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 545 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -442,7 +442,7 @@ proceedtotable3:
 # 1015 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 1016 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_7
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_5
 # 1017 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 1018 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -482,7 +482,7 @@ finishedwaiterorderrelay:
 # 1475 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 1476 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_8
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_6
 # 1477 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 1478 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -524,7 +524,7 @@ RebelHarborLoungeClerk_468:
 # 1662 "data/maps/RebelHarbourLounge/scripts.pory"
 	playbgm MUS_CONTEST_RESULTS, TRUE
 # 1664 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_9
+	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_7
 # 1666 "data/maps/RebelHarbourLounge/scripts.pory"
 	hidefollower
 # 1667 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -538,7 +538,7 @@ RebelHarborLoungeClerk_468:
 # 1677 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 1678 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_10
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_8
 # 1679 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 1680 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -578,15 +578,15 @@ RebelHarborLoungeClerk_555:
 # 2301 "data/maps/RebelHarbourLounge/scripts.pory"
 	special SpawnCameraObject
 # 2302 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_14
+	applymovement OBJ_EVENT_ID_CAMERA, RebelHarborLoungeClerk_Movement_12
 # 2303 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
 # 2304 "data/maps/RebelHarbourLounge/scripts.pory"
 	special RemoveCameraObject
 # 2307 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_15
+	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_13
 # 2308 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_FOLLOWER, RebelHarborLoungeClerk_Movement_15
+	applymovement OBJ_EVENT_ID_FOLLOWER, RebelHarborLoungeClerk_Movement_13
 # 2309 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_FOLLOWER
 # 2312 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -1287,9 +1287,9 @@ RebelHarborLoungeClerk_193:
 # 296 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement
 # 298 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_2
+	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborTouristAsksRebento_Movement_1
 # 299 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_2
+	applymovement 4, RebelHarborTouristAsksRebento_Movement_1
 # 300 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 # 302 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -1297,7 +1297,7 @@ RebelHarborLoungeClerk_193:
 # 304 "data/maps/RebelHarbourLounge/scripts.pory"
 	closemessage
 # 306 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_3
+	applymovement 4, RebelHarborLoungeClerkOverCounter_Movement_0
 # 307 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 	goto RebelHarborLoungeClerk_159
@@ -1422,13 +1422,13 @@ RebelHarborLoungeClerk_226:
 # 327 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitse
 # 329 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 47, RebelHarborLoungeClerk_Movement_4
+	applymovement 47, RebelHarborLoungeClerk_Movement_2
 # 330 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement
 # 332 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_2
+	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborTouristAsksRebento_Movement_1
 # 333 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_2
+	applymovement 4, RebelHarborTouristAsksRebento_Movement_1
 # 334 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 # 336 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -1436,7 +1436,7 @@ RebelHarborLoungeClerk_226:
 # 338 "data/maps/RebelHarbourLounge/scripts.pory"
 	closemessage
 # 340 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_3
+	applymovement 4, RebelHarborLoungeClerkOverCounter_Movement_0
 # 341 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 	goto RebelHarborLoungeClerk_189
@@ -1560,9 +1560,9 @@ RebelHarborLoungeClerk_256:
 # 370 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement
 # 372 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborLoungeClerk_Movement_2
+	applymovement OBJ_EVENT_ID_PLAYER, RebelHarborTouristAsksRebento_Movement_1
 # 373 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_2
+	applymovement 4, RebelHarborTouristAsksRebento_Movement_1
 # 374 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 # 376 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -1570,7 +1570,7 @@ RebelHarborLoungeClerk_256:
 # 378 "data/maps/RebelHarbourLounge/scripts.pory"
 	closemessage
 # 380 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_3
+	applymovement 4, RebelHarborLoungeClerkOverCounter_Movement_0
 # 381 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 4
 	goto RebelHarborLoungeClerk_222
@@ -2323,7 +2323,7 @@ RebelHarborLoungeClerk_478:
 # 1691 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1692 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 7, RebelHarborLoungeClerk_Movement_11
+	applymovement 7, RebelHarborLoungeClerk_Movement_9
 # 1693 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 7
 	goto RebelHarborLoungeClerk_477
@@ -2362,7 +2362,7 @@ RebelHarborLoungeClerk_484:
 # 1742 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1743 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 7, RebelHarborLoungeClerk_Movement_12
+	applymovement 7, RebelHarborLoungeClerk_Movement_10
 # 1744 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 7
 	goto RebelHarborLoungeClerk_483
@@ -2371,7 +2371,7 @@ RebelHarborLoungeClerk_487:
 # 1698 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1699 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 15, RebelHarborLoungeClerk_Movement_11
+	applymovement 15, RebelHarborLoungeClerk_Movement_9
 # 1700 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 15
 	goto RebelHarborLoungeClerk_486
@@ -2405,13 +2405,13 @@ RebelHarborLoungeClerk_493:
 # 1796 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1797 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_11
+	applymovement 18, RebelHarborLoungeClerk_Movement_9
 # 1798 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
 # 1800 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1801 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 19, RebelHarborLoungeClerk_Movement_11
+	applymovement 19, RebelHarborLoungeClerk_Movement_9
 # 1802 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 19
 	goto RebelHarborLoungeClerk_492
@@ -2420,7 +2420,7 @@ RebelHarborLoungeClerk_496:
 # 1749 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1750 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 15, RebelHarborLoungeClerk_Movement_12
+	applymovement 15, RebelHarborLoungeClerk_Movement_10
 # 1751 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 15
 	goto RebelHarborLoungeClerk_495
@@ -2429,7 +2429,7 @@ RebelHarborLoungeClerk_499:
 # 1705 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1706 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 28, RebelHarborLoungeClerk_Movement_11
+	applymovement 28, RebelHarborLoungeClerk_Movement_9
 # 1707 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 28
 	goto RebelHarborLoungeClerk_498
@@ -2463,13 +2463,13 @@ RebelHarborLoungeClerk_505:
 # 1893 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1894 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_13
+	applymovement 18, RebelHarborLoungeClerk_Movement_11
 # 1895 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
 # 1897 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1898 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 19, RebelHarborLoungeClerk_Movement_13
+	applymovement 19, RebelHarborLoungeClerk_Movement_11
 # 1899 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 19
 	goto RebelHarborLoungeClerk_504
@@ -2478,13 +2478,13 @@ RebelHarborLoungeClerk_508:
 # 1807 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1808 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 49, RebelHarborLoungeClerk_Movement_11
+	applymovement 49, RebelHarborLoungeClerk_Movement_9
 # 1809 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 49
 # 1811 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1812 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 50, RebelHarborLoungeClerk_Movement_11
+	applymovement 50, RebelHarborLoungeClerk_Movement_9
 # 1813 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 50
 	goto RebelHarborLoungeClerk_507
@@ -2493,7 +2493,7 @@ RebelHarborLoungeClerk_511:
 # 1756 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1757 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 28, RebelHarborLoungeClerk_Movement_12
+	applymovement 28, RebelHarborLoungeClerk_Movement_10
 # 1758 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 28
 	goto RebelHarborLoungeClerk_510
@@ -2502,7 +2502,7 @@ RebelHarborLoungeClerk_514:
 # 1712 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1713 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 29, RebelHarborLoungeClerk_Movement_11
+	applymovement 29, RebelHarborLoungeClerk_Movement_9
 # 1714 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 29
 	goto RebelHarborLoungeClerk_513
@@ -2539,13 +2539,13 @@ RebelHarborLoungeClerk_520:
 # 1970 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1971 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_12
+	applymovement 18, RebelHarborLoungeClerk_Movement_10
 # 1972 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
 # 1974 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1975 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 19, RebelHarborLoungeClerk_Movement_12
+	applymovement 19, RebelHarborLoungeClerk_Movement_10
 # 1976 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 19
 	goto RebelHarborLoungeClerk_519
@@ -2554,13 +2554,13 @@ RebelHarborLoungeClerk_523:
 # 1904 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1905 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 49, RebelHarborLoungeClerk_Movement_13
+	applymovement 49, RebelHarborLoungeClerk_Movement_11
 # 1906 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 49
 # 1908 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1909 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 50, RebelHarborLoungeClerk_Movement_13
+	applymovement 50, RebelHarborLoungeClerk_Movement_11
 # 1910 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 50
 	goto RebelHarborLoungeClerk_522
@@ -2569,13 +2569,13 @@ RebelHarborLoungeClerk_526:
 # 1820 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1821 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_11
+	applymovement 18, RebelHarborLoungeClerk_Movement_9
 # 1822 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
 # 1824 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1825 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 19, RebelHarborLoungeClerk_Movement_11
+	applymovement 19, RebelHarborLoungeClerk_Movement_9
 # 1826 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 19
 	goto RebelHarborLoungeClerk_525
@@ -2584,7 +2584,7 @@ RebelHarborLoungeClerk_529:
 # 1763 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1764 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 29, RebelHarborLoungeClerk_Movement_12
+	applymovement 29, RebelHarborLoungeClerk_Movement_10
 # 1765 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 29
 	goto RebelHarborLoungeClerk_528
@@ -2593,7 +2593,7 @@ RebelHarborLoungeClerk_532:
 # 1719 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1720 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 27, RebelHarborLoungeClerk_Movement_11
+	applymovement 27, RebelHarborLoungeClerk_Movement_9
 # 1721 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 27
 	goto RebelHarborLoungeClerk_531
@@ -2627,19 +2627,19 @@ RebelHarborLoungeClerk_538:
 # 2051 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2052 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 36, RebelHarborLoungeClerk_Movement_11
+	applymovement 36, RebelHarborLoungeClerk_Movement_9
 # 2053 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 36
 # 2055 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2056 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 34, RebelHarborLoungeClerk_Movement_11
+	applymovement 34, RebelHarborLoungeClerk_Movement_9
 # 2057 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 34
 # 2059 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2060 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_11
+	applymovement 54, RebelHarborLoungeClerk_Movement_9
 # 2061 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_537
@@ -2648,13 +2648,13 @@ RebelHarborLoungeClerk_541:
 # 1981 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1982 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 49, RebelHarborLoungeClerk_Movement_12
+	applymovement 49, RebelHarborLoungeClerk_Movement_10
 # 1983 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 49
 # 1985 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1986 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 50, RebelHarborLoungeClerk_Movement_12
+	applymovement 50, RebelHarborLoungeClerk_Movement_10
 # 1987 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 50
 	goto RebelHarborLoungeClerk_540
@@ -2663,13 +2663,13 @@ RebelHarborLoungeClerk_544:
 # 1916 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1917 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 23, RebelHarborLoungeClerk_Movement_13
+	applymovement 23, RebelHarborLoungeClerk_Movement_11
 # 1918 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 23
 # 1920 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1921 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 24, RebelHarborLoungeClerk_Movement_13
+	applymovement 24, RebelHarborLoungeClerk_Movement_11
 # 1922 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 24
 	goto RebelHarborLoungeClerk_543
@@ -2678,13 +2678,13 @@ RebelHarborLoungeClerk_547:
 # 1831 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1832 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 23, RebelHarborLoungeClerk_Movement_11
+	applymovement 23, RebelHarborLoungeClerk_Movement_9
 # 1833 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 23
 # 1835 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1836 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 24, RebelHarborLoungeClerk_Movement_11
+	applymovement 24, RebelHarborLoungeClerk_Movement_9
 # 1837 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 24
 	goto RebelHarborLoungeClerk_546
@@ -2693,7 +2693,7 @@ RebelHarborLoungeClerk_550:
 # 1770 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1771 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 27, RebelHarborLoungeClerk_Movement_12
+	applymovement 27, RebelHarborLoungeClerk_Movement_10
 # 1772 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 27
 	goto RebelHarborLoungeClerk_549
@@ -2702,7 +2702,7 @@ RebelHarborLoungeClerk_553:
 # 1726 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1727 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 6, RebelHarborLoungeClerk_Movement_11
+	applymovement 6, RebelHarborLoungeClerk_Movement_9
 # 1728 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 6
 	goto RebelHarborLoungeClerk_552
@@ -2736,19 +2736,19 @@ RebelHarborLoungeClerk_559:
 # 2143 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2144 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 36, RebelHarborLoungeClerk_Movement_13
+	applymovement 36, RebelHarborLoungeClerk_Movement_11
 # 2145 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 36
 # 2147 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2148 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 34, RebelHarborLoungeClerk_Movement_13
+	applymovement 34, RebelHarborLoungeClerk_Movement_11
 # 2149 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 34
 # 2151 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2152 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_13
+	applymovement 54, RebelHarborLoungeClerk_Movement_11
 # 2153 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_558
@@ -2757,13 +2757,13 @@ RebelHarborLoungeClerk_562:
 # 2066 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2067 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 46, RebelHarborLoungeClerk_Movement_11
+	applymovement 46, RebelHarborLoungeClerk_Movement_9
 # 2068 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 46
 # 2070 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2071 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_11
+	applymovement 54, RebelHarborLoungeClerk_Movement_9
 # 2072 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_561
@@ -2772,13 +2772,13 @@ RebelHarborLoungeClerk_565:
 # 1993 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1994 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 23, RebelHarborLoungeClerk_Movement_12
+	applymovement 23, RebelHarborLoungeClerk_Movement_10
 # 1995 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 23
 # 1997 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1998 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 24, RebelHarborLoungeClerk_Movement_12
+	applymovement 24, RebelHarborLoungeClerk_Movement_10
 # 1999 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 24
 	goto RebelHarborLoungeClerk_564
@@ -2787,13 +2787,13 @@ RebelHarborLoungeClerk_568:
 # 1927 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1928 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 48, RebelHarborLoungeClerk_Movement_13
+	applymovement 48, RebelHarborLoungeClerk_Movement_11
 # 1929 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 48
 # 1931 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1932 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 51, RebelHarborLoungeClerk_Movement_13
+	applymovement 51, RebelHarborLoungeClerk_Movement_11
 # 1933 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 51
 	goto RebelHarborLoungeClerk_567
@@ -2802,13 +2802,13 @@ RebelHarborLoungeClerk_571:
 # 1846 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1847 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 16, RebelHarborLoungeClerk_Movement_11
+	applymovement 16, RebelHarborLoungeClerk_Movement_9
 # 1848 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 16
 # 1850 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1851 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 20, RebelHarborLoungeClerk_Movement_11
+	applymovement 20, RebelHarborLoungeClerk_Movement_9
 # 1852 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 20
 	goto RebelHarborLoungeClerk_570
@@ -2817,7 +2817,7 @@ RebelHarborLoungeClerk_574:
 # 1777 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 1778 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 6, RebelHarborLoungeClerk_Movement_12
+	applymovement 6, RebelHarborLoungeClerk_Movement_10
 # 1779 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 6
 	goto RebelHarborLoungeClerk_573
@@ -2831,19 +2831,19 @@ RebelHarborLoungeClerk_580:
 # 2225 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2226 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 36, RebelHarborLoungeClerk_Movement_12
+	applymovement 36, RebelHarborLoungeClerk_Movement_10
 # 2227 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 36
 # 2229 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2230 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 34, RebelHarborLoungeClerk_Movement_12
+	applymovement 34, RebelHarborLoungeClerk_Movement_10
 # 2231 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 34
 # 2233 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2234 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_12
+	applymovement 54, RebelHarborLoungeClerk_Movement_10
 # 2235 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_579
@@ -2852,13 +2852,13 @@ RebelHarborLoungeClerk_583:
 # 2158 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2159 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 46, RebelHarborLoungeClerk_Movement_13
+	applymovement 46, RebelHarborLoungeClerk_Movement_11
 # 2160 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 46
 # 2162 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2163 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_13
+	applymovement 54, RebelHarborLoungeClerk_Movement_11
 # 2164 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_582
@@ -2867,7 +2867,7 @@ RebelHarborLoungeClerk_586:
 # 2079 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2080 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 56, RebelHarborLoungeClerk_Movement_11
+	applymovement 56, RebelHarborLoungeClerk_Movement_9
 # 2081 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 56
 	goto RebelHarborLoungeClerk_585
@@ -2876,13 +2876,13 @@ RebelHarborLoungeClerk_589:
 # 2004 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2005 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 48, RebelHarborLoungeClerk_Movement_12
+	applymovement 48, RebelHarborLoungeClerk_Movement_10
 # 2006 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 48
 # 2008 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2009 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 51, RebelHarborLoungeClerk_Movement_12
+	applymovement 51, RebelHarborLoungeClerk_Movement_10
 # 2010 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 51
 	goto RebelHarborLoungeClerk_588
@@ -2891,13 +2891,13 @@ RebelHarborLoungeClerk_592:
 # 1940 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1941 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 16, RebelHarborLoungeClerk_Movement_13
+	applymovement 16, RebelHarborLoungeClerk_Movement_11
 # 1942 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 16
 # 1944 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1945 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 20, RebelHarborLoungeClerk_Movement_13
+	applymovement 20, RebelHarborLoungeClerk_Movement_11
 # 1946 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 20
 	goto RebelHarborLoungeClerk_591
@@ -2906,13 +2906,13 @@ RebelHarborLoungeClerk_595:
 # 1857 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1858 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 25, RebelHarborLoungeClerk_Movement_11
+	applymovement 25, RebelHarborLoungeClerk_Movement_9
 # 1859 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 25
 # 1861 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 1862 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 26, RebelHarborLoungeClerk_Movement_11
+	applymovement 26, RebelHarborLoungeClerk_Movement_9
 # 1863 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 26
 	goto RebelHarborLoungeClerk_594
@@ -2942,13 +2942,13 @@ RebelHarborLoungeClerk_601:
 # 2240 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2241 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 46, RebelHarborLoungeClerk_Movement_12
+	applymovement 46, RebelHarborLoungeClerk_Movement_10
 # 2242 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 46
 # 2244 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2245 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborLoungeClerk_Movement_12
+	applymovement 54, RebelHarborLoungeClerk_Movement_10
 # 2246 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 54
 	goto RebelHarborLoungeClerk_600
@@ -2957,7 +2957,7 @@ RebelHarborLoungeClerk_604:
 # 2170 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2171 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 56, RebelHarborLoungeClerk_Movement_13
+	applymovement 56, RebelHarborLoungeClerk_Movement_11
 # 2172 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 56
 	goto RebelHarborLoungeClerk_603
@@ -2966,13 +2966,13 @@ RebelHarborLoungeClerk_607:
 # 2087 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2088 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 52, RebelHarborLoungeClerk_Movement_11
+	applymovement 52, RebelHarborLoungeClerk_Movement_9
 # 2089 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 52
 # 2091 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2092 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 53, RebelHarborLoungeClerk_Movement_11
+	applymovement 53, RebelHarborLoungeClerk_Movement_9
 # 2093 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 53
 	goto RebelHarborLoungeClerk_606
@@ -2981,13 +2981,13 @@ RebelHarborLoungeClerk_610:
 # 2017 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2018 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 16, RebelHarborLoungeClerk_Movement_12
+	applymovement 16, RebelHarborLoungeClerk_Movement_10
 # 2019 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 16
 # 2021 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2022 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 20, RebelHarborLoungeClerk_Movement_12
+	applymovement 20, RebelHarborLoungeClerk_Movement_10
 # 2023 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 20
 	goto RebelHarborLoungeClerk_609
@@ -2996,20 +2996,20 @@ RebelHarborLoungeClerk_613:
 # 1951 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1952 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, RebelHarborLoungeClerk_Movement_13
+	applymovement 21, RebelHarborLoungeClerk_Movement_11
 # 1953 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 # 1955 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 1956 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_13
+	applymovement 22, RebelHarborLoungeClerk_Movement_11
 # 1957 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 22
 	goto RebelHarborLoungeClerk_612
 
 RebelHarborLoungeClerk_616:
 # 1872 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 23, RebelHarborLoungeClerk_Movement_2
+	applymovement 23, RebelHarborTouristAsksRebento_Movement_1
 # 1873 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 23
 # 1874 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -3041,7 +3041,7 @@ RebelHarborLoungeClerk_622:
 # 2252 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2253 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 56, RebelHarborLoungeClerk_Movement_12
+	applymovement 56, RebelHarborLoungeClerk_Movement_10
 # 2254 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 56
 	goto RebelHarborLoungeClerk_621
@@ -3050,13 +3050,13 @@ RebelHarborLoungeClerk_625:
 # 2178 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2179 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 52, RebelHarborLoungeClerk_Movement_13
+	applymovement 52, RebelHarborLoungeClerk_Movement_11
 # 2180 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 52
 # 2182 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2183 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 53, RebelHarborLoungeClerk_Movement_13
+	applymovement 53, RebelHarborLoungeClerk_Movement_11
 # 2184 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 53
 	goto RebelHarborLoungeClerk_624
@@ -3065,13 +3065,13 @@ RebelHarborLoungeClerk_628:
 # 2101 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2102 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 5, RebelHarborLoungeClerk_Movement_11
+	applymovement 5, RebelHarborLoungeClerk_Movement_9
 # 2103 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 5
 # 2105 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2106 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 55, RebelHarborLoungeClerk_Movement_11
+	applymovement 55, RebelHarborLoungeClerk_Movement_9
 # 2107 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 55
 	goto RebelHarborLoungeClerk_627
@@ -3080,20 +3080,20 @@ RebelHarborLoungeClerk_631:
 # 2028 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2029 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 25, RebelHarborLoungeClerk_Movement_12
+	applymovement 25, RebelHarborLoungeClerk_Movement_10
 # 2030 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 25
 # 2032 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2033 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 26, RebelHarborLoungeClerk_Movement_12
+	applymovement 26, RebelHarborLoungeClerk_Movement_10
 # 2034 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 26
 	goto RebelHarborLoungeClerk_630
 
 RebelHarborLoungeClerk_633:
 # 1879 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_3
+	applymovement 18, RebelHarborLoungeClerkOverCounter_Movement_0
 # 1880 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
 # 1881 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -3125,13 +3125,13 @@ RebelHarborLoungeClerk_639:
 # 2259 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2260 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 52, RebelHarborLoungeClerk_Movement_12
+	applymovement 52, RebelHarborLoungeClerk_Movement_10
 # 2261 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 52
 # 2263 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2264 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 53, RebelHarborLoungeClerk_Movement_12
+	applymovement 53, RebelHarborLoungeClerk_Movement_10
 # 2265 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 53
 	goto RebelHarborLoungeClerk_638
@@ -3140,13 +3140,13 @@ RebelHarborLoungeClerk_642:
 # 2192 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2193 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 5, RebelHarborLoungeClerk_Movement_13
+	applymovement 5, RebelHarborLoungeClerk_Movement_11
 # 2194 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 5
 # 2196 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2197 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 55, RebelHarborLoungeClerk_Movement_13
+	applymovement 55, RebelHarborLoungeClerk_Movement_11
 # 2198 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 55
 	goto RebelHarborLoungeClerk_641
@@ -3155,13 +3155,13 @@ RebelHarborLoungeClerk_645:
 # 2114 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2115 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_11
+	applymovement 22, RebelHarborLoungeClerk_Movement_9
 # 2116 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 22
 # 2118 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_SWAGGER2
 # 2119 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, RebelHarborLoungeClerk_Movement_11
+	applymovement 21, RebelHarborLoungeClerk_Movement_9
 # 2120 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 	goto RebelHarborLoungeClerk_644
@@ -3191,13 +3191,13 @@ RebelHarborLoungeClerk_651:
 # 2272 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2273 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 5, RebelHarborLoungeClerk_Movement_12
+	applymovement 5, RebelHarborLoungeClerk_Movement_10
 # 2274 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 5
 # 2276 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2277 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 55, RebelHarborLoungeClerk_Movement_12
+	applymovement 55, RebelHarborLoungeClerk_Movement_10
 # 2278 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 55
 	goto RebelHarborLoungeClerk_650
@@ -3206,20 +3206,20 @@ RebelHarborLoungeClerk_654:
 # 2205 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2206 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_13
+	applymovement 22, RebelHarborLoungeClerk_Movement_11
 # 2207 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 # 2209 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_METRONOME
 # 2210 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_13
+	applymovement 22, RebelHarborLoungeClerk_Movement_11
 # 2211 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 	goto RebelHarborLoungeClerk_653
 
 RebelHarborLoungeClerk_657:
 # 2128 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 52, RebelHarborLoungeClerk_Movement_2
+	applymovement 52, RebelHarborTouristAsksRebento_Movement_1
 # 2129 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 52
 # 2130 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -3249,13 +3249,13 @@ RebelHarborLoungeClerk_663:
 # 2285 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2286 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_12
+	applymovement 22, RebelHarborLoungeClerk_Movement_10
 # 2287 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 # 2289 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_ATTRACT
 # 2290 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_12
+	applymovement 22, RebelHarborLoungeClerk_Movement_10
 # 2291 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
 	goto RebelHarborLoungeClerk_662
@@ -3774,7 +3774,7 @@ PetalburgHarbourTakeAwayDinnerSharpy_2:
 # 2784 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTakeAwayDinnerSharpy_Text_0
 # 2786 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 30, RebelHarborTouristAsksRebento_Movement_1
+	applymovement 30, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 # 2787 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 31, RebelHarborTouristAsksRebento_Movement_1
 # 2788 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -3942,7 +3942,7 @@ PetalburgHarbourTakeAwayDinnerCamelia_2:
 # 2876 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTakeAwayDinnerCamelia_Text_3
 # 2879 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 31, RebelHarborLoungeClerk_Movement_9
+	applymovement 31, RebelHarborLoungeClerkOverCounter_Movement_0
 # 2880 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 31
 # 2881 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -3999,13 +3999,13 @@ PetalburgHarbourTable1YoungFatManGuestBreakfast_1:
 # 2952 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1YoungFatManGuestBreakfast_5
 PetalburgHarbourTable1YoungFatManGuestBreakfast_4:
-# 2977 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 7, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 # 2978 "data/maps/RebelHarbourLounge/scripts.pory"
-	waitmovement 7
+	applymovement 7, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 # 2979 "data/maps/RebelHarbourLounge/scripts.pory"
-	goto PetalburgHarbourOrderChecker
+	waitmovement 7
 # 2980 "data/maps/RebelHarbourLounge/scripts.pory"
+	goto PetalburgHarbourOrderChecker
+# 2981 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
@@ -4043,2167 +4043,2187 @@ PetalburgHarbourTable1YoungFatManGuestBreakfast_13:
 PetalburgHarbourTable1YoungFatManGuestBreakfast_15:
 # 2971 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_3
-# 2972 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2973 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonefirstcorrectbreakfast
 	goto PetalburgHarbourTable1YoungFatManGuestBreakfast_4
 
 
 PetalburgHarbourTable1OldFatManGuestBreakfast::
-# 2984 "data/maps/RebelHarbourLounge/scripts.pory"
-	lock
 # 2985 "data/maps/RebelHarbourLounge/scripts.pory"
+	lock
+# 2986 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 27, RebelHarborTouristAsksRebento_Movement_0
-# 2988 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2989 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable1OldFatManGuestBreakfast_2
 PetalburgHarbourTable1OldFatManGuestBreakfast_1:
-# 2995 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2996 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1OldFatManGuestBreakfast_5
 PetalburgHarbourTable1OldFatManGuestBreakfast_4:
-# 3025 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 27, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 # 3026 "data/maps/RebelHarbourLounge/scripts.pory"
-	waitmovement 27
+	applymovement 27, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 # 3027 "data/maps/RebelHarbourLounge/scripts.pory"
-	goto PetalburgHarbourOrderChecker
+	waitmovement 27
 # 3028 "data/maps/RebelHarbourLounge/scripts.pory"
+	goto PetalburgHarbourOrderChecker
+# 3029 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_2:
-# 2991 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2992 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_0
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_1
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_5:
-# 2999 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3000 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestBreakfast_8
 PetalburgHarbourTable1OldFatManGuestBreakfast_7:
-# 3006 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3007 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestBreakfast_10
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_4
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_8:
-# 3002 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3003 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_1
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_7
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_10:
-# 3010 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3011 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestBreakfast_13
 PetalburgHarbourTable1OldFatManGuestBreakfast_12:
-# 3016 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3017 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestBreakfast_15
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_4
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_13:
-# 3012 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_2
 # 3013 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_2
+# 3014 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_12
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_15:
-# 3018 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_3
 # 3019 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_3
+# 3020 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestBreakfast_4
 
 
 PetalburgHarbourTable1YoungFatManGuestLunch::
-# 3034 "data/maps/RebelHarbourLounge/scripts.pory"
-	lock
 # 3035 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 15, RebelHarborTouristAsksRebento_Movement_0
+	lock
 # 3036 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 15, RebelHarborTouristAsksRebento_Movement_0
+# 3037 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable1YoungFatManGuestLunch_2
 PetalburgHarbourTable1YoungFatManGuestLunch_1:
-# 3040 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3041 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1YoungFatManGuestLunch_5
 PetalburgHarbourTable1YoungFatManGuestLunch_4:
-# 3065 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3081 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 15, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3066 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3082 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 15
-# 3067 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3083 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3068 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3084 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable1YoungFatManGuestLunch_2:
-# 3038 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3039 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_0
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_1
 
 PetalburgHarbourTable1YoungFatManGuestLunch_5:
-# 3042 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3043 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable1YoungFatManGuestLunch_8
 PetalburgHarbourTable1YoungFatManGuestLunch_7:
-# 3048 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3049 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable1YoungFatManGuestLunch_10
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_4
 
 PetalburgHarbourTable1YoungFatManGuestLunch_8:
-# 3044 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3045 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_1
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_7
 
 PetalburgHarbourTable1YoungFatManGuestLunch_10:
-# 3052 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3053 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tableonefirstcorrectbreakfast, PetalburgHarbourTable1YoungFatManGuestLunch_13
 PetalburgHarbourTable1YoungFatManGuestLunch_12:
-# 3057 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3058 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tableonefirstcorrectbreakfast, PetalburgHarbourTable1YoungFatManGuestLunch_15
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_4
 
 PetalburgHarbourTable1YoungFatManGuestLunch_13:
-# 3054 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3055 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_2
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_12
 
 PetalburgHarbourTable1YoungFatManGuestLunch_15:
-# 3059 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_3
 # 3060 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable1YoungFatManGuestLunch_Text_0
+# 3063 "data/maps/RebelHarbourLounge/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, RebelHarborLoungeClerk_Text_28, RebelHarborLoungeClerk_Text_30
+# 3067 "data/maps/RebelHarbourLounge/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq PetalburgHarbourTable1YoungFatManGuestLunch_18
+PetalburgHarbourTable1YoungFatManGuestLunch_17:
+# 3071 "data/maps/RebelHarbourLounge/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq PetalburgHarbourTable1YoungFatManGuestLunch_21
+PetalburgHarbourTable1YoungFatManGuestLunch_20:
+# 3076 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonefirstcorrectbreakfast
 	goto PetalburgHarbourTable1YoungFatManGuestLunch_4
 
+PetalburgHarbourTable1YoungFatManGuestLunch_18:
+# 3068 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable1YoungFatManGuestLunch_Text_1
+	goto PetalburgHarbourTable1YoungFatManGuestLunch_17
+
+PetalburgHarbourTable1YoungFatManGuestLunch_21:
+# 3072 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable1YoungFatManGuestLunch_Text_2
+	goto PetalburgHarbourTable1YoungFatManGuestLunch_20
+
 
 PetalburgHarbourTable1OldFatManGuestLunch::
-# 3073 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3089 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3074 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3090 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 27, RebelHarborTouristAsksRebento_Movement_0
-# 3077 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3093 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable1OldFatManGuestLunch_2
 PetalburgHarbourTable1OldFatManGuestLunch_1:
-# 3084 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3100 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1OldFatManGuestLunch_5
 PetalburgHarbourTable1OldFatManGuestLunch_4:
-# 3114 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3130 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 27, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3115 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3131 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 27
-# 3116 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3132 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3117 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3133 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable1OldFatManGuestLunch_2:
-# 3080 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3096 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_0
 	goto PetalburgHarbourTable1OldFatManGuestLunch_1
 
 PetalburgHarbourTable1OldFatManGuestLunch_5:
-# 3088 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3104 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestLunch_8
 PetalburgHarbourTable1OldFatManGuestLunch_7:
-# 3095 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3111 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestLunch_10
 	goto PetalburgHarbourTable1OldFatManGuestLunch_4
 
 PetalburgHarbourTable1OldFatManGuestLunch_8:
-# 3091 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3107 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_1
 	goto PetalburgHarbourTable1OldFatManGuestLunch_7
 
 PetalburgHarbourTable1OldFatManGuestLunch_10:
-# 3099 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3115 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestLunch_13
 PetalburgHarbourTable1OldFatManGuestLunch_12:
-# 3105 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3121 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestLunch_15
 	goto PetalburgHarbourTable1OldFatManGuestLunch_4
 
 PetalburgHarbourTable1OldFatManGuestLunch_13:
-# 3101 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3117 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestLunch_Text_0
-# 3102 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3118 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestLunch_12
 
 PetalburgHarbourTable1OldFatManGuestLunch_15:
-# 3107 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3123 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestLunch_Text_1
-# 3108 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3124 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestLunch_4
 
 
 PetalburgHarbourTable1YoungFatManGuestDinner::
-# 3125 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3141 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3126 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3142 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 28, RebelHarborTouristAsksRebento_Movement_0
-# 3127 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3143 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable1YoungFatManGuestDinner_2
 PetalburgHarbourTable1YoungFatManGuestDinner_1:
-# 3131 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3147 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1YoungFatManGuestDinner_5
 PetalburgHarbourTable1YoungFatManGuestDinner_4:
-# 3157 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3173 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 28, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3158 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3174 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 28
-# 3159 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3175 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3160 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3176 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable1YoungFatManGuestDinner_2:
-# 3129 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3145 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestDinner_Text_0
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_1
 
 PetalburgHarbourTable1YoungFatManGuestDinner_5:
-# 3133 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3149 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable1YoungFatManGuestDinner_8
 PetalburgHarbourTable1YoungFatManGuestDinner_7:
-# 3139 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3155 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable1YoungFatManGuestDinner_10
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_4
 
 PetalburgHarbourTable1YoungFatManGuestDinner_8:
-# 3135 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3151 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_1
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_7
 
 PetalburgHarbourTable1YoungFatManGuestDinner_10:
-# 3143 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3159 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tableonefirstcorrectbreakfast, PetalburgHarbourTable1YoungFatManGuestDinner_13
 PetalburgHarbourTable1YoungFatManGuestDinner_12:
-# 3148 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3164 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tableonefirstcorrectbreakfast, PetalburgHarbourTable1YoungFatManGuestDinner_15
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_4
 
 PetalburgHarbourTable1YoungFatManGuestDinner_13:
-# 3145 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3161 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestDinner_Text_1
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_12
 
 PetalburgHarbourTable1YoungFatManGuestDinner_15:
-# 3150 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3166 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1YoungFatManGuestDinner_Text_2
-# 3152 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3168 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonefirstcorrectbreakfast
 	goto PetalburgHarbourTable1YoungFatManGuestDinner_4
 
 
 PetalburgHarbourTable1OldFatManGuestDinner::
-# 3165 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3181 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3166 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3182 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 6, RebelHarborTouristAsksRebento_Movement_0
-# 3169 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3185 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable1OldFatManGuestDinner_2
 PetalburgHarbourTable1OldFatManGuestDinner_1:
-# 3176 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3192 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable1OldFatManGuestDinner_5
 PetalburgHarbourTable1OldFatManGuestDinner_4:
-# 3206 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3222 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 6, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3207 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3223 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 6
-# 3208 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3224 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3209 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3225 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable1OldFatManGuestDinner_2:
-# 3172 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3188 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestDinner_Text_0
 	goto PetalburgHarbourTable1OldFatManGuestDinner_1
 
 PetalburgHarbourTable1OldFatManGuestDinner_5:
-# 3180 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3196 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestDinner_8
 PetalburgHarbourTable1OldFatManGuestDinner_7:
-# 3187 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3203 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable1OldFatManGuestDinner_10
 	goto PetalburgHarbourTable1OldFatManGuestDinner_4
 
 PetalburgHarbourTable1OldFatManGuestDinner_8:
-# 3183 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3199 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestBreakfast_Text_1
 	goto PetalburgHarbourTable1OldFatManGuestDinner_7
 
 PetalburgHarbourTable1OldFatManGuestDinner_10:
-# 3191 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3207 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestDinner_13
 PetalburgHarbourTable1OldFatManGuestDinner_12:
-# 3197 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3213 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tableonesecondcorrectbreakfast, PetalburgHarbourTable1OldFatManGuestDinner_15
 	goto PetalburgHarbourTable1OldFatManGuestDinner_4
 
 PetalburgHarbourTable1OldFatManGuestDinner_13:
-# 3193 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3209 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestDinner_Text_1
-# 3194 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3210 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestDinner_12
 
 PetalburgHarbourTable1OldFatManGuestDinner_15:
-# 3199 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3215 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1OldFatManGuestDinner_Text_2
-# 3200 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3216 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tableonesecondcorrectbreakfast
 	goto PetalburgHarbourTable1OldFatManGuestDinner_4
 
 
 PetalburgHarbourTable2WageSlaveGuest::
-# 3220 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3236 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3221 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3237 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 18, RebelHarborTouristAsksRebento_Movement_0
-# 3224 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3240 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2WageSlaveGuest_2
 PetalburgHarbourTable2WageSlaveGuest_1:
-# 3230 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3246 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2WageSlaveGuest_5
 PetalburgHarbourTable2WageSlaveGuest_4:
-# 3258 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 18, RebelHarborLoungeClerk_Movement_9
-# 3259 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3274 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 18, RebelHarborLoungeClerkOverCounter_Movement_0
+# 3275 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 18
-# 3260 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3276 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3261 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3277 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2WageSlaveGuest_2:
-# 3227 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3243 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2WageSlaveGuest_Text_0
 	goto PetalburgHarbourTable2WageSlaveGuest_1
 
 PetalburgHarbourTable2WageSlaveGuest_5:
-# 3234 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3250 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2WageSlaveGuest_8
 PetalburgHarbourTable2WageSlaveGuest_7:
-# 3241 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3257 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2WageSlaveGuest_10
 	goto PetalburgHarbourTable2WageSlaveGuest_4
 
 PetalburgHarbourTable2WageSlaveGuest_8:
-# 3237 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3253 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2WageSlaveGuest_Text_1
 	goto PetalburgHarbourTable2WageSlaveGuest_7
 
 PetalburgHarbourTable2WageSlaveGuest_10:
-# 3244 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3260 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwofirstcorrectbreakfast, PetalburgHarbourTable2WageSlaveGuest_13
 PetalburgHarbourTable2WageSlaveGuest_12:
-# 3249 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3265 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwofirstcorrectbreakfast, PetalburgHarbourTable2WageSlaveGuest_15
 	goto PetalburgHarbourTable2WageSlaveGuest_4
 
 PetalburgHarbourTable2WageSlaveGuest_13:
-# 3246 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3262 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2WageSlaveGuest_Text_2
 	goto PetalburgHarbourTable2WageSlaveGuest_12
 
 PetalburgHarbourTable2WageSlaveGuest_15:
-# 3251 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3267 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2WageSlaveGuest_Text_3
-# 3252 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3268 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofirstcorrectbreakfast
 	goto PetalburgHarbourTable2WageSlaveGuest_4
 
 
 PetalburgHarbourTable2DaugtherGuest::
-# 3267 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3283 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3268 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3284 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 19, RebelHarborTouristAsksRebento_Movement_0
-# 3270 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3286 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2DaugtherGuest_2
 PetalburgHarbourTable2DaugtherGuest_1:
-# 3278 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3294 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2DaugtherGuest_5
 PetalburgHarbourTable2DaugtherGuest_4:
-# 3331 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 19, RebelHarborLoungeClerk_Movement_9
-# 3332 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3347 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 19, RebelHarborLoungeClerkOverCounter_Movement_0
+# 3348 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 19
-# 3333 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3349 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3334 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3350 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2DaugtherGuest_2:
-# 3273 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3289 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_0
 	goto PetalburgHarbourTable2DaugtherGuest_1
 
 PetalburgHarbourTable2DaugtherGuest_5:
-# 3283 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3299 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2DaugtherGuest_8
 PetalburgHarbourTable2DaugtherGuest_7:
-# 3291 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3307 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2DaugtherGuest_10
 	goto PetalburgHarbourTable2DaugtherGuest_4
 
 PetalburgHarbourTable2DaugtherGuest_8:
-# 3286 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3302 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_1
 	goto PetalburgHarbourTable2DaugtherGuest_7
 
 PetalburgHarbourTable2DaugtherGuest_10:
-# 3295 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3311 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwosecondcorrectbreakfast, PetalburgHarbourTable2DaugtherGuest_13
 PetalburgHarbourTable2DaugtherGuest_12:
-# 3307 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3323 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwosecondcorrectbreakfast, PetalburgHarbourTable2DaugtherGuest_15
 	goto PetalburgHarbourTable2DaugtherGuest_4
 
 PetalburgHarbourTable2DaugtherGuest_13:
-# 3296 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3312 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 3297 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3313 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable2DaugtherGuest_18
 PetalburgHarbourTable2DaugtherGuest_17:
-# 3301 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3317 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable2DaugtherGuest_23
 	goto PetalburgHarbourTable2DaugtherGuest_12
 
 PetalburgHarbourTable2DaugtherGuest_15:
-# 3309 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3325 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_4
-# 3312 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3328 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHarbourTakeAwayLunchNorman_Text_3, PetalburgHarbourTakeAwayLunchNorman_Text_4
-# 3316 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3332 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourTable2DaugtherGuest_21
 PetalburgHarbourTable2DaugtherGuest_20:
-# 3320 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3336 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHarbourTable2DaugtherGuest_26
 PetalburgHarbourTable2DaugtherGuest_25:
-# 3324 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3340 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwosecondcorrectbreakfast
 	goto PetalburgHarbourTable2DaugtherGuest_4
 
 PetalburgHarbourTable2DaugtherGuest_18:
-# 3298 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3314 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_2
 	goto PetalburgHarbourTable2DaugtherGuest_17
 
 PetalburgHarbourTable2DaugtherGuest_21:
-# 3317 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3333 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_5
 	goto PetalburgHarbourTable2DaugtherGuest_20
 
 PetalburgHarbourTable2DaugtherGuest_23:
-# 3302 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3318 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_3
 	goto PetalburgHarbourTable2DaugtherGuest_12
 
 PetalburgHarbourTable2DaugtherGuest_26:
-# 3321 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3337 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2DaugtherGuest_Text_6
 	goto PetalburgHarbourTable2DaugtherGuest_25
 
 
 PetalburgHarbourTable2MercenaryMGuest::
-# 3340 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3356 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3341 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3357 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 49, RebelHarborTouristAsksRebento_Movement_0
-# 3343 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3359 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2MercenaryMGuest_2
 PetalburgHarbourTable2MercenaryMGuest_1:
-# 3351 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3367 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2MercenaryMGuest_5
 PetalburgHarbourTable2MercenaryMGuest_4:
-# 3388 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3404 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 49, RebelHarborTouristAsksRebento_Movement_1
-# 3389 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3405 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 49
-# 3390 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3406 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3391 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3407 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2MercenaryMGuest_2:
-# 3346 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3362 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_0
 	goto PetalburgHarbourTable2MercenaryMGuest_1
 
 PetalburgHarbourTable2MercenaryMGuest_5:
-# 3355 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3371 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2MercenaryMGuest_8
 PetalburgHarbourTable2MercenaryMGuest_7:
-# 3362 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3378 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2MercenaryMGuest_10
 	goto PetalburgHarbourTable2MercenaryMGuest_4
 
 PetalburgHarbourTable2MercenaryMGuest_8:
-# 3358 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3374 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_1
 	goto PetalburgHarbourTable2MercenaryMGuest_7
 
 PetalburgHarbourTable2MercenaryMGuest_10:
-# 3366 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3382 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwothirdcorrectbreakfast, PetalburgHarbourTable2MercenaryMGuest_13
 PetalburgHarbourTable2MercenaryMGuest_12:
-# 3372 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3388 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwothirdcorrectbreakfast, PetalburgHarbourTable2MercenaryMGuest_15
 	goto PetalburgHarbourTable2MercenaryMGuest_4
 
 PetalburgHarbourTable2MercenaryMGuest_13:
-# 3368 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3384 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_2
 	goto PetalburgHarbourTable2MercenaryMGuest_12
 
 PetalburgHarbourTable2MercenaryMGuest_15:
-# 3374 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3390 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_3
-# 3376 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3392 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 3377 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3393 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable2MercenaryMGuest_18
 PetalburgHarbourTable2MercenaryMGuest_17:
-# 3380 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3396 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable2MercenaryMGuest_21
 PetalburgHarbourTable2MercenaryMGuest_20:
-# 3384 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3400 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwothirdcorrectbreakfast
-# 3385 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3401 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofourthcorrectbreakfast
 	goto PetalburgHarbourTable2MercenaryMGuest_4
 
 PetalburgHarbourTable2MercenaryMGuest_18:
-# 3378 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3394 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_4
 	goto PetalburgHarbourTable2MercenaryMGuest_17
 
 PetalburgHarbourTable2MercenaryMGuest_21:
-# 3381 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3397 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2MercenaryMGuest_Text_5
 	goto PetalburgHarbourTable2MercenaryMGuest_20
 
 
 PetalburgHarbourTable2TouristMGuest::
-# 3399 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3415 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3400 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3416 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 23, RebelHarborTouristAsksRebento_Movement_0
-# 3403 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3419 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2TouristMGuest_2
 PetalburgHarbourTable2TouristMGuest_1:
-# 3410 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3426 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2TouristMGuest_5
 PetalburgHarbourTable2TouristMGuest_4:
-# 3439 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3455 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 23, RebelHarborTouristAsksRebento_Movement_1
-# 3440 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3456 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 23
-# 3441 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3457 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3442 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3458 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2TouristMGuest_2:
-# 3406 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3422 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristMGuest_Text_0
 	goto PetalburgHarbourTable2TouristMGuest_1
 
 PetalburgHarbourTable2TouristMGuest_5:
-# 3414 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3430 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2TouristMGuest_8
 PetalburgHarbourTable2TouristMGuest_7:
-# 3421 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3437 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2TouristMGuest_10
 	goto PetalburgHarbourTable2TouristMGuest_4
 
 PetalburgHarbourTable2TouristMGuest_8:
-# 3417 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3433 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristMGuest_Text_1
 	goto PetalburgHarbourTable2TouristMGuest_7
 
 PetalburgHarbourTable2TouristMGuest_10:
-# 3424 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3440 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwofirstcorrectbreakfast, PetalburgHarbourTable2TouristMGuest_13
 PetalburgHarbourTable2TouristMGuest_12:
-# 3429 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3445 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwofirstcorrectbreakfast, PetalburgHarbourTable2TouristMGuest_15
 	goto PetalburgHarbourTable2TouristMGuest_4
 
 PetalburgHarbourTable2TouristMGuest_13:
-# 3426 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3442 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristMGuest_Text_2
 	goto PetalburgHarbourTable2TouristMGuest_12
 
 PetalburgHarbourTable2TouristMGuest_15:
-# 3431 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3447 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristMGuest_Text_3
-# 3433 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3449 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofirstcorrectbreakfast
 	goto PetalburgHarbourTable2TouristMGuest_4
 
 
 PetalburgHarbourTable2TouristFGuest::
-# 3447 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3463 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3448 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3464 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 24, RebelHarborTouristAsksRebento_Movement_0
-# 3451 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3467 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2TouristFGuest_2
 PetalburgHarbourTable2TouristFGuest_1:
-# 3458 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3474 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2TouristFGuest_5
 PetalburgHarbourTable2TouristFGuest_4:
-# 3486 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3502 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 24, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3487 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3503 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 24
-# 3488 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3504 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3489 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3505 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2TouristFGuest_2:
-# 3454 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3470 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristFGuest_Text_0
 	goto PetalburgHarbourTable2TouristFGuest_1
 
 PetalburgHarbourTable2TouristFGuest_5:
-# 3462 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3478 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2TouristFGuest_8
 PetalburgHarbourTable2TouristFGuest_7:
-# 3469 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3485 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2TouristFGuest_10
 	goto PetalburgHarbourTable2TouristFGuest_4
 
 PetalburgHarbourTable2TouristFGuest_8:
-# 3465 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3481 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristFGuest_Text_1
 	goto PetalburgHarbourTable2TouristFGuest_7
 
 PetalburgHarbourTable2TouristFGuest_10:
-# 3472 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3488 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwosecondcorrectbreakfast, PetalburgHarbourTable2TouristFGuest_13
 PetalburgHarbourTable2TouristFGuest_12:
-# 3477 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3493 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwosecondcorrectbreakfast, PetalburgHarbourTable2TouristFGuest_15
 	goto PetalburgHarbourTable2TouristFGuest_4
 
 PetalburgHarbourTable2TouristFGuest_13:
-# 3474 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3490 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristFGuest_Text_2
 	goto PetalburgHarbourTable2TouristFGuest_12
 
 PetalburgHarbourTable2TouristFGuest_15:
-# 3479 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3495 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2TouristFGuest_Text_3
-# 3480 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3496 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwosecondcorrectbreakfast
 	goto PetalburgHarbourTable2TouristFGuest_4
 
 
 PetalburgHarbourTable2RebelGuest::
-# 3495 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3511 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3496 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3512 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 48, RebelHarborTouristAsksRebento_Movement_0
-# 3499 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3515 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2RebelGuest_2
 PetalburgHarbourTable2RebelGuest_1:
-# 3506 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3522 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2RebelGuest_5
 PetalburgHarbourTable2RebelGuest_4:
-# 3537 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3553 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 48, RebelHarborTouristAsksRebento_Movement_1
-# 3538 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3554 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 48
-# 3539 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3555 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3540 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3556 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2RebelGuest_2:
-# 3501 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3517 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_TRUCK_UNLOAD
-# 3502 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3518 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitse
-# 3503 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3519 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2RebelGuest_Text_0
 	goto PetalburgHarbourTable2RebelGuest_1
 
 PetalburgHarbourTable2RebelGuest_5:
-# 3510 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3526 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2RebelGuest_8
 PetalburgHarbourTable2RebelGuest_7:
-# 3517 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3533 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2RebelGuest_10
 	goto PetalburgHarbourTable2RebelGuest_4
 
 PetalburgHarbourTable2RebelGuest_8:
-# 3513 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3529 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2RebelGuest_Text_1
 	goto PetalburgHarbourTable2RebelGuest_7
 
 PetalburgHarbourTable2RebelGuest_10:
-# 3520 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3536 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwothirdcorrectbreakfast, PetalburgHarbourTable2RebelGuest_13
 PetalburgHarbourTable2RebelGuest_12:
-# 3526 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3542 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwothirdcorrectbreakfast, PetalburgHarbourTable2RebelGuest_15
 	goto PetalburgHarbourTable2RebelGuest_4
 
 PetalburgHarbourTable2RebelGuest_13:
-# 3522 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3538 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2RebelGuest_Text_2
 	goto PetalburgHarbourTable2RebelGuest_12
 
 PetalburgHarbourTable2RebelGuest_15:
-# 3528 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3544 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2RebelGuest_Text_3
-# 3530 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3546 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwothirdcorrectbreakfast
-# 3531 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3547 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofourthcorrectbreakfast
 	goto PetalburgHarbourTable2RebelGuest_4
 
 
 PetalburgHarbourTable2ClerkMGuest::
-# 3550 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3566 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3551 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3567 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 16, RebelHarborTouristAsksRebento_Movement_0
-# 3554 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3570 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2ClerkMGuest_2
 PetalburgHarbourTable2ClerkMGuest_1:
-# 3566 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3582 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2ClerkMGuest_5
 PetalburgHarbourTable2ClerkMGuest_4:
-# 3595 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3611 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 16, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3596 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3612 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 16
-# 3597 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3613 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3598 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3614 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2ClerkMGuest_2:
-# 3557 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3573 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkMGuest_Text_0
-# 3558 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 16, RebelHarborLoungeClerk_Movement_9
-# 3559 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3574 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 16, RebelHarborLoungeClerkOverCounter_Movement_0
+# 3575 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 16
-# 3560 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3576 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkMGuest_Text_1
 	goto PetalburgHarbourTable2ClerkMGuest_1
 
 PetalburgHarbourTable2ClerkMGuest_5:
-# 3570 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3586 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2ClerkMGuest_8
 PetalburgHarbourTable2ClerkMGuest_7:
-# 3576 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3592 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2ClerkMGuest_10
 	goto PetalburgHarbourTable2ClerkMGuest_4
 
 PetalburgHarbourTable2ClerkMGuest_8:
-# 3573 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3589 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkMGuest_Text_2
 	goto PetalburgHarbourTable2ClerkMGuest_7
 
 PetalburgHarbourTable2ClerkMGuest_10:
-# 3579 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3595 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwofirstcorrectbreakfast, PetalburgHarbourTable2ClerkMGuest_13
 PetalburgHarbourTable2ClerkMGuest_12:
-# 3585 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3601 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwofirstcorrectbreakfast, PetalburgHarbourTable2ClerkMGuest_15
 	goto PetalburgHarbourTable2ClerkMGuest_4
 
 PetalburgHarbourTable2ClerkMGuest_13:
-# 3581 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3597 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkMGuest_Text_3
 	goto PetalburgHarbourTable2ClerkMGuest_12
 
 PetalburgHarbourTable2ClerkMGuest_15:
-# 3587 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3603 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkMGuest_Text_4
-# 3589 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3605 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofirstcorrectbreakfast
 	goto PetalburgHarbourTable2ClerkMGuest_4
 
 
 PetalburgHarbourTable2ClerkFGuest::
-# 3603 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3619 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3604 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3620 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 20, RebelHarborTouristAsksRebento_Movement_0
-# 3607 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3623 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2ClerkFGuest_2
 PetalburgHarbourTable2ClerkFGuest_1:
-# 3613 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3629 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2ClerkFGuest_5
 PetalburgHarbourTable2ClerkFGuest_4:
-# 3640 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3656 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 20, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3641 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3657 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 20
-# 3642 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3658 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3643 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3659 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2ClerkFGuest_2:
-# 3610 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3626 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkFGuest_Text_0
 	goto PetalburgHarbourTable2ClerkFGuest_1
 
 PetalburgHarbourTable2ClerkFGuest_5:
-# 3617 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3633 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2ClerkFGuest_8
 PetalburgHarbourTable2ClerkFGuest_7:
-# 3623 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3639 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2ClerkFGuest_10
 	goto PetalburgHarbourTable2ClerkFGuest_4
 
 PetalburgHarbourTable2ClerkFGuest_8:
-# 3620 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3636 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkFGuest_Text_1
 	goto PetalburgHarbourTable2ClerkFGuest_7
 
 PetalburgHarbourTable2ClerkFGuest_10:
-# 3626 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3642 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwosecondcorrectbreakfast, PetalburgHarbourTable2ClerkFGuest_13
 PetalburgHarbourTable2ClerkFGuest_12:
-# 3631 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3647 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwosecondcorrectbreakfast, PetalburgHarbourTable2ClerkFGuest_15
 	goto PetalburgHarbourTable2ClerkFGuest_4
 
 PetalburgHarbourTable2ClerkFGuest_13:
-# 3628 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3644 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkFGuest_Text_2
 	goto PetalburgHarbourTable2ClerkFGuest_12
 
 PetalburgHarbourTable2ClerkFGuest_15:
-# 3633 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3649 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2ClerkFGuest_Text_3
-# 3634 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3650 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwosecondcorrectbreakfast
 	goto PetalburgHarbourTable2ClerkFGuest_4
 
 
 PetalburgHarbourTable2OldmanGuest::
-# 3652 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3668 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3653 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3669 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 25, RebelHarborTouristAsksRebento_Movement_0
-# 3656 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3672 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2OldmanGuest_2
 PetalburgHarbourTable2OldmanGuest_1:
-# 3663 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3679 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2OldmanGuest_5
 PetalburgHarbourTable2OldmanGuest_4:
-# 3692 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 25, RebelHarborLoungeClerk_Movement_15
-# 3693 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3708 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 25, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 3709 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 25
-# 3694 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3710 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3695 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3711 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2OldmanGuest_2:
-# 3659 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3675 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldmanGuest_Text_0
 	goto PetalburgHarbourTable2OldmanGuest_1
 
 PetalburgHarbourTable2OldmanGuest_5:
-# 3667 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3683 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2OldmanGuest_8
 PetalburgHarbourTable2OldmanGuest_7:
-# 3674 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3690 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2OldmanGuest_10
 	goto PetalburgHarbourTable2OldmanGuest_4
 
 PetalburgHarbourTable2OldmanGuest_8:
-# 3670 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3686 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldmanGuest_Text_1
 	goto PetalburgHarbourTable2OldmanGuest_7
 
 PetalburgHarbourTable2OldmanGuest_10:
-# 3677 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3693 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwothirdcorrectbreakfast, PetalburgHarbourTable2OldmanGuest_13
 PetalburgHarbourTable2OldmanGuest_12:
-# 3683 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3699 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwothirdcorrectbreakfast, PetalburgHarbourTable2OldmanGuest_15
 	goto PetalburgHarbourTable2OldmanGuest_4
 
 PetalburgHarbourTable2OldmanGuest_13:
-# 3679 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3695 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldmanGuest_Text_2
 	goto PetalburgHarbourTable2OldmanGuest_12
 
 PetalburgHarbourTable2OldmanGuest_15:
-# 3685 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3701 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldmanGuest_Text_3
-# 3686 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3702 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwothirdcorrectbreakfast
 	goto PetalburgHarbourTable2OldmanGuest_4
 
 
 PetalburgHarbourTable2OldwomanGuest::
-# 3700 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3716 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3701 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3717 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 26, RebelHarborTouristAsksRebento_Movement_0
-# 3704 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3720 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2OldwomanGuest_2
 PetalburgHarbourTable2OldwomanGuest_1:
-# 3711 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3727 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2OldwomanGuest_5
 PetalburgHarbourTable2OldwomanGuest_4:
-# 3741 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 26, RebelHarborLoungeClerk_Movement_15
-# 3742 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3757 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 26, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 3758 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 26
-# 3743 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3759 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3744 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3760 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2OldwomanGuest_2:
-# 3707 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3723 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldwomanGuest_Text_0
 	goto PetalburgHarbourTable2OldwomanGuest_1
 
 PetalburgHarbourTable2OldwomanGuest_5:
-# 3715 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3731 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable2OldwomanGuest_8
 PetalburgHarbourTable2OldwomanGuest_7:
-# 3723 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3739 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable2OldwomanGuest_10
 	goto PetalburgHarbourTable2OldwomanGuest_4
 
 PetalburgHarbourTable2OldwomanGuest_8:
-# 3718 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3734 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldwomanGuest_Text_1
 	goto PetalburgHarbourTable2OldwomanGuest_7
 
 PetalburgHarbourTable2OldwomanGuest_10:
-# 3726 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3742 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tabletwofourthcorrectbreakfast, PetalburgHarbourTable2OldwomanGuest_13
 PetalburgHarbourTable2OldwomanGuest_12:
-# 3732 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3748 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tabletwofourthcorrectbreakfast, PetalburgHarbourTable2OldwomanGuest_15
 	goto PetalburgHarbourTable2OldwomanGuest_4
 
 PetalburgHarbourTable2OldwomanGuest_13:
-# 3728 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3744 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldwomanGuest_Text_2
 	goto PetalburgHarbourTable2OldwomanGuest_12
 
 PetalburgHarbourTable2OldwomanGuest_15:
-# 3734 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3750 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2OldwomanGuest_Text_3
-# 3735 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3751 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tabletwofourthcorrectbreakfast
 	goto PetalburgHarbourTable2OldwomanGuest_4
 
 
 PetalburgHarbourTable3BandagedManGuest::
-# 3753 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3769 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3754 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3770 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 36, RebelHarborTouristAsksRebento_Movement_0
-# 3756 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3772 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3BandagedManGuest_2
 PetalburgHarbourTable3BandagedManGuest_1:
-# 3762 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3778 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3BandagedManGuest_5
 PetalburgHarbourTable3BandagedManGuest_4:
-# 3799 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3815 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 36, RebelHarborTouristAsksRebento_Movement_1
-# 3800 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3816 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 36
-# 3801 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3817 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3802 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3818 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3BandagedManGuest_2:
-# 3759 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3775 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_0
 	goto PetalburgHarbourTable3BandagedManGuest_1
 
 PetalburgHarbourTable3BandagedManGuest_5:
-# 3766 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3782 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3BandagedManGuest_8
 PetalburgHarbourTable3BandagedManGuest_7:
-# 3782 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3798 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3BandagedManGuest_10
 	goto PetalburgHarbourTable3BandagedManGuest_4
 
 PetalburgHarbourTable3BandagedManGuest_8:
-# 3769 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3785 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_1
-# 3772 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3788 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 3773 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3789 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable3BandagedManGuest_13
 PetalburgHarbourTable3BandagedManGuest_12:
-# 3776 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3792 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable3BandagedManGuest_18
 	goto PetalburgHarbourTable3BandagedManGuest_7
 
 PetalburgHarbourTable3BandagedManGuest_10:
-# 3786 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3802 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreefirstcorrectbreakfast, PetalburgHarbourTable3BandagedManGuest_16
 PetalburgHarbourTable3BandagedManGuest_15:
-# 3793 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3809 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreefirstcorrectbreakfast, PetalburgHarbourTable3BandagedManGuest_20
 	goto PetalburgHarbourTable3BandagedManGuest_4
 
 PetalburgHarbourTable3BandagedManGuest_13:
-# 3774 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3790 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_2
 	goto PetalburgHarbourTable3BandagedManGuest_12
 
 PetalburgHarbourTable3BandagedManGuest_16:
-# 3788 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3804 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_4
 	goto PetalburgHarbourTable3BandagedManGuest_15
 
 PetalburgHarbourTable3BandagedManGuest_18:
-# 3777 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3793 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_3
 	goto PetalburgHarbourTable3BandagedManGuest_7
 
 PetalburgHarbourTable3BandagedManGuest_20:
-# 3795 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3811 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3BandagedManGuest_Text_5
-# 3796 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3812 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefirstcorrectbreakfast
 	goto PetalburgHarbourTable3BandagedManGuest_4
 
 
 PetalburgHarbourTable3TrapinchTechnicianGuest::
-# 3806 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3822 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3807 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3823 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 34, RebelHarborTouristAsksRebento_Movement_0
-# 3810 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3826 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3TrapinchTechnicianGuest_2
 PetalburgHarbourTable3TrapinchTechnicianGuest_1:
-# 3818 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3834 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3TrapinchTechnicianGuest_5
 PetalburgHarbourTable3TrapinchTechnicianGuest_4:
-# 3846 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 34, RebelHarborLoungeClerk_Movement_15
-# 3847 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3862 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 34, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 3863 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 34
-# 3848 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3864 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3849 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3865 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_2:
-# 3813 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3829 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3TrapinchTechnicianGuest_Text_0
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_1
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_5:
-# 3822 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3838 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3TrapinchTechnicianGuest_8
 PetalburgHarbourTable3TrapinchTechnicianGuest_7:
-# 3829 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3845 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3TrapinchTechnicianGuest_10
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_4
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_8:
-# 3825 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3841 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3TrapinchTechnicianGuest_Text_1
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_7
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_10:
-# 3833 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3849 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreesecondcorrectbreakfast, PetalburgHarbourTable3TrapinchTechnicianGuest_13
 PetalburgHarbourTable3TrapinchTechnicianGuest_12:
-# 3839 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3855 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreesecondcorrectbreakfast, PetalburgHarbourTable3TrapinchTechnicianGuest_15
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_4
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_13:
-# 3835 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3851 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3TrapinchTechnicianGuest_Text_2
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_12
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_15:
-# 3841 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3857 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3TrapinchTechnicianGuest_Text_3
-# 3842 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3858 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreesecondcorrectbreakfast
 	goto PetalburgHarbourTable3TrapinchTechnicianGuest_4
 
 
 PetalburgHarbourTable3CuboneWomanGuest::
-# 3854 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3870 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3855 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3871 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 46, RebelHarborTouristAsksRebento_Movement_0
-# 3858 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3874 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3CuboneWomanGuest_2
 PetalburgHarbourTable3CuboneWomanGuest_1:
-# 3864 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3880 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3CuboneWomanGuest_5
 PetalburgHarbourTable3CuboneWomanGuest_4:
-# 3903 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 46, RebelHarborLoungeClerk_Movement_15
-# 3904 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3919 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 46, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 3920 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 46
-# 3905 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3921 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3906 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3922 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3CuboneWomanGuest_2:
-# 3861 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3877 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_0
 	goto PetalburgHarbourTable3CuboneWomanGuest_1
 
 PetalburgHarbourTable3CuboneWomanGuest_5:
-# 3868 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3884 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3CuboneWomanGuest_8
 PetalburgHarbourTable3CuboneWomanGuest_7:
-# 3876 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3892 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3CuboneWomanGuest_10
 	goto PetalburgHarbourTable3CuboneWomanGuest_4
 
 PetalburgHarbourTable3CuboneWomanGuest_8:
-# 3871 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3887 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_1
 	goto PetalburgHarbourTable3CuboneWomanGuest_7
 
 PetalburgHarbourTable3CuboneWomanGuest_10:
-# 3881 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3897 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreethirdcorrectbreakfast, PetalburgHarbourTable3CuboneWomanGuest_13
 PetalburgHarbourTable3CuboneWomanGuest_12:
-# 3896 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3912 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreethirdcorrectbreakfast, PetalburgHarbourTable3CuboneWomanGuest_15
 	goto PetalburgHarbourTable3CuboneWomanGuest_4
 
 PetalburgHarbourTable3CuboneWomanGuest_13:
-# 3883 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3899 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_2
-# 3886 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3902 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 3887 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3903 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable3CuboneWomanGuest_18
 PetalburgHarbourTable3CuboneWomanGuest_17:
-# 3890 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3906 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable3CuboneWomanGuest_20
 	goto PetalburgHarbourTable3CuboneWomanGuest_12
 
 PetalburgHarbourTable3CuboneWomanGuest_15:
-# 3898 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3914 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_5
-# 3899 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3915 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreethirdcorrectbreakfast
-# 3900 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3916 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefourthcorrectbreakfast
 	goto PetalburgHarbourTable3CuboneWomanGuest_4
 
 PetalburgHarbourTable3CuboneWomanGuest_18:
-# 3888 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3904 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_3
 	goto PetalburgHarbourTable3CuboneWomanGuest_17
 
 PetalburgHarbourTable3CuboneWomanGuest_20:
-# 3891 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3907 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3CuboneWomanGuest_Text_4
 	goto PetalburgHarbourTable3CuboneWomanGuest_12
 
 
 PetalburgHarbourTable3PrisonerGuest::
-# 3912 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3928 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3913 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3929 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 56, RebelHarborTouristAsksRebento_Movement_0
-# 3915 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3931 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PrisonerGuest_2
 PetalburgHarbourTable3PrisonerGuest_1:
-# 3922 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3938 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PrisonerGuest_5
 PetalburgHarbourTable3PrisonerGuest_4:
-# 3950 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 56, RebelHarborLoungeClerk_Movement_9
-# 3951 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3966 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 56, RebelHarborLoungeClerkOverCounter_Movement_0
+# 3967 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 56
-# 3952 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3968 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 3953 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3969 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PrisonerGuest_2:
-# 3918 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3934 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PrisonerGuest_Text_0
 	goto PetalburgHarbourTable3PrisonerGuest_1
 
 PetalburgHarbourTable3PrisonerGuest_5:
-# 3926 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3942 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PrisonerGuest_8
 PetalburgHarbourTable3PrisonerGuest_7:
-# 3933 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3949 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PrisonerGuest_10
 	goto PetalburgHarbourTable3PrisonerGuest_4
 
 PetalburgHarbourTable3PrisonerGuest_8:
-# 3929 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3945 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PrisonerGuest_Text_1
 	goto PetalburgHarbourTable3PrisonerGuest_7
 
 PetalburgHarbourTable3PrisonerGuest_10:
-# 3937 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3953 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreefirstcorrectbreakfast, PetalburgHarbourTable3PrisonerGuest_13
 PetalburgHarbourTable3PrisonerGuest_12:
-# 3942 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3958 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreefirstcorrectbreakfast, PetalburgHarbourTable3PrisonerGuest_15
 	goto PetalburgHarbourTable3PrisonerGuest_4
 
 PetalburgHarbourTable3PrisonerGuest_13:
-# 3939 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3955 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PrisonerGuest_Text_2
 	goto PetalburgHarbourTable3PrisonerGuest_12
 
 PetalburgHarbourTable3PrisonerGuest_15:
-# 3944 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3960 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PrisonerGuest_Text_3
-# 3946 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3962 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefirstcorrectbreakfast
-# 3947 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3963 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreesecondcorrectbreakfast
 	goto PetalburgHarbourTable3PrisonerGuest_4
 
 
 PetalburgHarbourTable3PatientMGuest::
-# 3959 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3975 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 3960 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3976 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 53, RebelHarborTouristAsksRebento_Movement_0
-# 3962 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3978 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PatientMGuest_2
 PetalburgHarbourTable3PatientMGuest_1:
-# 3969 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3985 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PatientMGuest_5
 PetalburgHarbourTable3PatientMGuest_4:
-# 3997 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4013 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 53, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 3998 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4014 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 53
-# 3999 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4015 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4000 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4016 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PatientMGuest_2:
-# 3965 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3981 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientMGuest_Text_0
 	goto PetalburgHarbourTable3PatientMGuest_1
 
 PetalburgHarbourTable3PatientMGuest_5:
-# 3973 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3989 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PatientMGuest_8
 PetalburgHarbourTable3PatientMGuest_7:
-# 3981 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3997 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PatientMGuest_10
 	goto PetalburgHarbourTable3PatientMGuest_4
 
 PetalburgHarbourTable3PatientMGuest_8:
-# 3976 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3992 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientMGuest_Text_1
 	goto PetalburgHarbourTable3PatientMGuest_7
 
 PetalburgHarbourTable3PatientMGuest_10:
-# 3985 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4001 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreefourthcorrectbreakfast, PetalburgHarbourTable3PatientMGuest_13
 PetalburgHarbourTable3PatientMGuest_12:
-# 3990 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4006 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreefourthcorrectbreakfast, PetalburgHarbourTable3PatientMGuest_15
 	goto PetalburgHarbourTable3PatientMGuest_4
 
 PetalburgHarbourTable3PatientMGuest_13:
-# 3987 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4003 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientMGuest_Text_2
 	goto PetalburgHarbourTable3PatientMGuest_12
 
 PetalburgHarbourTable3PatientMGuest_15:
-# 3992 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4008 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientMGuest_Text_3
-# 3994 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4010 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefourthcorrectbreakfast
 	goto PetalburgHarbourTable3PatientMGuest_4
 
 
 PetalburgHarbourTable3PatientFGuest::
-# 4005 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4021 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4006 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4022 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 52, RebelHarborTouristAsksRebento_Movement_0
-# 4008 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4024 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PatientFGuest_2
 PetalburgHarbourTable3PatientFGuest_1:
-# 4014 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4030 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PatientFGuest_5
 PetalburgHarbourTable3PatientFGuest_4:
-# 4040 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4056 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 52, RebelHarborTouristAsksRebento_Movement_1
-# 4041 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4057 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 52
-# 4042 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4058 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4043 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4059 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PatientFGuest_2:
-# 4011 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4027 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientFGuest_Text_0
 	goto PetalburgHarbourTable3PatientFGuest_1
 
 PetalburgHarbourTable3PatientFGuest_5:
-# 4018 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4034 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PatientFGuest_8
 PetalburgHarbourTable3PatientFGuest_7:
-# 4025 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4041 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PatientFGuest_10
 	goto PetalburgHarbourTable3PatientFGuest_4
 
 PetalburgHarbourTable3PatientFGuest_8:
-# 4021 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4037 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientFGuest_Text_1
 	goto PetalburgHarbourTable3PatientFGuest_7
 
 PetalburgHarbourTable3PatientFGuest_10:
-# 4029 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4045 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreethirdcorrectbreakfast, PetalburgHarbourTable3PatientFGuest_13
 PetalburgHarbourTable3PatientFGuest_12:
-# 4034 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4050 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreethirdcorrectbreakfast, PetalburgHarbourTable3PatientFGuest_15
 	goto PetalburgHarbourTable3PatientFGuest_4
 
 PetalburgHarbourTable3PatientFGuest_13:
-# 4031 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4047 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientFGuest_Text_2
 	goto PetalburgHarbourTable3PatientFGuest_12
 
 PetalburgHarbourTable3PatientFGuest_15:
-# 4036 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4052 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PatientFGuest_Text_3
-# 4037 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4053 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreethirdcorrectbreakfast
 	goto PetalburgHarbourTable3PatientFGuest_4
 
 
 PetalburgHarbourTable3RedHairGirlGuest::
-# 4050 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4066 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4051 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4067 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 5, RebelHarborTouristAsksRebento_Movement_0
-# 4053 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4069 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3RedHairGirlGuest_2
 PetalburgHarbourTable3RedHairGirlGuest_1:
-# 4059 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4075 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3RedHairGirlGuest_5
 PetalburgHarbourTable3RedHairGirlGuest_4:
-# 4105 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4121 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 5, RebelHarborTouristAsksRebento_Movement_1
-# 4106 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4122 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 5
-# 4107 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4123 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4108 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4124 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3RedHairGirlGuest_2:
-# 4056 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4072 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_0
 	goto PetalburgHarbourTable3RedHairGirlGuest_1
 
 PetalburgHarbourTable3RedHairGirlGuest_5:
-# 4063 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4079 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3RedHairGirlGuest_8
 PetalburgHarbourTable3RedHairGirlGuest_7:
-# 4070 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4086 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3RedHairGirlGuest_10
 	goto PetalburgHarbourTable3RedHairGirlGuest_4
 
 PetalburgHarbourTable3RedHairGirlGuest_8:
-# 4066 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4082 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_1
 	goto PetalburgHarbourTable3RedHairGirlGuest_7
 
 PetalburgHarbourTable3RedHairGirlGuest_10:
-# 4074 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4090 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreefirstcorrectbreakfast, PetalburgHarbourTable3RedHairGirlGuest_13
 PetalburgHarbourTable3RedHairGirlGuest_12:
-# 4080 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4096 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreefirstcorrectbreakfast, PetalburgHarbourTable3RedHairGirlGuest_15
 	goto PetalburgHarbourTable3RedHairGirlGuest_4
 
 PetalburgHarbourTable3RedHairGirlGuest_13:
-# 4076 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4092 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_2
 	goto PetalburgHarbourTable3RedHairGirlGuest_12
 
 PetalburgHarbourTable3RedHairGirlGuest_15:
-# 4083 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4099 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 4084 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4100 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable3RedHairGirlGuest_18
 PetalburgHarbourTable3RedHairGirlGuest_17:
-# 4087 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4103 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable3RedHairGirlGuest_21
 PetalburgHarbourTable3RedHairGirlGuest_20:
-# 4090 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4106 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHarbourTakeAwayLunchNorman_Text_3, PetalburgHarbourTakeAwayLunchNorman_Text_4
-# 4094 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4110 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourTable3RedHairGirlGuest_24
 PetalburgHarbourTable3RedHairGirlGuest_23:
-# 4098 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4114 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHarbourTable3RedHairGirlGuest_27
 PetalburgHarbourTable3RedHairGirlGuest_26:
-# 4102 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4118 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefirstcorrectbreakfast
 	goto PetalburgHarbourTable3RedHairGirlGuest_4
 
 PetalburgHarbourTable3RedHairGirlGuest_18:
-# 4085 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4101 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_3
 	goto PetalburgHarbourTable3RedHairGirlGuest_17
 
 PetalburgHarbourTable3RedHairGirlGuest_21:
-# 4088 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4104 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_4
 	goto PetalburgHarbourTable3RedHairGirlGuest_20
 
 PetalburgHarbourTable3RedHairGirlGuest_24:
-# 4095 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4111 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_5
 	goto PetalburgHarbourTable3RedHairGirlGuest_23
 
 PetalburgHarbourTable3RedHairGirlGuest_27:
-# 4099 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4115 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3RedHairGirlGuest_Text_6
 	goto PetalburgHarbourTable3RedHairGirlGuest_26
 
 
 PetalburgHarbourTable3PunkMGuest::
-# 4113 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4129 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4114 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4130 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 55, RebelHarborTouristAsksRebento_Movement_0
-# 4116 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4132 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PunkMGuest_2
 PetalburgHarbourTable3PunkMGuest_1:
-# 4123 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4139 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PunkMGuest_5
 PetalburgHarbourTable3PunkMGuest_4:
-# 4162 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 55, RebelHarborLoungeClerk_Movement_9
-# 4163 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4178 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 55, RebelHarborLoungeClerkOverCounter_Movement_0
+# 4179 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 55
-# 4164 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4180 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4165 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4181 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PunkMGuest_2:
-# 4119 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4135 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_0
 	goto PetalburgHarbourTable3PunkMGuest_1
 
 PetalburgHarbourTable3PunkMGuest_5:
-# 4127 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4143 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PunkMGuest_8
 PetalburgHarbourTable3PunkMGuest_7:
-# 4135 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4151 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PunkMGuest_10
 	goto PetalburgHarbourTable3PunkMGuest_4
 
 PetalburgHarbourTable3PunkMGuest_8:
-# 4130 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4146 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_1
 	goto PetalburgHarbourTable3PunkMGuest_7
 
 PetalburgHarbourTable3PunkMGuest_10:
-# 4139 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4155 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreesecondcorrectbreakfast, PetalburgHarbourTable3PunkMGuest_13
 PetalburgHarbourTable3PunkMGuest_12:
-# 4144 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4160 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreesecondcorrectbreakfast, PetalburgHarbourTable3PunkMGuest_15
 	goto PetalburgHarbourTable3PunkMGuest_4
 
 PetalburgHarbourTable3PunkMGuest_13:
-# 4141 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4157 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_2
 	goto PetalburgHarbourTable3PunkMGuest_12
 
 PetalburgHarbourTable3PunkMGuest_15:
-# 4148 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4164 "data/maps/RebelHarbourLounge/scripts.pory"
 	checkplayergender
-# 4149 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4165 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHarbourTable3PunkMGuest_18
 PetalburgHarbourTable3PunkMGuest_17:
-# 4152 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4168 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHarbourTable3PunkMGuest_21
 PetalburgHarbourTable3PunkMGuest_20:
-# 4157 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4173 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_5
-# 4159 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4175 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreesecondcorrectbreakfast
 	goto PetalburgHarbourTable3PunkMGuest_4
 
 PetalburgHarbourTable3PunkMGuest_18:
-# 4150 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4166 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_3
 	goto PetalburgHarbourTable3PunkMGuest_17
 
 PetalburgHarbourTable3PunkMGuest_21:
-# 4153 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4169 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PunkMGuest_Text_4
 	goto PetalburgHarbourTable3PunkMGuest_20
 
 
 PetalburgHarbourTable3PoorBoyGuest::
-# 4171 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4187 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4172 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4188 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 22, RebelHarborTouristAsksRebento_Movement_0
-# 4174 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4190 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PoorBoyGuest_2
 PetalburgHarbourTable3PoorBoyGuest_1:
-# 4181 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4197 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PoorBoyGuest_5
 PetalburgHarbourTable3PoorBoyGuest_4:
-# 4208 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4224 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 22, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4209 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4225 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 22
-# 4210 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4226 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4211 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4227 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PoorBoyGuest_2:
-# 4177 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4193 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorBoyGuest_Text_0
 	goto PetalburgHarbourTable3PoorBoyGuest_1
 
 PetalburgHarbourTable3PoorBoyGuest_5:
-# 4185 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4201 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PoorBoyGuest_8
 PetalburgHarbourTable3PoorBoyGuest_7:
-# 4193 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4209 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PoorBoyGuest_10
 	goto PetalburgHarbourTable3PoorBoyGuest_4
 
 PetalburgHarbourTable3PoorBoyGuest_8:
-# 4188 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4204 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorBoyGuest_Text_1
 	goto PetalburgHarbourTable3PoorBoyGuest_7
 
 PetalburgHarbourTable3PoorBoyGuest_10:
-# 4197 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4213 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreethirdcorrectbreakfast, PetalburgHarbourTable3PoorBoyGuest_13
 PetalburgHarbourTable3PoorBoyGuest_12:
-# 4202 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4218 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreethirdcorrectbreakfast, PetalburgHarbourTable3PoorBoyGuest_15
 	goto PetalburgHarbourTable3PoorBoyGuest_4
 
 PetalburgHarbourTable3PoorBoyGuest_13:
-# 4199 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4215 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorBoyGuest_Text_2
 	goto PetalburgHarbourTable3PoorBoyGuest_12
 
 PetalburgHarbourTable3PoorBoyGuest_15:
-# 4204 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4220 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorBoyGuest_Text_3
-# 4205 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4221 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreethirdcorrectbreakfast
 	goto PetalburgHarbourTable3PoorBoyGuest_4
 
 
 PetalburgHarbourTable3PoorGirlGuest::
-# 4216 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4232 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4217 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4233 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 21, RebelHarborTouristAsksRebento_Movement_0
-# 4219 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4235 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3PoorGirlGuest_2
 PetalburgHarbourTable3PoorGirlGuest_1:
-# 4245 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4261 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3PoorGirlGuest_5
 PetalburgHarbourTable3PoorGirlGuest_4:
-# 4288 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4304 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 21, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4289 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4305 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
-# 4290 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4306 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto PetalburgHarbourOrderChecker
-# 4291 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4307 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3PoorGirlGuest_2:
-# 4223 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_0
-# 4225 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, RebelHarborTouristAsksRebento_Movement_1
-# 4227 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 13, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4228 "data/maps/RebelHarbourLounge/scripts.pory"
-	waitmovement 13
-# 4229 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_1
-# 4230 "data/maps/RebelHarbourLounge/scripts.pory"
-	closemessage
-# 4231 "data/maps/RebelHarbourLounge/scripts.pory"
-	playse SE_LEDGE
-# 4232 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 13, PetalburgHarbourTable3PoorGirlGuest_Movement_0
-# 4233 "data/maps/RebelHarbourLounge/scripts.pory"
-	waitmovement 13
-# 4235 "data/maps/RebelHarbourLounge/scripts.pory"
-	playmoncry SPECIES_ZIGZAGOON, CRY_MODE_NORMAL
-# 4236 "data/maps/RebelHarbourLounge/scripts.pory"
-	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_2
-# 4238 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 13, RebelHarborLoungeClerk_Movement_9
 # 4239 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_0
+# 4241 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 21, RebelHarborTouristAsksRebento_Movement_1
+# 4243 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 13, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
+# 4244 "data/maps/RebelHarbourLounge/scripts.pory"
+	waitmovement 13
+# 4245 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_1
+# 4246 "data/maps/RebelHarbourLounge/scripts.pory"
+	closemessage
+# 4247 "data/maps/RebelHarbourLounge/scripts.pory"
+	playse SE_LEDGE
+# 4248 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 13, PetalburgHarbourTable3PoorGirlGuest_Movement_0
+# 4249 "data/maps/RebelHarbourLounge/scripts.pory"
+	waitmovement 13
+# 4251 "data/maps/RebelHarbourLounge/scripts.pory"
+	playmoncry SPECIES_ZIGZAGOON, CRY_MODE_NORMAL
+# 4252 "data/maps/RebelHarbourLounge/scripts.pory"
+	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_2
+# 4254 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 13, RebelHarborLoungeClerk_Movement_7
+# 4255 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 13
 	goto PetalburgHarbourTable3PoorGirlGuest_1
 
 PetalburgHarbourTable3PoorGirlGuest_5:
-# 4249 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4265 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestaccepted, PetalburgHarbourTable3PoorGirlGuest_8
 PetalburgHarbourTable3PoorGirlGuest_7:
-# 4263 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4279 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestaccepted, PetalburgHarbourTable3PoorGirlGuest_10
 	goto PetalburgHarbourTable3PoorGirlGuest_4
 
 PetalburgHarbourTable3PoorGirlGuest_8:
-# 4253 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4269 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_3
-# 4254 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_9
-# 4255 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, RebelHarborLoungeClerk_Movement_15
-# 4256 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4270 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 22, RebelHarborLoungeClerkOverCounter_Movement_0
+# 4271 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 21, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 4272 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
-# 4257 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4273 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_4
-# 4258 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, PetalburgHarbourTable3PoorGirlGuest_Movement_1
-# 4259 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4274 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 21, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 4275 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_5
-# 4260 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4276 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 22, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
 	goto PetalburgHarbourTable3PoorGirlGuest_7
 
 PetalburgHarbourTable3PoorGirlGuest_10:
-# 4267 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4283 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set tablethreefourthcorrectbreakfast, PetalburgHarbourTable3PoorGirlGuest_13
 PetalburgHarbourTable3PoorGirlGuest_12:
-# 4273 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4289 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset tablethreefourthcorrectbreakfast, PetalburgHarbourTable3PoorGirlGuest_15
 	goto PetalburgHarbourTable3PoorGirlGuest_4
 
 PetalburgHarbourTable3PoorGirlGuest_13:
-# 4269 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4285 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_6
 	goto PetalburgHarbourTable3PoorGirlGuest_12
 
 PetalburgHarbourTable3PoorGirlGuest_15:
-# 4275 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4291 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_7
-# 4277 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 22, RebelHarborLoungeClerk_Movement_9
-# 4278 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, RebelHarborLoungeClerk_Movement_15
-# 4279 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4293 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 22, RebelHarborLoungeClerkOverCounter_Movement_0
+# 4294 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 21, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 4295 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 21
-# 4280 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4296 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_8
-# 4281 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 21, PetalburgHarbourTable3PoorGirlGuest_Movement_1
-# 4282 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4297 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 21, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 4298 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3PoorGirlGuest_Text_9
-# 4283 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4299 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 22, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4285 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4301 "data/maps/RebelHarbourLounge/scripts.pory"
 	setflag tablethreefourthcorrectbreakfast
 	goto PetalburgHarbourTable3PoorGirlGuest_4
 
 
 PetalburgHarbourTable3Zigzagoon::
-# 4297 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4313 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4298 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4314 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 13, RebelHarborTouristAsksRebento_Movement_0
-# 4299 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4315 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_ZIGZAGOON, CRY_MODE_NORMAL
-# 4300 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4316 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Zigzagoon_Text_0
-# 4302 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 13, RebelHarborLoungeClerk_Movement_9
-# 4303 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4318 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 13, RebelHarborLoungeClerk_Movement_7
+# 4319 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 13
-# 4304 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4320 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 
 PetalburgHarbourTable1Nosepass::
-# 4308 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4324 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4309 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4325 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_NOSEPASS, CRY_MODE_NORMAL
-# 4310 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4326 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable1Nosepass_Text_0
-# 4312 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4328 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 
 PetalburgHarbourTable2Raticate::
-# 4316 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4332 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4317 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4333 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 50, RebelHarborTouristAsksRebento_Movement_0
-# 4319 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4335 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2Raticate_2
 PetalburgHarbourTable2Raticate_1:
-# 4327 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4343 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2Raticate_5
 PetalburgHarbourTable2Raticate_4:
-# 4336 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4352 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 50, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4337 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4353 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 50
-# 4338 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4354 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2Raticate_2:
-# 4322 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4338 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_RATICATE, CRY_MODE_WEAK
-# 4323 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4339 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2Raticate_Text_0
 	goto PetalburgHarbourTable2Raticate_1
 
 PetalburgHarbourTable2Raticate_5:
-# 4331 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4347 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_RATICATE, CRY_MODE_HIGH_PITCH
-# 4332 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4348 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2Raticate_Text_1
 	goto PetalburgHarbourTable2Raticate_4
 
 
 PetalburgHarbourTable3Cubone::
-# 4342 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4358 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4343 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4359 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 54, RebelHarborTouristAsksRebento_Movement_0
-# 4344 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4360 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_CUBONE, CRY_MODE_WEAK
-# 4346 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4362 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3Cubone_2
 PetalburgHarbourTable3Cubone_1:
-# 4352 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4368 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3Cubone_5
 PetalburgHarbourTable3Cubone_4:
-# 4359 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 54, RebelHarborTouristAsksRebento_Movement_1
-# 4361 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4375 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 54, PetalburgHarbourTable3Cubone_Movement_0
+# 4377 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3Cubone_2:
-# 4348 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4364 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Cubone_Text_0
 	goto PetalburgHarbourTable3Cubone_1
 
 PetalburgHarbourTable3Cubone_5:
-# 4356 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4372 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Cubone_Text_1
-# 4357 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4373 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Cubone_Text_2
 	goto PetalburgHarbourTable3Cubone_4
 
 
 PetalburgHarbourTable3Trapinch::
-# 4365 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4381 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4366 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4382 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 35, RebelHarborTouristAsksRebento_Movement_0
-# 4368 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4384 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable3Trapinch_2
 PetalburgHarbourTable3Trapinch_1:
-# 4375 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4391 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable3Trapinch_5
 PetalburgHarbourTable3Trapinch_4:
-# 4383 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 35, RebelHarborLoungeClerk_Movement_9
-# 4385 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4399 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 35, RebelHarborLoungeClerk_Movement_7
+# 4401 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable3Trapinch_2:
-# 4370 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4386 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_TRAPINCH, CRY_MODE_WEAK
-# 4371 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4387 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Trapinch_Text_0
 	goto PetalburgHarbourTable3Trapinch_1
 
 PetalburgHarbourTable3Trapinch_5:
-# 4379 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4395 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
-# 4380 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4396 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Trapinch_Text_1
-# 4381 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4397 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable3Trapinch_Text_2
 	goto PetalburgHarbourTable3Trapinch_4
 
 
 PetalburgHarbourTable2Wimpod::
-# 4390 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4406 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4391 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4407 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 51, RebelHarborTouristAsksRebento_Movement_0
-# 4393 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4409 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_set harborloungequestdone, PetalburgHarbourTable2Wimpod_2
 PetalburgHarbourTable2Wimpod_1:
-# 4401 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4417 "data/maps/RebelHarbourLounge/scripts.pory"
 	goto_if_unset harborloungequestdone, PetalburgHarbourTable2Wimpod_5
 PetalburgHarbourTable2Wimpod_4:
-# 4409 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 51, PetalburgHarbourTakeAwayDinnerSharpy_Movement_0
-# 4410 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4425 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 51, PetalburgHarbourTable2Wimpod_Movement_0
+# 4426 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement 51
-# 4411 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4427 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourTable2Wimpod_2:
-# 4396 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4412 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_WIMPOD, CRY_MODE_NORMAL
-# 4397 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4413 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2Wimpod_Text_0
 	goto PetalburgHarbourTable2Wimpod_1
 
 PetalburgHarbourTable2Wimpod_5:
-# 4405 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4421 "data/maps/RebelHarbourLounge/scripts.pory"
 	playmoncry SPECIES_WIMPOD, CRY_MODE_WEAK
-# 4406 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4422 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourTable2Wimpod_Text_1
 	goto PetalburgHarbourTable2Wimpod_4
 
 
 PetalburgHarbourWaiterDontGoToPier::
-# 4418 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4434 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4419 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4435 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 4, RebelHarborTouristAsksRebento_Movement_0
-# 4421 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4437 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_0
-# 4424 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4440 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHarbourWaiterDontGoToPier_Text_1, PetalburgHarbourWaiterDontGoToPier_Text_2
-# 4428 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4444 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHarbourWaiterDontGoToPier_2
 PetalburgHarbourWaiterDontGoToPier_1:
-# 4434 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4450 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourWaiterDontGoToPier_5
 PetalburgHarbourWaiterDontGoToPier_4:
-# 4471 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 4, RebelHarborLoungeClerk_Movement_9
-# 4472 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4487 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 4, RebelHarborLoungeClerkOverCounter_Movement_0
+# 4488 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement
-# 4473 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4489 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourWaiterDontGoToPier_2:
-# 4429 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4445 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_3
-# 4430 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4446 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgHarbourWaiterDontGoToPier_Movement_0
-# 4431 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4447 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
 	goto PetalburgHarbourWaiterDontGoToPier_1
 
 PetalburgHarbourWaiterDontGoToPier_5:
-# 4435 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4451 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_4
-# 4439 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag harborloungequestaccepted
-# 4440 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag morningstartwaiterquest
-# 4441 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag daystartwaiterquest
-# 4442 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag nightstartwaiterquest
-# 4443 "data/maps/RebelHarbourLounge/scripts.pory"
-	setflag harborloungequestdone
-# 4446 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERQUEST, 0
-# 4447 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERFIRSTTABLESUCCESS, 0
-# 4448 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERSECONDTABLESUCCESS, 0
-# 4449 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERTHIRDTABLESUCCESS, 0
-# 4450 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERCANTLEAVE, 0
-# 4452 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tableonefirstcorrectbreakfast
-# 4453 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tableonesecondcorrectbreakfast
 # 4455 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwofirstcorrectbreakfast
+	clearflag harborloungequestaccepted
 # 4456 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwosecondcorrectbreakfast
+	clearflag morningstartwaiterquest
 # 4457 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwothirdcorrectbreakfast
+	clearflag daystartwaiterquest
 # 4458 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwofourthcorrectbreakfast
-# 4460 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreefirstcorrectbreakfast
-# 4461 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreesecondcorrectbreakfast
+	clearflag nightstartwaiterquest
+# 4459 "data/maps/RebelHarbourLounge/scripts.pory"
+	setflag harborloungequestdone
 # 4462 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreethirdcorrectbreakfast
+	setvar VAR_WAITERQUEST, 0
 # 4463 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreefourthcorrectbreakfast
+	setvar VAR_WAITERFIRSTTABLESUCCESS, 0
+# 4464 "data/maps/RebelHarbourLounge/scripts.pory"
+	setvar VAR_WAITERSECONDTABLESUCCESS, 0
 # 4465 "data/maps/RebelHarbourLounge/scripts.pory"
-	fadeoutbgm 1
+	setvar VAR_WAITERTHIRDTABLESUCCESS, 0
 # 4466 "data/maps/RebelHarbourLounge/scripts.pory"
+	setvar VAR_WAITERCANTLEAVE, 0
+# 4468 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tableonefirstcorrectbreakfast
+# 4469 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tableonesecondcorrectbreakfast
+# 4471 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwofirstcorrectbreakfast
+# 4472 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwosecondcorrectbreakfast
+# 4473 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwothirdcorrectbreakfast
+# 4474 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwofourthcorrectbreakfast
+# 4476 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreefirstcorrectbreakfast
+# 4477 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreesecondcorrectbreakfast
+# 4478 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreethirdcorrectbreakfast
+# 4479 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreefourthcorrectbreakfast
+# 4481 "data/maps/RebelHarbourLounge/scripts.pory"
+	fadeoutbgm 1
+# 4482 "data/maps/RebelHarbourLounge/scripts.pory"
 	fadeinbgm 1
-# 4467 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4483 "data/maps/RebelHarbourLounge/scripts.pory"
 	playbgm MUS_PIRATESGUIGE, TRUE
 	goto PetalburgHarbourWaiterDontGoToPier_4
 
 
 PetalburgHarbourWaiterDontGoToMainRoom::
-# 4478 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4494 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4479 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4495 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 4, RebelHarborTouristAsksRebento_Movement_0
-# 4481 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4497 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_0
-# 4484 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4500 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHarbourWaiterDontGoToPier_Text_1, PetalburgHarbourWaiterDontGoToPier_Text_2
-# 4488 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4504 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourWaiterDontGoToMainRoom_2
 PetalburgHarbourWaiterDontGoToMainRoom_1:
-# 4494 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4510 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHarbourWaiterDontGoToMainRoom_5
 PetalburgHarbourWaiterDontGoToMainRoom_4:
-# 4531 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4547 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourWaiterDontGoToMainRoom_2:
-# 4489 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4505 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_3
-# 4490 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4506 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgHarbourWaiterDontGoToMainRoom_Movement_0
-# 4491 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4507 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
 	goto PetalburgHarbourWaiterDontGoToMainRoom_1
 
 PetalburgHarbourWaiterDontGoToMainRoom_5:
-# 4495 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4511 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourWaiterDontGoToPier_Text_4
-# 4499 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag harborloungequestaccepted
-# 4500 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag morningstartwaiterquest
-# 4501 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag daystartwaiterquest
-# 4502 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag nightstartwaiterquest
-# 4503 "data/maps/RebelHarbourLounge/scripts.pory"
-	setflag harborloungequestdone
-# 4506 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERQUEST, 0
-# 4507 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERFIRSTTABLESUCCESS, 0
-# 4508 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERSECONDTABLESUCCESS, 0
-# 4509 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERTHIRDTABLESUCCESS, 0
-# 4510 "data/maps/RebelHarbourLounge/scripts.pory"
-	setvar VAR_WAITERCANTLEAVE, 0
-# 4512 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tableonefirstcorrectbreakfast
-# 4513 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tableonesecondcorrectbreakfast
 # 4515 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwofirstcorrectbreakfast
+	clearflag harborloungequestaccepted
 # 4516 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwosecondcorrectbreakfast
+	clearflag morningstartwaiterquest
 # 4517 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwothirdcorrectbreakfast
+	clearflag daystartwaiterquest
 # 4518 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tabletwofourthcorrectbreakfast
-# 4520 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreefirstcorrectbreakfast
-# 4521 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreesecondcorrectbreakfast
+	clearflag nightstartwaiterquest
+# 4519 "data/maps/RebelHarbourLounge/scripts.pory"
+	setflag harborloungequestdone
 # 4522 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreethirdcorrectbreakfast
+	setvar VAR_WAITERQUEST, 0
 # 4523 "data/maps/RebelHarbourLounge/scripts.pory"
-	clearflag tablethreefourthcorrectbreakfast
+	setvar VAR_WAITERFIRSTTABLESUCCESS, 0
+# 4524 "data/maps/RebelHarbourLounge/scripts.pory"
+	setvar VAR_WAITERSECONDTABLESUCCESS, 0
 # 4525 "data/maps/RebelHarbourLounge/scripts.pory"
-	fadeoutbgm 1
+	setvar VAR_WAITERTHIRDTABLESUCCESS, 0
 # 4526 "data/maps/RebelHarbourLounge/scripts.pory"
+	setvar VAR_WAITERCANTLEAVE, 0
+# 4528 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tableonefirstcorrectbreakfast
+# 4529 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tableonesecondcorrectbreakfast
+# 4531 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwofirstcorrectbreakfast
+# 4532 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwosecondcorrectbreakfast
+# 4533 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwothirdcorrectbreakfast
+# 4534 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tabletwofourthcorrectbreakfast
+# 4536 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreefirstcorrectbreakfast
+# 4537 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreesecondcorrectbreakfast
+# 4538 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreethirdcorrectbreakfast
+# 4539 "data/maps/RebelHarbourLounge/scripts.pory"
+	clearflag tablethreefourthcorrectbreakfast
+# 4541 "data/maps/RebelHarbourLounge/scripts.pory"
+	fadeoutbgm 1
+# 4542 "data/maps/RebelHarbourLounge/scripts.pory"
 	fadeinbgm 1
-# 4527 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4543 "data/maps/RebelHarbourLounge/scripts.pory"
 	playbgm MUS_PIRATESGUIGE, TRUE
 	goto PetalburgHarbourWaiterDontGoToMainRoom_4
 
 
 PetalburgHarbourKitchenHelperBlocking::
-# 4536 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4552 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4537 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4553 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 42, RebelHarborTouristAsksRebento_Movement_0
-# 4539 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4555 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 2
 	goto_if_lt PetalburgHarbourKitchenHelperBlocking_2
 PetalburgHarbourKitchenHelperBlocking_1:
-# 4545 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4561 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 2
 	goto_if_gt PetalburgHarbourKitchenHelperBlocking_5
 PetalburgHarbourKitchenHelperBlocking_4:
-# 4552 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4568 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourKitchenHelperBlocking_2:
-# 4541 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4557 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourKitchenHelperBlocking_Text_0
 	goto PetalburgHarbourKitchenHelperBlocking_1
 
 PetalburgHarbourKitchenHelperBlocking_5:
-# 4547 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4563 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourKitchenHelperBlocking_Text_0
 	goto PetalburgHarbourKitchenHelperBlocking_4
 
 
 PetalburgHarbourKitchenHelperCleaning::
-# 4556 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4572 "data/maps/RebelHarbourLounge/scripts.pory"
 	lock
-# 4559 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4575 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 2
 	goto_if_lt PetalburgHarbourKitchenHelperCleaning_2
 PetalburgHarbourKitchenHelperCleaning_1:
-# 4565 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4581 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 2
 	goto_if_gt PetalburgHarbourKitchenHelperCleaning_5
 PetalburgHarbourKitchenHelperCleaning_4:
-# 4577 "data/maps/RebelHarbourLounge/scripts.pory"
-	applymovement 43, RebelHarborLoungeClerk_Movement_15
-# 4579 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4593 "data/maps/RebelHarbourLounge/scripts.pory"
+	applymovement 43, PetalburgHarbourTable2OldmanGuest_Movement_0
+# 4595 "data/maps/RebelHarbourLounge/scripts.pory"
 	release
 	return
 
 PetalburgHarbourKitchenHelperCleaning_2:
-# 4561 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4577 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourKitchenHelperBlocking_Text_0
 	goto PetalburgHarbourKitchenHelperCleaning_1
 
 PetalburgHarbourKitchenHelperCleaning_5:
-# 4568 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4584 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_BUBBLE
-# 4569 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4585 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitse
-# 4570 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4586 "data/maps/RebelHarbourLounge/scripts.pory"
 	playse SE_M_BUBBLE
-# 4571 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4587 "data/maps/RebelHarbourLounge/scripts.pory"
 	waitse
-# 4572 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4588 "data/maps/RebelHarbourLounge/scripts.pory"
 	applymovement 43, RebelHarborTouristAsksRebento_Movement_0
-# 4573 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4589 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourKitchenHelperCleaning_Text_0
 	goto PetalburgHarbourKitchenHelperCleaning_4
 
 
 trashscript::
-# 4585 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4601 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox trashscript_Text_0
-# 4589 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4605 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 6
 	goto_if_lt trashscript_2
 trashscript_1:
-# 4591 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4607 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 6
 	goto_if_eq trashscript_4
 	return
 
 trashscript_2:
-# 4590 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4606 "data/maps/RebelHarbourLounge/scripts.pory"
 	bufferstring STR_VAR_1, trashscript_Text_1
 	goto trashscript_1
 
 trashscript_4:
-# 4592 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4608 "data/maps/RebelHarbourLounge/scripts.pory"
 	bufferstring STR_VAR_1, trashscript_Text_2
 	return
 
 
 PetalburgHarbourMenuList::
-# 4598 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourMenuList_Text_0
-# 4600 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4616 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, RebelHarborLoungeClerk_Text_40, RebelHarborLoungeClerk_Text_21, RebelHarborLoungeClerk_Text_22, RebelHarborLoungeClerk_Text_23, RebelHarborLoungeClerk_Text_24, RebelHarborLoungeClerk_Text_25, RebelHarborLoungeClerk_Text_26, RebelHarborLoungeClerk_Text_27, RebelHarborLoungeClerk_Text_28, RebelHarborLoungeClerk_Text_29, RebelHarborLoungeClerk_Text_30, RebelHarborLoungeClerk_Text_31, RebelHarborLoungeClerk_Text_32, RebelHarborLoungeClerk_Text_33, RebelHarborLoungeClerk_Text_34, RebelHarborLoungeClerk_Text_35, RebelHarborLoungeClerk_Text_36, RebelHarborLoungeClerk_Text_37
-# 4620 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4636 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourMenuList_1
 	return
@@ -6221,7 +6241,13 @@ RebelHarborTouristAsksRebento_Movement_0:
 # 158 "data/maps/RebelHarbourLounge/scripts.pory"
 RebelHarborTouristAsksRebento_Movement_1:
 # 158 "data/maps/RebelHarbourLounge/scripts.pory"
-	face_right
+	walk_in_place_right
+	step_end
+
+# 176 "data/maps/RebelHarbourLounge/scripts.pory"
+RebelHarborLoungeClerkOverCounter_Movement_0:
+# 176 "data/maps/RebelHarbourLounge/scripts.pory"
+	walk_in_place_down
 	step_end
 
 # 294 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6244,20 +6270,8 @@ RebelHarborLoungeClerk_Movement_1:
 	walk_up
 	step_end
 
-# 298 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_2:
-# 298 "data/maps/RebelHarbourLounge/scripts.pory"
-	walk_in_place_right
-	step_end
-
-# 306 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_3:
-# 306 "data/maps/RebelHarbourLounge/scripts.pory"
-	walk_in_place_down
-	step_end
-
 # 329 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_4:
+RebelHarborLoungeClerk_Movement_2:
 # 329 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_up
 # 329 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6265,7 +6279,7 @@ RebelHarborLoungeClerk_Movement_4:
 	step_end
 
 # 412 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_5:
+RebelHarborLoungeClerk_Movement_3:
 # 412 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_left
 # 412 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6277,7 +6291,7 @@ RebelHarborLoungeClerk_Movement_5:
 	step_end
 
 # 543 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_6:
+RebelHarborLoungeClerk_Movement_4:
 # 543 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_down
 # 543 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6293,7 +6307,7 @@ RebelHarborLoungeClerk_Movement_6:
 	step_end
 
 # 1016 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_7:
+RebelHarborLoungeClerk_Movement_5:
 # 1016 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_right
 # 1016 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6309,7 +6323,7 @@ RebelHarborLoungeClerk_Movement_7:
 	step_end
 
 # 1476 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_8:
+RebelHarborLoungeClerk_Movement_6:
 # 1476 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_left
 # 1476 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6329,13 +6343,13 @@ RebelHarborLoungeClerk_Movement_8:
 	step_end
 
 # 1664 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_9:
+RebelHarborLoungeClerk_Movement_7:
 # 1664 "data/maps/RebelHarbourLounge/scripts.pory"
 	face_down
 	step_end
 
 # 1678 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_10:
+RebelHarborLoungeClerk_Movement_8:
 # 1678 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_down
 # 1678 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6347,25 +6361,25 @@ RebelHarborLoungeClerk_Movement_10:
 	step_end
 
 # 1692 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_11:
+RebelHarborLoungeClerk_Movement_9:
 # 1692 "data/maps/RebelHarbourLounge/scripts.pory"
 	emote_double_exclamation_mark
 	step_end
 
 # 1743 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_12:
+RebelHarborLoungeClerk_Movement_10:
 # 1743 "data/maps/RebelHarbourLounge/scripts.pory"
 	emote_heart
 	step_end
 
 # 1894 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_13:
+RebelHarborLoungeClerk_Movement_11:
 # 1894 "data/maps/RebelHarbourLounge/scripts.pory"
 	emote_x
 	step_end
 
 # 2302 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_14:
+RebelHarborLoungeClerk_Movement_12:
 # 2302 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_up
 # 2302 "data/maps/RebelHarbourLounge/scripts.pory"
@@ -6377,38 +6391,50 @@ RebelHarborLoungeClerk_Movement_14:
 	step_end
 
 # 2307 "data/maps/RebelHarbourLounge/scripts.pory"
-RebelHarborLoungeClerk_Movement_15:
+RebelHarborLoungeClerk_Movement_13:
 # 2307 "data/maps/RebelHarbourLounge/scripts.pory"
 	face_up
 	step_end
 
-# 2826 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2786 "data/maps/RebelHarbourLounge/scripts.pory"
 PetalburgHarbourTakeAwayDinnerSharpy_Movement_0:
-# 2826 "data/maps/RebelHarbourLounge/scripts.pory"
-	face_left
+# 2786 "data/maps/RebelHarbourLounge/scripts.pory"
+	walk_in_place_left
 	step_end
 
-# 4232 "data/maps/RebelHarbourLounge/scripts.pory"
-PetalburgHarbourTable3PoorGirlGuest_Movement_0:
-# 4232 "data/maps/RebelHarbourLounge/scripts.pory"
-	jump_in_place_left
-	step_end
-
-# 4258 "data/maps/RebelHarbourLounge/scripts.pory"
-PetalburgHarbourTable3PoorGirlGuest_Movement_1:
-# 4258 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3708 "data/maps/RebelHarbourLounge/scripts.pory"
+PetalburgHarbourTable2OldmanGuest_Movement_0:
+# 3708 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 4430 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4248 "data/maps/RebelHarbourLounge/scripts.pory"
+PetalburgHarbourTable3PoorGirlGuest_Movement_0:
+# 4248 "data/maps/RebelHarbourLounge/scripts.pory"
+	jump_in_place_left
+	step_end
+
+# 4375 "data/maps/RebelHarbourLounge/scripts.pory"
+PetalburgHarbourTable3Cubone_Movement_0:
+# 4375 "data/maps/RebelHarbourLounge/scripts.pory"
+	face_right
+	step_end
+
+# 4425 "data/maps/RebelHarbourLounge/scripts.pory"
+PetalburgHarbourTable2Wimpod_Movement_0:
+# 4425 "data/maps/RebelHarbourLounge/scripts.pory"
+	face_left
+	step_end
+
+# 4446 "data/maps/RebelHarbourLounge/scripts.pory"
 PetalburgHarbourWaiterDontGoToPier_Movement_0:
-# 4430 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4446 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_right
 	step_end
 
-# 4490 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4506 "data/maps/RebelHarbourLounge/scripts.pory"
 PetalburgHarbourWaiterDontGoToMainRoom_Movement_0:
-# 4490 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4506 "data/maps/RebelHarbourLounge/scripts.pory"
 	walk_left
 	step_end
 
@@ -7072,100 +7098,116 @@ PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_2:
 
 PetalburgHarbourTable1YoungFatManGuestBreakfast_Text_3:
 # 2971 "data/maps/RebelHarbourLounge/scripts.pory"
-	.string "Hmm... I'll have a Slateport Pizz-... nay,\n"
-	.string "a Petalburger!$"
+	.string "Hmm... they say first meal of the day is\n"
+	.string "the most important one, so...\p"
+	.string "I've got to go with a Petalburger!$"
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_Text_0:
-# 2991 "data/maps/RebelHarbourLounge/scripts.pory"
+# 2992 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm just waiting for Nosepass to finish\n"
 	.string "eating now.\p"
 	.string "One more floor tile ought to do it.$"
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_Text_1:
-# 3002 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3003 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Some people need to buy food for their\n"
 	.string "Pokémon - but me?\p"
 	.string "My Nosepass eats rocks and stuff like\n"
 	.string "that. Talk about cost-effective!$"
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_Text_2:
-# 3012 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3013 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Is the bacon ready yet? Don't tell me\n"
 	.string "you've ran out of it!$"
 
 PetalburgHarbourTable1OldFatManGuestBreakfast_Text_3:
-# 3018 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3019 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Swinub Bacon.$"
 
+PetalburgHarbourTable1YoungFatManGuestLunch_Text_0:
+# 3060 "data/maps/RebelHarbourLounge/scripts.pory"
+	.string "Hmm... lunch is always a tricky choice.\n"
+	.string "Petalburger or Slateport Pizza?$"
+
+PetalburgHarbourTable1YoungFatManGuestLunch_Text_1:
+# 3068 "data/maps/RebelHarbourLounge/scripts.pory"
+	.string "You know what, I'll go with that.\n"
+	.string "Petalburger please!$"
+
+PetalburgHarbourTable1YoungFatManGuestLunch_Text_2:
+# 3072 "data/maps/RebelHarbourLounge/scripts.pory"
+	.string "Hmm... nah. I think I'll have a\n"
+	.string "Petalburger.$"
+
 PetalburgHarbourTable1OldFatManGuestLunch_Text_0:
-# 3101 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3117 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Where are those Win-Wins at!?$"
 
 PetalburgHarbourTable1OldFatManGuestLunch_Text_1:
-# 3107 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3123 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Wingull Wings - or how I\n"
 	.string "like to call them... Win-Wins!$"
 
 PetalburgHarbourTable1YoungFatManGuestDinner_Text_0:
-# 3129 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3145 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Boy, I'm stuffed...$"
 
 PetalburgHarbourTable1YoungFatManGuestDinner_Text_1:
-# 3145 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3161 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm not smelling that patty being\n"
 	.string "cooked! Come on, hurry it up!$"
 
 PetalburgHarbourTable1YoungFatManGuestDinner_Text_2:
-# 3150 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3166 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I don't care if it has Ratatta's meat.\p"
 	.string "Get me a Petalburger for dinner, and I\n"
 	.string "go to bed a happy man!$"
 
 PetalburgHarbourTable1OldFatManGuestDinner_Text_0:
-# 3172 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3188 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "My Nosepass has been eating floor tiles\n"
 	.string "all day... now it's sick.\p"
 	.string "I think this food is making me sick\n"
 	.string "too...$"
 
 PetalburgHarbourTable1OldFatManGuestDinner_Text_1:
-# 3193 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3209 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Didn't you just take my order? A\n"
 	.string "Petalburg Pizza, no topping change.$"
 
 PetalburgHarbourTable1OldFatManGuestDinner_Text_2:
-# 3199 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3215 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have a Petalburg Pizza.$"
 
 PetalburgHarbourTable2WageSlaveGuest_Text_0:
-# 3227 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3243 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "If only I could buy some dessert for\n"
 	.string "her now...$"
 
 PetalburgHarbourTable2WageSlaveGuest_Text_1:
-# 3237 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3253 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I wish I could afford to take my\n"
 	.string "daugther to a nicer place than this...\p"
 	.string "But some people can't even afford this,\n"
 	.string "so perhaps I should not complain.$"
 
 PetalburgHarbourTable2WageSlaveGuest_Text_2:
-# 3246 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3262 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Nothing else, only the Murkrow Egg. I'll\n"
 	.string "share it with my daugther.$"
 
 PetalburgHarbourTable2WageSlaveGuest_Text_3:
-# 3251 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3267 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "A Murkrow Egg, sunny side up, please.$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_0:
-# 3273 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3289 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Psst...!{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\p"
 	.string "Don't tell daddy, but I'm eating slowly\n"
 	.string "so we can be together longer.$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_1:
-# 3286 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3302 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "When I'm a good girl, my daddy brings me\n"
 	.string "here to have breakfast!\p"
 	.string "But then he says he's not hungry, and I\n"
@@ -7173,85 +7215,85 @@ PetalburgHarbourTable2DaugtherGuest_Text_1:
 	.string "I think he's just picky!$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_2:
-# 3298 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3314 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Sir, when is my Shuckle Juice coming?\n"
 	.string "Are they asking the Shuckle for it now?$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_3:
-# 3302 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3318 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Miss, when is my Shuckle Juice coming?\n"
 	.string "Are they asking the Shuckle for it now?$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_4:
-# 3309 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3325 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Daddy said I can have some Shuckle\n"
 	.string "Juice with my egg! Can I?\p"
 	.string "Do you ask the Shuckle nicely to give it\n"
 	.string "to you?$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_5:
-# 3317 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3333 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "That's so cool! Maybe I'll ask my dad for\n"
 	.string "a Shuckle for my birthday.$"
 
 PetalburgHarbourTable2DaugtherGuest_Text_6:
-# 3321 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3337 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Oh no, please don't be mean to the\n"
 	.string "Shuckle! Don't steal its juice!$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_0:
-# 3346 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3362 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I tell you, you're bursting your ass for\n"
 	.string "pennies working for that bitchy punk.\p"
 	.string "You should become a freelancer. You own\n"
 	.string "boss, your own rules - that's the way.$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_1:
-# 3358 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3374 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I swear, this fat rat of a Pokémon eats\n"
 	.string "more every day. Gonna be my ruin.$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_2:
-# 3368 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3384 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Come on, your cook went to fish that\n"
 	.string "Feebas to Fortree or what?\p"
 	.string "And don't forget about the Wingull\n"
 	.string "Wings for my Raticate.$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_3:
-# 3374 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3390 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Some Dried Feebas for me, and Wingull\n"
 	.string "Wings for my Raticate.$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_4:
-# 3378 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3394 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "But dont' feed them to it. Might chomp\n"
 	.string "your good leg off, hehe.$"
 
 PetalburgHarbourTable2MercenaryMGuest_Text_5:
-# 3381 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3397 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "But dont' feed them to it. Might chomp\n"
 	.string "your good arm off, hehe.$"
 
 PetalburgHarbourTable2TouristMGuest_Text_0:
-# 3406 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3422 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm scoring one star to this place on\n"
 	.string "the Devon Net.\p"
 	.string "That tasted like mud!$"
 
 PetalburgHarbourTable2TouristMGuest_Text_1:
-# 3417 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3433 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Don't distract me, please! I'm scouring\n"
 	.string "the Devon Net for recommendations on\l"
 	.string "what to eat here!$"
 
 PetalburgHarbourTable2TouristMGuest_Text_2:
-# 3426 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3442 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Yes, I'm pretty sure it was a Dried\n"
 	.string "Feebas. It sounds so exotic!$"
 
 PetalburgHarbourTable2TouristMGuest_Text_3:
-# 3431 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3447 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "That guide said something about\n"
 	.string "“Harbour Specialties”. What were them\l"
 	.string "now...?\p"
@@ -7259,13 +7301,13 @@ PetalburgHarbourTable2TouristMGuest_Text_3:
 	.string "please!$"
 
 PetalburgHarbourTable2TouristFGuest_Text_0:
-# 3454 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3470 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I think we ought to live off boxed\n"
 	.string "lunches from the Devon Center, during\l"
 	.string "the rest of our stay...$"
 
 PetalburgHarbourTable2TouristFGuest_Text_1:
-# 3465 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3481 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm on a mission to taste all of the\n"
 	.string "dishes made with crab Pokémon around\l"
 	.string "the world!\p"
@@ -7273,118 +7315,118 @@ PetalburgHarbourTable2TouristFGuest_Text_1:
 	.string "have tons to discover still.$"
 
 PetalburgHarbourTable2TouristFGuest_Text_2:
-# 3474 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3490 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I wonder if they taste like the Krabby\n"
 	.string "legs I had in Kanto...$"
 
 PetalburgHarbourTable2TouristFGuest_Text_3:
-# 3479 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3495 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Bonjour! I'll have a ration of Corphish\n"
 	.string "Legs, please!$"
 
 PetalburgHarbourTable2RebelGuest_Text_0:
-# 3503 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3519 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "...\p"
 	.string "That was my Wimpod farting, not me.$"
 
 PetalburgHarbourTable2RebelGuest_Text_1:
-# 3513 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3529 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Bad food, slow service, grimey tables.\n"
 	.string "That's the Harbor Lounge.\p"
 	.string "But the food is cheap, and that's what\n"
 	.string "we're all here for, right?$"
 
 PetalburgHarbourTable2RebelGuest_Text_2:
-# 3522 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3538 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Remember - extra mass on that pizza.\n"
 	.string "Last time it was thinner than a\l"
 	.string "Stunkfish.\p"
 	.string "And don't forget about the Octiyaki$"
 
 PetalburgHarbourTable2RebelGuest_Text_3:
-# 3528 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3544 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Finally, someone taking orders. Get me a\n"
 	.string "fat Slateport Pizza, extra mass.\p"
 	.string "Oh, and some Octiyaki for my Wimpod.$"
 
 PetalburgHarbourTable2ClerkMGuest_Text_0:
-# 3557 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3573 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "O-oh, hey there! Guess you bring the\n"
 	.string "bill? Right, just a sec...$"
 
 PetalburgHarbourTable2ClerkMGuest_Text_1:
-# 3560 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3576 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE} Psst, honey... did you bring your\n"
 	.string "Running Shoes?$"
 
 PetalburgHarbourTable2ClerkMGuest_Text_2:
-# 3573 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3589 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "We're going all out tonight! Pokéyen\n"
 	.string "burning a hole through my pocket!$"
 
 PetalburgHarbourTable2ClerkMGuest_Text_3:
-# 3581 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3597 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Where's that Barboach Caviar at! Bring\n"
 	.string "it soon, and I'll leave a fat tip!$"
 
 PetalburgHarbourTable2ClerkMGuest_Text_4:
-# 3587 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3603 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm treating my babe to the dinner she\n"
 	.string "deserves tonight!\p"
 	.string "And that means we'll have your best\n"
 	.string "Barboach Caviar!$"
 
 PetalburgHarbourTable2ClerkFGuest_Text_0:
-# 3610 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3626 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "He's the one who ordered. He wanted to\n"
 	.string "be the big man. So he pays!$"
 
 PetalburgHarbourTable2ClerkFGuest_Text_1:
-# 3620 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3636 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "If this guy makes us pull a dine and\n"
 	.string "dash again, we're done.$"
 
 PetalburgHarbourTable2ClerkFGuest_Text_2:
-# 3628 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3644 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Corphish Legs, if you'd be so kind. Fat,\n"
 	.string "juicy ones.$"
 
 PetalburgHarbourTable2ClerkFGuest_Text_3:
-# 3633 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3649 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Corphish Legs, please.$"
 
 PetalburgHarbourTable2OldmanGuest_Text_0:
-# 3659 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3675 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Thank you for serving us tonight.\n"
 	.string "Everything was delicious.$"
 
 PetalburgHarbourTable2OldmanGuest_Text_1:
-# 3670 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3686 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Back when I was young, the only boat\n"
 	.string "around was my friend's, Briney's.\p"
 	.string "Look at this harbor now. I'm sure he\n"
 	.string "would be excited to see it.$"
 
 PetalburgHarbourTable2OldmanGuest_Text_2:
-# 3679 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3695 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Back when I was a sailor, I had Magikarp\n"
 	.string "Sushi all the time.\p"
 	.string "It brings me back to those trying, but\n"
 	.string "happy times. Ah, to grow old...$"
 
 PetalburgHarbourTable2OldmanGuest_Text_3:
-# 3685 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3701 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Magikarp Sushi.$"
 
 PetalburgHarbourTable2OldwomanGuest_Text_0:
-# 3707 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3723 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I wish I could give you a tip, but we did\n"
 	.string "not bring any spare...\p"
 	.string "I'm so sorry - you deserve it for your\n"
 	.string "hard work.$"
 
 PetalburgHarbourTable2OldwomanGuest_Text_1:
-# 3718 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3734 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I always thought young people were\n"
 	.string "weaker than our generation...\p"
 	.string "But look at them. Even after all that\n"
@@ -7393,39 +7435,39 @@ PetalburgHarbourTable2OldwomanGuest_Text_1:
 	.string "one step at a time.$"
 
 PetalburgHarbourTable2OldwomanGuest_Text_2:
-# 3728 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3744 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "My teeth are not what they used to... so\n"
 	.string "soup is the easiest for me to eat.$"
 
 PetalburgHarbourTable2OldwomanGuest_Text_3:
-# 3734 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3750 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Carvanha Fin Soup.$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_0:
-# 3759 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3775 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm stuffed... and it wasn't even good.\n"
 	.string "Guess hunger is the best spice!$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_1:
-# 3769 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3785 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'm losing sight on my good eye... doctor\n"
 	.string "Wally recommended I include fish on my\l"
 	.string "diet, among other things.$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_2:
-# 3774 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3790 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "If you haven't already, go have him\n"
 	.string "check your leg. You won't be worse off\l"
 	.string "for it.$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_3:
-# 3777 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3793 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "If you haven't already, go have him\n"
 	.string "check your arm. You won't be worse off\l"
 	.string "for it.$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_4:
-# 3788 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3804 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Feebas' uglyness is a self-defense\n"
 	.string "mechanism - they look like they'd taste\l"
 	.string "awful, so predators ignore them.\p"
@@ -7433,40 +7475,40 @@ PetalburgHarbourTable3BandagedManGuest_Text_4:
 	.string "cleaned and seasoned properly.$"
 
 PetalburgHarbourTable3BandagedManGuest_Text_5:
-# 3795 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3811 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Dried Feebas, please.$"
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_Text_0:
-# 3813 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3829 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "There goes a bit more of my dwindling\n"
 	.string "savings... I really need to find a new\l"
 	.string "job soon.\p"
 	.string "Maybe I can part-time here like you!$"
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_Text_1:
-# 3825 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3841 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Let's see... something cheap, filling,\n"
 	.string "and that I can share with Trapinch...$"
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_Text_2:
-# 3835 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3851 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I've read that some Trapinch cultivate\n"
 	.string "fungi in their underground caverns.\p"
 	.string "Perhaps that's why mine likes Sautéed\n"
 	.string "Shiitako so much. Is it ready yet?$"
 
 PetalburgHarbourTable3TrapinchTechnicianGuest_Text_3:
-# 3841 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3857 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "A Sautéed Shiitako, for me and my\n"
 	.string "Trapinch.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_0:
-# 3861 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3877 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "You did a good job. You should rest a\n"
 	.string "little.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_1:
-# 3871 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3887 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I met this Cubone the other day... it\n"
 	.string "seems we both lost someone dear\l"
 	.string "recently.\p"
@@ -7474,132 +7516,132 @@ PetalburgHarbourTable3CuboneWomanGuest_Text_1:
 	.string "together, so I'm taking care of him.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_2:
-# 3883 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3899 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Have you forgotten? It's a Carvanha\n"
 	.string "Fin Soup, and Seedot Nuts.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_3:
-# 3888 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3904 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "It must be tough working with that leg.\n"
 	.string "Please, don't hurry on my behalf.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_4:
-# 3891 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3907 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "It must be tough working with that arm.\n"
 	.string "Please, don't hurry on my behalf.$"
 
 PetalburgHarbourTable3CuboneWomanGuest_Text_5:
-# 3898 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3914 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Carvanha Fin Soup, and\n"
 	.string "Seedot Nuts for my Cubone.$"
 
 PetalburgHarbourTable3PrisonerGuest_Text_0:
-# 3918 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3934 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "... wait, I forgot. I don't have any\n"
 	.string "pokeyen.\p"
 	.string "... well, what's a dine and dash to the\n"
 	.string "list...?$"
 
 PetalburgHarbourTable3PrisonerGuest_Text_1:
-# 3929 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3945 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Haa... haaa... g-give me a minute - I'm\n"
 	.string "out of... breath...!$"
 
 PetalburgHarbourTable3PrisonerGuest_Text_2:
-# 3939 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3955 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Wingull Wings, and Shuckle Juice! I'm\n"
 	.string "STARVING!$"
 
 PetalburgHarbourTable3PrisonerGuest_Text_3:
-# 3944 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3960 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Haa, haa... I-I made it... I swam all the\n"
 	.string "way! I'm FREE! Ahahaha!\p"
 	.string "You, get me a ton of Wingull Wings, and\n"
 	.string "Shuckle Juice!!$"
 
 PetalburgHarbourTable3PatientMGuest_Text_0:
-# 3965 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3981 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Thanks for taking my sisters' order\n"
 	.string "from her, instead of asking me.\p"
 	.string "I know it's not easy to hear her, but it\n"
 	.string "makes her happy when people try.$"
 
 PetalburgHarbourTable3PatientMGuest_Text_1:
-# 3976 "data/maps/RebelHarbourLounge/scripts.pory"
+# 3992 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Many folks here look scary, but they've\n"
 	.string "never done anything to sis or me.\p"
 	.string "I think it's like a facade. Some do that\n"
 	.string "when they have it rough.$"
 
 PetalburgHarbourTable3PatientMGuest_Text_2:
-# 3987 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4003 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Shuckle Juice, not too cold, please.$"
 
 PetalburgHarbourTable3PatientMGuest_Text_3:
-# 3992 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4008 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Mister Wally said I can't eat solid yet.\n"
 	.string "So I'll have some Shuckle Juice, please.$"
 
 PetalburgHarbourTable3PatientFGuest_Text_0:
-# 4011 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4027 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}I'm a bit... tired. We should go... home.$"
 
 PetalburgHarbourTable3PatientFGuest_Text_1:
-# 4021 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4037 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Hello...$"
 
 PetalburgHarbourTable3PatientFGuest_Text_2:
-# 4031 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4047 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Sautéed... Shiitako.$"
 
 PetalburgHarbourTable3PatientFGuest_Text_3:
-# 4036 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4052 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Sautéed... Shiitako. Please.$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_0:
-# 4056 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4072 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "The food was way too salty... did you\n"
 	.string "get back at me for my joke?$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_1:
-# 4066 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4082 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "That guy keeps staring at me... does he\n"
 	.string "think he has a chance? As if!$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_2:
-# 4076 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4092 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Hellooo? I ordered Octiyaki, did you\n"
 	.string "forget already!?\p"
 	.string "Guess you're as bad taking orders as\n"
 	.string "you are taking jokes.$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_3:
-# 4085 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4101 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Hey there, stud. Wanna have dinner with\n"
 	.string "me?$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_4:
-# 4088 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4104 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Hey there, cutie. Wanna have dinner with\n"
 	.string "me?$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_5:
-# 4095 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4111 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Ahaha, I was just joking - sorry! Bring\n"
 	.string "me some Octiyaki, quick!$"
 
 PetalburgHarbourTable3RedHairGirlGuest_Text_6:
-# 4099 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4115 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Pfft, it was a joke. Bring me some\n"
 	.string "Octiyaki, come on.$"
 
 PetalburgHarbourTable3PunkMGuest_Text_0:
-# 4119 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4135 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "She wasn't interested. Well, it's her\n"
 	.string "loss - more for me! {COLOR LIGHT_GRAY}{SHADOW WHITE}Hic...$"
 
 PetalburgHarbourTable3PunkMGuest_Text_1:
-# 4130 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4146 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Where's a guy to find a kind girl these\n"
 	.string "days? They're all meaner than a\l"
 	.string "Vigoroth.\p"
@@ -7607,197 +7649,197 @@ PetalburgHarbourTable3PunkMGuest_Text_1:
 	.string "rich girl...$"
 
 PetalburgHarbourTable3PunkMGuest_Text_2:
-# 4141 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4157 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Shuckle Juice, ice cold - I bring the rum\n"
 	.string "myself, hehe...$"
 
 PetalburgHarbourTable3PunkMGuest_Text_3:
-# 4150 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4166 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Hey there pal. Be a brother, and bring me\n"
 	.string "some Shuckle Juice.$"
 
 PetalburgHarbourTable3PunkMGuest_Text_4:
-# 4153 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4169 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Sorry girl, got my eyes on that\n"
 	.string "red-haired ov-...\p"
 	.string "Oh, you're the waitress? Sorry. Get me\n"
 	.string "some Shuckle Juice, then.$"
 
 PetalburgHarbourTable3PunkMGuest_Text_5:
-# 4157 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4173 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll prepare some drinks with it and\n"
 	.string "treat that cutie over there!$"
 
 PetalburgHarbourTable3PoorBoyGuest_Text_0:
-# 4177 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4193 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "When I'm a bit older, I'll be a sailor, and\n"
 	.string "then we'll eat good everyday.$"
 
 PetalburgHarbourTable3PoorBoyGuest_Text_1:
-# 4188 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4204 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I don't want no Pokémon. It's hard\n"
 	.string "enough to find food for us two.\p"
 	.string "But she likes Gogo so much, it'd break\n"
 	.string "her heart if we didn't keep him.$"
 
 PetalburgHarbourTable3PoorBoyGuest_Text_2:
-# 4199 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4215 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "That's a Dried Feebas, and two sets of\n"
 	.string "chopsticks.$"
 
 PetalburgHarbourTable3PoorBoyGuest_Text_3:
-# 4204 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4220 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "We'll have one Dried Feebas. Big one, if\n"
 	.string "you can.$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_0:
-# 4223 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4239 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "That was so yummy! I hope we find\n"
 	.string "another coin tomorrow.$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_1:
-# 4229 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4245 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Gogo will help us look - right Gogo?$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_2:
-# 4236 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4252 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Za-gggooo!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_3:
-# 4253 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4269 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "My brother found some pokéyen on the\n"
 	.string "floor, so we're using it to-!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_4:
-# 4257 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4273 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Sssh, be quiet! Somene here might have\n"
 	.string "dropped it, and ask it back!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_5:
-# 4259 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4275 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Oh, I'm sorry big bro...!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_6:
-# 4269 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4285 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Did you know? If you pour water in a can\n"
 	.string "with Swablu Candies...\p"
 	.string "You get tasty candy water!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_7:
-# 4275 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4291 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "I'll have some Swablu Candies, please!$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_8:
-# 4280 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4296 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "One... if we order the meal, we only have\n"
 	.string "money for one, sis.$"
 
 PetalburgHarbourTable3PoorGirlGuest_Text_9:
-# 4282 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4298 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Oh, okay... just one then!$"
 
 PetalburgHarbourTable3Zigzagoon_Text_0:
-# 4300 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4316 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Go-gooo...!\p"
 	.string "The Zigzagoon has a cross-eyed right\n"
 	.string "eye. It's kinda cute.$"
 
 PetalburgHarbourTable1Nosepass_Text_0:
-# 4310 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4326 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Nnnoooss...\p"
 	.string "The Nosepass is eating - snorting? -\n"
 	.string "chunks of floor tiles through its nose.$"
 
 PetalburgHarbourTable2Raticate_Text_0:
-# 4323 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4339 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Munch munch...\p"
 	.string "The Raticate is eating the last bits of\n"
 	.string "meat off the bones.$"
 
 PetalburgHarbourTable2Raticate_Text_1:
-# 4332 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4348 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "GRRRR!\p"
 	.string "This Raticate might bite someone if it's\n"
 	.string "not fed soon...$"
 
 PetalburgHarbourTable3Cubone_Text_0:
-# 4348 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4364 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Yawn...{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}\p"
 	.string "The Cubone seems sleepy after eating.$"
 
 PetalburgHarbourTable3Cubone_Text_1:
-# 4356 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4372 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Booo...$"
 
 PetalburgHarbourTable3Cubone_Text_2:
-# 4357 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4373 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "The Cubone's belly rumbles can be heard\n"
 	.string "from afar.$"
 
 PetalburgHarbourTable3Trapinch_Text_0:
-# 4371 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4387 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Trr...\p"
 	.string "The Trapinch seems to be enjoying the\n"
 	.string "aftertaste of the food.$"
 
 PetalburgHarbourTable3Trapinch_Text_1:
-# 4380 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4396 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Trrrr!$"
 
 PetalburgHarbourTable3Trapinch_Text_2:
-# 4381 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4397 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "The Trapinch looks at the empty bowl\n"
 	.string "with anticipation.$"
 
 PetalburgHarbourTable2Wimpod_Text_0:
-# 4397 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4413 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Gzzzz...\p"
 	.string "The Wimpod is eating with a leisured\n"
 	.string "pace.$"
 
 PetalburgHarbourTable2Wimpod_Text_1:
-# 4406 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4422 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Gzzz...\p"
 	.string "The Wimpod averts its gaze, and shifts\n"
 	.string "it downwards.$"
 
 PetalburgHarbourWaiterDontGoToPier_Text_0:
-# 4421 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4437 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Hey, where are you going? We have no\n"
 	.string "tables outside.\p"
 	.string "You're not quitting in the middle of a\n"
 	.string "service, are you?$"
 
 PetalburgHarbourWaiterDontGoToPier_Text_1:
-# 4425 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4441 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Yes, I'm leaving$"
 
 PetalburgHarbourWaiterDontGoToPier_Text_2:
-# 4426 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4442 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "No, I'll finish the shift$"
 
 PetalburgHarbourWaiterDontGoToPier_Text_3:
-# 4429 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4445 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Good - you can take a break when you're\n"
 	.string "done. Go take those orders!$"
 
 PetalburgHarbourWaiterDontGoToPier_Text_4:
-# 4435 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4451 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "... you've got to be kidding me. Well,\n"
 	.string "thanks for nothing, I guess.$"
 
 PetalburgHarbourKitchenHelperBlocking_Text_0:
-# 4541 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4557 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "We've got uhm, a small issue in the\n"
 	.string "kitchen. Can't let you in right now.$"
 
 PetalburgHarbourKitchenHelperCleaning_Text_0:
-# 4573 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4589 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "... what, you get a kick off seeing\n"
 	.string "people work? Get out of my space.$"
 
 trashscript_Text_0:
-# 4585 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4601 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Some people left without paying today.\n"
 	.string "And it's not coming out of my pocket.\p"
 	.string "It's coming out of yours. (2000 is top\n"
@@ -7805,13 +7847,13 @@ trashscript_Text_0:
 	.string "table.)$"
 
 trashscript_Text_1:
-# 4590 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4606 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "???$"
 
 trashscript_Text_2:
-# 4592 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4608 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Rebento$"
 
 PetalburgHarbourMenuList_Text_0:
-# 4598 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "A long menu list is written on the board.$"

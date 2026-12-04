@@ -155,7 +155,7 @@ script RebelHarborTouristAsksRebento {
 	msgbox(format("This is foreign discrimination, plain and simple!
 	\pI've heard they sell a Rebel-themed lunch box here, called Rebento!
 	\pBut they won't sell it to me - surely because I'm a foreigner!"))
-	applymovement (15, moves(face_right))
+	applymovement (15, moves(walk_in_place_right * 1))
 	waitmovement (15)
 	release
 }
@@ -173,7 +173,7 @@ script RebelHarborLoungeClerkOverCounter {
 	applymovement (4, moves(face_player))
 	waitmovement (4)
 	msgbox(format("Hey, don't invade my space! If you want to order, go over the counter."))
-	applymovement (4, moves(face_right))
+	applymovement (4, moves(walk_in_place_down * 1))
 	waitmovement (4)
 	release
 }
@@ -2783,8 +2783,8 @@ script RebelHarborLoungeClerk {
             createfieldmugshot (MUGSHOT_SHARPY , EMOTE_SHOCK) 
 			msgbox(format("Wow, {PLAYER} - you're having dinner here too?"))	
 
-			applymovement (30, moves(face_right))
-			applymovement (31, moves(face_right))
+			applymovement (30, moves(walk_in_place_left * 1))
+			applymovement (31, moves(walk_in_place_right * 1))
 			waitmovement (31)
 
             setspeaker ([SP_NAME_CAMELIA])
@@ -2823,7 +2823,7 @@ script RebelHarborLoungeClerk {
 			createfieldmugshot (MUGSHOT_CAMELIA , EMOTE_MENACING)
 			msgbox(format("That means, we'll invite you next time, and he has to pay!"))
 
-			applymovement (30, moves(face_left))
+			applymovement (30, moves(walk_in_place_left * 1))
 			waitmovement (30)
             setspeaker ([SP_NAME_SHARPY])
             createfieldmugshot (MUGSHOT_SHARPY , EMOTE_POKEBALL)
@@ -2859,13 +2859,13 @@ script RebelHarborLoungeClerk {
             createfieldmugshot (MUGSHOT_CAMELIA , EMOTE_NORMAL) 
 			msgbox(format("So you're working here, {PLAYER}?"))	
 
-			applymovement (31, moves(face_right))
+			applymovement (31, moves(walk_in_place_right * 1))
 			waitmovement (31)
             setspeaker ([SP_NAME_CAMELIA])
             createfieldmugshot (MUGSHOT_CAMELIA , EMOTE_CONFUSED) 
 			msgbox(format("Well, now I feel self-conscious. Sharpy, we should find work too."))	
 
-			applymovement (30, moves(face_left))
+			applymovement (30, moves(walk_in_place_left * 1))
 			waitmovement (30)
             setspeaker ([SP_NAME_SHARPY])
             createfieldmugshot (MUGSHOT_SHARPY , EMOTE_SHOCK)
@@ -2876,7 +2876,7 @@ script RebelHarborLoungeClerk {
 			msgbox(format("I've sailed with my dad tons of times, so I could work as
 			a sailor in this harbor!"))
 
-			applymovement (31, moves(face_down))
+			applymovement (31, moves(walk_in_place_down * 1))
 			waitmovement (31)
             setspeaker ([SP_NAME_CAMELIA])
             createfieldmugshot (MUGSHOT_CAMELIA , EMOTE_CONFUSED) 
@@ -2921,11 +2921,11 @@ script RebelHarborLoungeClerk {
 
             setspeaker ([SP_NAME_SHARPY])
             createfieldmugshot (MUGSHOT_SHARPY , EMOTE_POKEBALL)
-			applymovement (30, moves(face_left))
+			applymovement (30, moves(walk_in_place_left * 1))
 			waitmovement (30)
 			msgbox(format("Hey, you're the one whose stomach is rumbling here!"))
 
-			applymovement (31, moves(face_right))
+			applymovement (31, moves(walk_in_place_right * 1))
 			waitmovement (31)
             setspeaker ([SP_NAME_CAMELIA])
             createfieldmugshot (MUGSHOT_CAMELIA , EMOTE_ANGRY) 
@@ -2968,13 +2968,14 @@ script RebelHarborLoungeClerk {
 
 				if (!flag(tableonefirstcorrectbreakfast))
 
-				{msgbox(format("Hmm... I'll have a Slateport Pizz-... nay, a Petalburger!"))
+				{msgbox(format("Hmm... they say first meal of the day is the most important one, so...
+				\p I've got to go with a Petalburger!"))
 				setflag (tableonefirstcorrectbreakfast)
 				}
 			}		
 			}
 
-		applymovement (7, moves(face_left))
+		applymovement (7, moves(walk_in_place_left * 1))
 		waitmovement (7)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3022,7 +3023,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (27, moves(face_left))
+		applymovement (27, moves(walk_in_place_left * 1))
 		waitmovement (27)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3056,13 +3057,28 @@ script RebelHarborLoungeClerk {
 
 				if (!flag(tableonefirstcorrectbreakfast))
 
-				{msgbox(format("Hmm... I'll have a Slateport Pizz-... nay, a Petalburger!"))
+				{msgbox(format("Hmm... lunch is always a tricky choice. Petalburger or
+				Slateport Pizza?"))
+
+					dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+					"Petalburger",
+					"Slateport Pizza")
+
+				if (var(VAR_RESULT) == 0) {
+				msgbox(format("You know what, I'll go with that. Petalburger please!"))
+				}
+
+				if (var(VAR_RESULT) == 1) {
+				msgbox(format("Hmm... nah. I think I'll have a Petalburger."))
+
+				}
+
 				setflag (tableonefirstcorrectbreakfast)
 				}
 			}		
 			}
 
-		applymovement (15, moves(face_left))
+		applymovement (15, moves(walk_in_place_left * 1))
 		waitmovement (15)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3111,7 +3127,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (27, moves(face_left))
+		applymovement (27, moves(walk_in_place_left * 1))
 		waitmovement (27)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3154,7 +3170,7 @@ script RebelHarborLoungeClerk {
 			}		
 			}
 
-		applymovement (28, moves(face_left))
+		applymovement (28, moves(walk_in_place_left * 1))
 		waitmovement (28)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3203,7 +3219,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (6, moves(face_left))
+		applymovement (6, moves(walk_in_place_left * 1))
 		waitmovement (6)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3255,7 +3271,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (18, moves(face_down))
+		applymovement (18, moves(walk_in_place_down * 1))
 		waitmovement (18)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3328,7 +3344,7 @@ script RebelHarborLoungeClerk {
 		
 		}
 
-				applymovement (19, moves(face_down))
+				applymovement (19, moves(walk_in_place_down * 1))
 				waitmovement (19)
 				goto (PetalburgHarbourOrderChecker)
 		release
@@ -3385,7 +3401,7 @@ script RebelHarborLoungeClerk {
 			setflag (tabletwofourthcorrectbreakfast)
 			}}}
 
-		applymovement (49, moves(face_right))
+		applymovement (49, moves(walk_in_place_right * 1))
 		waitmovement (49)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3436,7 +3452,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (23, moves(face_right))
+		applymovement (23, moves(walk_in_place_right * 1))
 		waitmovement (23)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3483,7 +3499,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (24, moves(face_left))
+		applymovement (24, moves(walk_in_place_left * 1))
 		waitmovement (24)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3534,7 +3550,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (48, moves(face_right))
+		applymovement (48, moves(walk_in_place_right * 1))
 		waitmovement (48)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3555,7 +3571,7 @@ script RebelHarborLoungeClerk {
 
 		{
 			msgbox(format("O-oh, hey there! Guess you bring the bill? Right, just a sec..."))	
-			applymovement (16, moves(face_down))
+			applymovement (16, moves(walk_in_place_down * 1))
 			waitmovement (16)
 			msgbox(format("{COLOR LIGHT_GRAY}{SHADOW WHITE}
 			Psst, honey... did you bring your Running Shoes?"))	
@@ -3592,7 +3608,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (16, moves(face_left))
+		applymovement (16, moves(walk_in_place_left * 1))
 		waitmovement (16)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3637,7 +3653,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (20, moves(face_left))
+		applymovement (20, moves(walk_in_place_left * 1))
 		waitmovement (20)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3689,7 +3705,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (25, moves(face_up))
+		applymovement (25, moves(walk_in_place_up * 1))
 		waitmovement (25)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3738,7 +3754,7 @@ script RebelHarborLoungeClerk {
 		}
 		
 		}
-		applymovement (26, moves(face_up))
+		applymovement (26, moves(walk_in_place_up * 1))
 		waitmovement (26)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3796,7 +3812,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreefirstcorrectbreakfast)
 				}}}
 
-		applymovement (36, moves(face_right))
+		applymovement (36, moves(walk_in_place_right * 1))
 		waitmovement (36)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3843,7 +3859,7 @@ script RebelHarborLoungeClerk {
 		}}
 		}
 
-		applymovement (34, moves(face_up))
+		applymovement (34, moves(walk_in_place_up * 1))
 		waitmovement (34)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3900,7 +3916,7 @@ script RebelHarborLoungeClerk {
 		setflag (tablethreefourthcorrectbreakfast)
 		}}}
 
-		applymovement (46, moves(face_up))
+		applymovement (46, moves(walk_in_place_up * 1))
 		waitmovement (46)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3947,7 +3963,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreesecondcorrectbreakfast)
 				}}}
 
-		applymovement (56, moves(face_down))
+		applymovement (56, moves(walk_in_place_down * 1))
 		waitmovement (56)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -3994,7 +4010,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreefourthcorrectbreakfast)
 				}}}
 
-		applymovement (53, moves(face_left))
+		applymovement (53, moves(walk_in_place_left * 1))
 		waitmovement (53)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4037,7 +4053,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreethirdcorrectbreakfast)
 				}}}
 
-		applymovement (52, moves(face_right))
+		applymovement (52, moves(walk_in_place_right * 1))
 		waitmovement (52)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4102,7 +4118,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreefirstcorrectbreakfast)
 				}}}
 
-		applymovement (5, moves(face_right))
+		applymovement (5, moves(walk_in_place_right * 1))
 		waitmovement (5)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4159,7 +4175,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreesecondcorrectbreakfast)
 				}}}
 
-		applymovement (55, moves(face_down))
+		applymovement (55, moves(walk_in_place_down * 1))
 		waitmovement (55)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4205,7 +4221,7 @@ script RebelHarborLoungeClerk {
 				setflag (tablethreethirdcorrectbreakfast)
 				}}}
 
-		applymovement (22, moves(face_left))
+		applymovement (22, moves(walk_in_place_left * 1))
 		waitmovement (22)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4222,9 +4238,9 @@ script RebelHarborLoungeClerk {
 
 			msgbox(format("That was so yummy! I hope we find another coin tomorrow."))
 
-			applymovement (21, moves(face_right))
+			applymovement (21, moves(walk_in_place_right * 1))
 
-			applymovement (13, moves(face_left))
+			applymovement (13, moves(walk_in_place_left * 1))
 			waitmovement (13)
 			msgbox(format("Gogo will help us look - right Gogo?"))
 			closemessage
@@ -4251,13 +4267,13 @@ script RebelHarborLoungeClerk {
 			{
 
 			msgbox(format("My brother found some pokéyen on the floor, so we're using it to-!"))
-			applymovement (22, moves(face_down))	
-			applymovement (21, moves(face_up))
+			applymovement (22, moves(walk_in_place_down * 1))	
+			applymovement (21, moves(walk_in_place_up * 1))
 			waitmovement (21)
 			msgbox(format("Sssh, be quiet! Somene here might have dropped it, and ask it back!"))
 			applymovement (21, moves(walk_in_place_up))
 			msgbox(format("{COLOR LIGHT_GRAY}{SHADOW WHITE}Oh, I'm sorry big bro...!"))
-			applymovement (22, moves(face_left))
+			applymovement (22, moves(walk_in_place_left * 1))
 			}
 
 			if (flag(harborloungequestaccepted))
@@ -4274,18 +4290,18 @@ script RebelHarborLoungeClerk {
 
 				{msgbox(format("I'll have some Swablu Candies, please!"))
 
-				applymovement (22, moves(face_down))	
-				applymovement (21, moves(face_up))
+				applymovement (22, moves(walk_in_place_down * 1))	
+				applymovement (21, moves(walk_in_place_up * 1))
 				waitmovement (21)
 				msgbox(format("One... if we order the meal, we only have money for one, sis."))
 				applymovement (21, moves(walk_in_place_up))
 				msgbox(format("Oh, okay... just one then!"))
-				applymovement (22, moves(face_left))
+				applymovement (22, moves(walk_in_place_left * 1))
 
 				setflag (tablethreefourthcorrectbreakfast)
 				}}}
 
-		applymovement (21, moves(face_left))
+		applymovement (21, moves(walk_in_place_left * 1))
 		waitmovement (21)
 		goto (PetalburgHarbourOrderChecker)
 		release
@@ -4333,7 +4349,7 @@ script RebelHarborLoungeClerk {
 		\pThis Raticate might bite someone if it's not fed soon..."))
 		
 		}
-		applymovement (50, moves(face_left))
+		applymovement (50, moves(walk_in_place_left * 1))
 		waitmovement (50)
 		release	
 		}
@@ -4468,7 +4484,7 @@ script RebelHarborLoungeClerk {
 
 				}
 
-		applymovement (4, moves(face_down))
+		applymovement (4, moves(walk_in_place_down * 1))
 		waitmovement
 		release	
 		}
@@ -4574,7 +4590,7 @@ script RebelHarborLoungeClerk {
 		}
 
 
-		applymovement (43, moves(face_up))
+		applymovement (43, moves(walk_in_place_up * 1))
 
 		release	
 		}

@@ -120,7 +120,7 @@ script PetalburgDojoIntro {
 
 	setspeaker ([SP_NAME_NORMAN])
     createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
-    msgbox(format("Now, don't stand there, {PLAYER} - come."))
+    msgbox(format("Now, don't stand there, {PLAYER} - join us."))
     removefieldmugshot
     closemessage
 
@@ -194,7 +194,7 @@ script PetalburgDojoIntro {
         waitmovement (3)
         setspeaker ([SP_NAME_NORMAN])
         createfieldmugshot (MUGSHOT_NORMAN , EMOTE_TALK)
-        msgbox(format("Precisely. We want to liberate the Safemon that are held captive there."))
+        msgbox(format("We want to liberate the Safemon that are held captive there."))
 
         applymovement (2, moves(face_left))
         waitmovement (2)
@@ -211,7 +211,7 @@ script PetalburgDojoIntro {
         waitmovement (2)
         setspeaker ([SP_NAME_NORMAN])
         createfieldmugshot (MUGSHOT_NORMAN , EMOTE_ANGRY)
-        msgbox(format("I know it's sudden, {PLAYER} - but if you agree with us..."))
+        msgbox(format("I know it's sudden, {PLAYER} - but if you believe this is right..."))
 
         setspeaker ([SP_NAME_NORMAN])
         createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
@@ -289,7 +289,7 @@ script PetalburgDojoIntro {
 
             setspeaker ([SP_NAME_NORMAN])
             createfieldmugshot (MUGSHOT_NORMAN , EMOTE_HAPPY)
-            msgbox(format("Now, no need to get upset. You do did remarkably well."))
+            msgbox(format("Now, no need to get upset. You two did remarkably well."))
 
             setspeaker ([SP_NAME_NORMAN])
             createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
@@ -299,6 +299,8 @@ script PetalburgDojoIntro {
             setspeaker ([SP_NAME_SHARPY])
             createfieldmugshot (MUGSHOT_SHARPY , EMOTE_NORMAL)  
             msgbox(format("Gotcha! See you later, {PLAYER}."))
+            closemessage
+            removefieldmugshot
 
             setflag (dojonorman)
             applymovement (OBJ_EVENT_ID_NPC_FOLLOWER, moves(walk_right * 2, walk_in_place_down))
@@ -338,7 +340,7 @@ script PetalburgDojoIntro {
 
             setspeaker ([SP_NAME_NORMAN])
             createfieldmugshot (MUGSHOT_NORMAN , EMOTE_TALK)
-            msgbox(format("We went over {COLOR BLUE}Devon Co.{COLOR DARK_GRAY} - but do you know about Rebels too?"))
+            msgbox(format("We went over {COLOR BLUE}Devon Co.{COLOR DARK_GRAY} - but do you know about {COLOR RED}Rebels{COLOR DARK_GRAY} too?"))
 
                 dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "I do", "I don't")
 
@@ -350,12 +352,12 @@ script PetalburgDojoIntro {
                 rebelcatchup:
                 setspeaker ([SP_NAME_NORMAN])
                 createfieldmugshot (MUGSHOT_NORMAN , EMOTE_TALK)
-                msgbox(format("Rebels are a troublesome bunch, but they do not worry me as much as {COLOR BLUE}Devon{COLOR DARK_GRAY}."))
+                msgbox(format("{COLOR RED}Rebels{COLOR DARK_GRAY} are a troublesome bunch, but they do not worry me as much as {COLOR BLUE}Devon{COLOR DARK_GRAY}."))
                 
                 setspeaker ([SP_NAME_NORMAN])
                 createfieldmugshot (MUGSHOT_NORMAN , EMOTE_TALK)
-                msgbox(format("They are a reactionary force to {COLOR BLUE}Devon{COLOR DARK_GRAY}. If we deal with {COLOR BLUE}Devon{COLOR DARK_GRAY}, the Rebel situation
-                should sort itself out."))
+                msgbox(format("They are a reactionary force to {COLOR BLUE}Devon{COLOR DARK_GRAY}.
+                If we deal with {COLOR BLUE}Devon{COLOR DARK_GRAY}, the {COLOR RED}Rebels{COLOR DARK_GRAY} situation should sort itself out."))
                 
                 setspeaker ([SP_NAME_NORMAN])
                 createfieldmugshot (MUGSHOT_NORMAN , EMOTE_ANGRY)
@@ -369,8 +371,8 @@ script PetalburgDojoIntro {
                 setspeaker ([SP_NAME_NORMAN])
                 createfieldmugshot (MUGSHOT_NORMAN , EMOTE_MENACING)
                 msgbox(format("To avoid that, I want you
-                to go see the Rebel Leader in Petalburg, and ask him and
-                his Rebels leave {COLOR GREEN}Route 104{COLOR DARK_GRAY} alone."))
+                to go see the {COLOR RED}Rebel Leader{COLOR DARK_GRAY} in Petalburg, and ask him and
+                his {COLOR RED}Rebels{COLOR DARK_GRAY} leave {COLOR GREEN}Route 104{COLOR DARK_GRAY} alone."))
                 
                 setspeaker ([SP_NAME_NORMAN])
                 createfieldmugshot (MUGSHOT_NORMAN , EMOTE_ANGRY)
@@ -387,6 +389,8 @@ script PetalburgDojoIntro {
                 }
 
                 if (var(VAR_RESULT) == 1) {
+                setspeaker ([SP_NAME_NORMAN])
+                createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
                 msgbox(format("Really? I heard they were causing trouble in Oldale recently."))
                 goto (rebelcatchup)
                 }
@@ -431,7 +435,7 @@ script PetalburgDojoIntro {
         setspeaker ([SP_NAME_NORMAN])
         createfieldmugshot (MUGSHOT_NORMAN , EMOTE_ANGRY)
         msgbox(format("But then they began to privatize said centers, absorb Pokémarts, build roads without regard
-        to nature, put tolls on travel. The list goes on and on.
+        to nature, put tolls on travel... The list goes on and on.
         \pAnd to top it all off... they began to turn Pokémon into Safemon."))
         goto (devoncatchup)}
 
@@ -524,13 +528,13 @@ script Petalburg_DojoNormanIdle {
     createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
 	if (var(VAR_PETALBURG_PHASE) == 2)
     {msgbox(format("Thank you, {PLAYER}. I would go to speak with my acquaintance myself...
-    \pBut me being seen in the arcade would only link our actions to the Rebels.\pI am too
-    well known. You, on the other hand, should pass unnoticed."))}
+    \pBut me being seen in the arcade would only link our actions to the {COLOR RED}Rebels{COLOR DARK_GRAY}.
+    \pI am too well known. You, on the other hand, should pass unnoticed."))}
 
 	if (var(VAR_PETALBURG_PHASE) == 3)
     {msgbox(format("{PLAYER} - Did you speak with my acquaintance yet?
-    \pAs the leader of the Rebels, you will most likely find him in their base.
-    \pAnd that's Petalburg Arcade. Of course, that's just their legal front.
+    \pAs the leader of the {COLOR RED}Rebels{COLOR DARK_GRAY}, you will most likely find him in their base.
+    \pAnd that's {COLOR GREEN}Petalburg Arcade{COLOR DARK_GRAY}. Of course, that's just their legal front.
     \pJust be careful. They are a rowdy bunch."))}
 
 	if (var(VAR_PETALBURG_PHASE) == 4)
@@ -611,12 +615,13 @@ script PetalburgDojoNoRoomAccess {
     setspeaker ([SP_NAME_NORMAN])
     createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
     msgbox(format("You know this dojo, {PLAYER}. There's no exit that way."))
-    
+    closemessage
+    removefieldmugshot
     applymovement(1, moves(face_down))
     applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_down * 1))
     waitmovement (OBJ_EVENT_ID_PLAYER)
 
-    removefieldmugshot
+
     release
 
 }

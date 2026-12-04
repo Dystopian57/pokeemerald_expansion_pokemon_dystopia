@@ -3,7 +3,6 @@ raw `
 `
 
 mapscripts PetalburgLandfill_MapScripts {
-    MAP_SCRIPT_ON_LOAD: PetalburgLandfillWeather
 	MAP_SCRIPT_ON_LOAD: DynamicWeatherLandfill}
 
 script DynamicWeatherLandfill {
@@ -42,17 +41,247 @@ script PetalburgLandfillShade {
 }
 
 script PetalburgLandfillFog1 {
+	playbgm (MUS_MAKOREACTOR, TRUE)
 	setweather (WEATHER_FOG_HORIZONTAL)
 	setvar(VAR_PETALBURGLANDFILL_WEATHER, 2)
 }
 
 script PetalburgLandfillFog2 {
+	playbgm (MUS_MAKOREACTOR, TRUE)
 	setweather (WEATHER_FOG_HORIZONTAL)
 	setvar(VAR_PETALBURGLANDFILL_WEATHER, 3)
 }
 
 
 script PetalburgLandfillEndFog {
+	playbgm (MUS_MAKOREACTOR, TRUE)
 	setweather (WEATHER_FOG_HORIZONTAL)
 	setvar(VAR_PETALBURGLANDFILL_WEATHER, 0)
+}
+
+
+script PetalburgScrapyardTruck1Pointer  {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Garbage truck. Seems to have been abandoned.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (15, 25, 9)}
+	release
+
+}
+
+
+script PetalburgScrapyardTruck1 {
+	
+	lock
+
+	if (flag(petscrapyardtruckonefuel))
+
+	{msgbox(format("It's a Devon Garbage truck. Seems to have been abandoned."))
+	goto (endoffuelscooper4)}
+
+	if (!flag(petscrapyardtruckonefuel))
+
+	{
+
+    if(var(VAR_FUELSCOOPERLEVEL) == 4)
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
+	goto (endoffuelscooper4)}
+
+	msgbox(format("This vehicle might have fuel...\nUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper4)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+
+			closemessage
+
+			playse (SE_M_ABSORB)
+			waitse
+			playse (SE_M_ABSORB)
+			waitse
+
+			msgbox(format("A thick substance oozes from the truck's tank... it's not fuel!"))
+
+			setwildbattle (SPECIES_GRIMER, 14)
+			dowildbattle
+
+			    if(var(VAR_RESULT) == B_OUTCOME_WON){
+				msgbox(format("The Grimer retreats inside the truck's fuel tank..."))
+				closemessage
+				setflag (petscrapyardtruckonefuel)
+				}
+
+
+
+			}
+
+			}
+
+		endoffuelscooper4:
+		release
+
+}
+
+
+script PetalburgScrapyardTruck2Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Garbage truck. Seems to have been abandoned.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (15, 28, 9)}
+	release
+
+}
+
+
+script PetalburgScrapyardTruck2 {
+	lock
+	msgbox(format("The truck's fuel tank has a gaping hole. Someone has taken its fuel."))
+	release
+}
+
+script PetalburgScrapyardRandomCar {
+	lock
+	
+	msgbox(format("A car with only part of its frame left.")) 
+
+
+	release
+}
+
+
+script PetalburgScrapyardRandomVan {
+	lock
+	
+	msgbox(format("The Devon Hauler has been stripped down to its tires."))
+	release
+}
+	
+script PetalburgScrapyardRandomMotorbike {
+	lock
+	
+	msgbox(format("A motorbike with most of its parts salvaged."))
+	release
+}
+
+script PetalburgScrapyardRandomBike {
+	lock
+	
+	msgbox(format("A motorbike with most of its parts salvaged."))
+	release
+}
+
+script PetalburgScrapyardCarPile {
+	lock
+
+	msgbox(format("A pile of crunched cars in a precarious balance... better not
+	to touch this."))
+	release
+}
+
+script PetalburgScrapyardBarrel {
+	lock
+
+	msgbox(format("The barrel is full of sullied rainwater."))
+	release
+}
+
+
+script PetalburgScrapyardVan2Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. It's in a pretty bad state.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (3, 28, 9)}
+	release
+
+}
+
+
+script PetalburgScrapyardVan2 {
+	
+	lock
+
+	if (flag(petscrapyardvantwofuel))
+
+	{msgbox(format("It's a Devon Hauler. Seems to have been abandoned."))
+	goto (endoffuelscooper4)}
+
+	if (!flag(petscrapyardvantwofuel))
+
+	{
+
+    if(var(VAR_FUELSCOOPERLEVEL) == 4)
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
+	goto (endoffuelscooper4)}
+
+	msgbox(format("This vehicle might have fuel...\nUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper4)
+		}
+
+
+
+		if (var(VAR_RESULT) == 0) {
+
+			closemessage
+
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+
+
+			addvar (VAR_FUELSCOOPERLEVEL, + 1)
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 1){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 2){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 3){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three quarters full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 4){
+			playfanfare (MUS_RG_PHOTO)
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely full!"))
+			}
+
+	
+				setflag (petscrapyardvantwofuel)
+
+        
+			}
+
+			}
+		release
 }

@@ -202,13 +202,12 @@ script PetalburgHardwareStoreClerk {
                     Devon is hoarding all of the oil from the
                     Pacifidlog Rig. It's been getting harder and harder to get.
                     \pIf we don't get fuel to sell, may as well close the store.
-                    To help us prevent that... take this!"))
+                    \pBut you can help us prevent that... with this!"))
 
                     giveitem (ITEM_SCIZORITE)
 
                     msgbox(format("That's a Fuel Scooper. With it, you can extract fuel from
-                    different sources, such as barrels or vehicles.\pNow, depending on where
-                    you extract the fuel from, it might be considered stealing...\pBut this is
+                    all sorts of vehicles.\pNow, unless the vehicle is abandoned, it might be considered stealing...\pBut this is
                     the Rebel Zone. You can only get so far by being moral.\pSo we won't argue
                     with the methods you choose.\pJust be careful, and come back once the tank
                     attached to the scooper is full!"))
@@ -233,8 +232,8 @@ script PetalburgHardwareStoreClerk {
                         {
                         msgbox(format("Why, you still haven't scooped anything! Bah!\pYou better
                         get it moving, or I'll give that scooper to someone who wants in on the deal.
-                        \pIf this were a videogame, you'd just have to like, get close to a vehicle,
-                        and interact with it. It's that simple."))          
+                        \pIf this were a videogame, you'd just have to like, get close to a vehicle, or
+                        a barrel, and interact with it. It's that simple."))          
                         }
 
                         if(var(VAR_FUELSCOOPERLEVEL) == 1)

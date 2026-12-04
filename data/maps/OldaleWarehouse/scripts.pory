@@ -149,7 +149,18 @@ script OldaleWarehouseLoadtad {
 
 script OldaleWarehouseForklift {
     lock
-    msgbox(format("The forklift shows signs of misuse."))
+
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{	msgbox(format("The forklift shows signs of misuse.")) }
+
+
+	else
+	{
+    msgbox(format("The forklift could have fuel to scoop, but there's too many eyes around..."))
+	}
+
+
     releaseall
     }
 

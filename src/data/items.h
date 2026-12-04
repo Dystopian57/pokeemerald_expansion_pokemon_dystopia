@@ -5954,9 +5954,9 @@ const struct Item gItemsInfo[] =
         .name = ITEM_NAME("Fuel Scooper"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A machine that\n"
+            "A device that\n"
             "suctions fuel from\n"
-            "various sources."),
+            "vehicles."),
         .importance = 2,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_BAG_MENU,

@@ -2128,7 +2128,7 @@ const struct SpeciesInfo gSpeciesInfo[] =
             "Many experts argue against considering\n"
             "Kamoken a distinct species, and claim they\n"
             "are only behaviourally different from\n"
-            "Far'fetches in their choice of 'sticks'."),
+            "Far'fetches in their choice of “sticks”."),
         .pokemonScale = 330,
         .pokemonOffset = 2,
         .trainerScale = 293,

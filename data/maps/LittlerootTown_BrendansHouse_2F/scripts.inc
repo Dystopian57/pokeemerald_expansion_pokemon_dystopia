@@ -1186,7 +1186,7 @@ Setclocktoleave_Text_0:
 
 PlayerRoomGamecube_Text_0:
 # 359 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	.string "{COLOR DARK_GRAY}It's an old Dreamcast. The game\n"
+	.string "{COLOR DARK_GRAY}It's an old Sega Dreamcast. The game\n"
 	.string "“Shenmue” is loaded in.$"
 
 PlayerRoomTV_Text_0:

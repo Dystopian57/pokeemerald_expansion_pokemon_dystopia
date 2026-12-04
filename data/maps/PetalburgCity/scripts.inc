@@ -3208,551 +3208,1000 @@ SmallSenseiShake::
 	return
 
 
-ArcadeLotFuelScooperTruck1Pointer::
-# 1945 "data/maps/PetalburgCity/scripts.pory"
+HardwareStoreFuelScooperVanPointer::
+# 1946 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 1947 "data/maps/PetalburgCity/scripts.pory"
-	msgbox ArcadeLotFuelScooperTruck1Pointer_Text_0
-# 1948 "data/maps/PetalburgCity/scripts.pory"
-	dofieldeffectsparkle 10, 31, 9
-# 1949 "data/maps/PetalburgCity/scripts.pory"
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq HardwareStoreFuelScooperVanPointer_2
+# 1953 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 1954 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 31, 33, 9
+HardwareStoreFuelScooperVanPointer_1:
+# 1955 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
+HardwareStoreFuelScooperVanPointer_2:
+# 1949 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_0
+	goto HardwareStoreFuelScooperVanPointer_1
+
+
+HardwareStoreFuelScooperVan::
+# 1961 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq HardwareStoreFuelScooperVan_2
+# 1968 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVan_Text_0
+HardwareStoreFuelScooperVan_1:
+# 1970 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+HardwareStoreFuelScooperVan_2:
+# 1964 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_0
+	goto HardwareStoreFuelScooperVan_1
+
+
+ArcadeLotFuelScooperTruck1Pointer::
+# 1976 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperTruck1Pointer_2
+# 1983 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 1984 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 10, 31, 9
+ArcadeLotFuelScooperTruck1Pointer_1:
+# 1985 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperTruck1Pointer_2:
+# 1979 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1Pointer_Text_0
+	goto ArcadeLotFuelScooperTruck1Pointer_1
+
 
 ArcadeLotFuelScooperTruck1::
-# 1956 "data/maps/PetalburgCity/scripts.pory"
+# 1992 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 1958 "data/maps/PetalburgCity/scripts.pory"
+# 1994 "data/maps/PetalburgCity/scripts.pory"
 	goto_if_set arcadelottruck1fuel, ArcadeLotFuelScooperTruck1_2
 ArcadeLotFuelScooperTruck1_1:
-# 1963 "data/maps/PetalburgCity/scripts.pory"
+# 1999 "data/maps/PetalburgCity/scripts.pory"
 	goto_if_unset arcadelottruck1fuel, ArcadeLotFuelScooperTruck1_5
 ArcadeLotFuelScooperTruck1_4:
-# 2051 "data/maps/PetalburgCity/scripts.pory"
+# 2095 "data/maps/PetalburgCity/scripts.pory"
 endoffuelscooper:
-# 2052 "data/maps/PetalburgCity/scripts.pory"
+# 2096 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
 ArcadeLotFuelScooperTruck1_2:
-# 1960 "data/maps/PetalburgCity/scripts.pory"
+# 1996 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_0
-# 1961 "data/maps/PetalburgCity/scripts.pory"
+# 1997 "data/maps/PetalburgCity/scripts.pory"
 	goto endoffuelscooper
 	goto ArcadeLotFuelScooperTruck1_1
 
 ArcadeLotFuelScooperTruck1_5:
-# 1967 "data/maps/PetalburgCity/scripts.pory"
+# 2003 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 4
 	goto_if_eq ArcadeLotFuelScooperTruck1_8
 ArcadeLotFuelScooperTruck1_7:
-# 1972 "data/maps/PetalburgCity/scripts.pory"
+# 2009 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_2
-# 1973 "data/maps/PetalburgCity/scripts.pory"
+# 2010 "data/maps/PetalburgCity/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgMartialArtsSensei_Text_5, PetalburgMartialArtsSensei_Text_6
-# 1975 "data/maps/PetalburgCity/scripts.pory"
+# 2012 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq ArcadeLotFuelScooperTruck1_11
 ArcadeLotFuelScooperTruck1_10:
-# 1979 "data/maps/PetalburgCity/scripts.pory"
+# 2016 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq ArcadeLotFuelScooperTruck1_13
 	goto ArcadeLotFuelScooperTruck1_4
 
 ArcadeLotFuelScooperTruck1_8:
-# 1968 "data/maps/PetalburgCity/scripts.pory"
+# 2004 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_1
-# 1970 "data/maps/PetalburgCity/scripts.pory"
+# 2007 "data/maps/PetalburgCity/scripts.pory"
 	goto endoffuelscooper
 	goto ArcadeLotFuelScooperTruck1_7
 
 ArcadeLotFuelScooperTruck1_11:
-# 1976 "data/maps/PetalburgCity/scripts.pory"
+# 2013 "data/maps/PetalburgCity/scripts.pory"
 	goto endoffuelscooper
 	goto ArcadeLotFuelScooperTruck1_10
 
 ArcadeLotFuelScooperTruck1_13:
-# 1981 "data/maps/PetalburgCity/scripts.pory"
+# 2018 "data/maps/PetalburgCity/scripts.pory"
 	closemessage
-# 1983 "data/maps/PetalburgCity/scripts.pory"
+# 2020 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_M_GIGA_DRAIN
-# 1984 "data/maps/PetalburgCity/scripts.pory"
+# 2021 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 1985 "data/maps/PetalburgCity/scripts.pory"
+# 2022 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_M_GIGA_DRAIN
-# 1986 "data/maps/PetalburgCity/scripts.pory"
+# 2023 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 1989 "data/maps/PetalburgCity/scripts.pory"
+# 2026 "data/maps/PetalburgCity/scripts.pory"
 	addvar VAR_FUELSCOOPERLEVEL, + 1
-# 1991 "data/maps/PetalburgCity/scripts.pory"
+# 2028 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 1
 	goto_if_eq ArcadeLotFuelScooperTruck1_16
 ArcadeLotFuelScooperTruck1_15:
-# 1995 "data/maps/PetalburgCity/scripts.pory"
+# 2032 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 2
 	goto_if_eq ArcadeLotFuelScooperTruck1_19
 ArcadeLotFuelScooperTruck1_18:
-# 1999 "data/maps/PetalburgCity/scripts.pory"
+# 2036 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 3
 	goto_if_eq ArcadeLotFuelScooperTruck1_22
 ArcadeLotFuelScooperTruck1_21:
-# 2003 "data/maps/PetalburgCity/scripts.pory"
+# 2040 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 4
 	goto_if_eq ArcadeLotFuelScooperTruck1_25
 ArcadeLotFuelScooperTruck1_24:
-# 2010 "data/maps/PetalburgCity/scripts.pory"
+# 2047 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_0x8004, 2
-# 2011 "data/maps/PetalburgCity/scripts.pory"
+# 2048 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_0x8005, 6
-# 2012 "data/maps/PetalburgCity/scripts.pory"
+# 2049 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_0x8006, 4
-# 2013 "data/maps/PetalburgCity/scripts.pory"
+# 2050 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_0x8007, 4
-# 2014 "data/maps/PetalburgCity/scripts.pory"
+# 2051 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_TRUCK_DOOR
-# 2015 "data/maps/PetalburgCity/scripts.pory"
+# 2052 "data/maps/PetalburgCity/scripts.pory"
 	special ShakeCamera
-# 2018 "data/maps/PetalburgCity/scripts.pory"
+# 2055 "data/maps/PetalburgCity/scripts.pory"
 	clearflag angryfuelowner
-# 2019 "data/maps/PetalburgCity/scripts.pory"
+# 2056 "data/maps/PetalburgCity/scripts.pory"
 	addobject 59
-# 2020 "data/maps/PetalburgCity/scripts.pory"
+# 2057 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 2022 "data/maps/PetalburgCity/scripts.pory"
+# 2059 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_LEDGE
-# 2023 "data/maps/PetalburgCity/scripts.pory"
+# 2060 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 59, ArcadeLotFuelScooperTruck1_Movement_0
-# 2024 "data/maps/PetalburgCity/scripts.pory"
+# 2061 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 2026 "data/maps/PetalburgCity/scripts.pory"
+# 2063 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_PIN
-# 2027 "data/maps/PetalburgCity/scripts.pory"
+# 2064 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 59, PetalburgRiotDontblockthewayRebel_Movement_0
-# 2028 "data/maps/PetalburgCity/scripts.pory"
+# 2065 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement
-# 2030 "data/maps/PetalburgCity/scripts.pory"
+# 2067 "data/maps/PetalburgCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotRebelLead_Movement_1
+# 2068 "data/maps/PetalburgCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_FOLLOWER, PetalburgRiotRebelLead_Movement_1
+# 2069 "data/maps/PetalburgCity/scripts.pory"
+	waitmovement OBJ_EVENT_ID_FOLLOWER
+# 2071 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_7
-# 2031 "data/maps/PetalburgCity/scripts.pory"
-	trainerbattle_no_intro TRAINER_RICKY_1, ConstructionWorkerM102_Outro
-# 2033 "data/maps/PetalburgCity/scripts.pory"
+# 2072 "data/maps/PetalburgCity/scripts.pory"
+	trainerbattle_no_intro TRAINER_ANDREW, FuelTrainerPetalburg1_Outro
+# 2074 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_8
-# 2039 "data/maps/PetalburgCity/scripts.pory"
+# 2080 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2081 "data/maps/PetalburgCity/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2083 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_FLEE
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 59, ArcadeLotFuelScooperTruck1_Movement_1
-# 2042 "data/maps/PetalburgCity/scripts.pory"
+# 2086 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 59
-# 2043 "data/maps/PetalburgCity/scripts.pory"
+# 2087 "data/maps/PetalburgCity/scripts.pory"
 	removeobject 59
-# 2044 "data/maps/PetalburgCity/scripts.pory"
+# 2088 "data/maps/PetalburgCity/scripts.pory"
 	setflag angryfuelowner
-# 2045 "data/maps/PetalburgCity/scripts.pory"
+# 2089 "data/maps/PetalburgCity/scripts.pory"
 	setflag arcadelottruck1fuel
 	goto ArcadeLotFuelScooperTruck1_4
 
 ArcadeLotFuelScooperTruck1_16:
-# 1992 "data/maps/PetalburgCity/scripts.pory"
+# 2029 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_3
 	goto ArcadeLotFuelScooperTruck1_15
 
 ArcadeLotFuelScooperTruck1_19:
-# 1996 "data/maps/PetalburgCity/scripts.pory"
+# 2033 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_4
 	goto ArcadeLotFuelScooperTruck1_18
 
 ArcadeLotFuelScooperTruck1_22:
-# 2000 "data/maps/PetalburgCity/scripts.pory"
+# 2037 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_5
 	goto ArcadeLotFuelScooperTruck1_21
 
 ArcadeLotFuelScooperTruck1_25:
-# 2004 "data/maps/PetalburgCity/scripts.pory"
+# 2041 "data/maps/PetalburgCity/scripts.pory"
 	playfanfare MUS_RG_PHOTO
-# 2005 "data/maps/PetalburgCity/scripts.pory"
+# 2042 "data/maps/PetalburgCity/scripts.pory"
 	msgbox ArcadeLotFuelScooperTruck1_Text_6
 	goto ArcadeLotFuelScooperTruck1_24
 
 
-PetalburgTrendyPhraseGuitarist::
-# 2058 "data/maps/PetalburgCity/scripts.pory"
+ArcadeLotFuelScooperCar1Pointer::
+# 2105 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2059 "data/maps/PetalburgCity/scripts.pory"
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperCar1Pointer_2
+# 2112 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 2113 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 12, 33, 9
+ArcadeLotFuelScooperCar1Pointer_1:
+# 2114 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar1Pointer_2:
+# 2108 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar1Pointer_Text_0
+	goto ArcadeLotFuelScooperCar1Pointer_1
+
+
+ArcadeLotFuelScooperCar1::
+# 2121 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperCar1_2
+# 2128 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar1_Text_0
+ArcadeLotFuelScooperCar1_1:
+# 2129 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar1_2:
+# 2124 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar1Pointer_Text_0
+	goto ArcadeLotFuelScooperCar1_1
+
+
+ArcadeLotFuelScooperTruck2Pointer::
+# 2137 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperTruck2Pointer_2
+# 2144 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 2145 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 18, 33, 9
+ArcadeLotFuelScooperTruck2Pointer_1:
+# 2146 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperTruck2Pointer_2:
+# 2140 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1Pointer_Text_0
+	goto ArcadeLotFuelScooperTruck2Pointer_1
+
+
+ArcadeLotFuelScooperTruck2::
+# 2153 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperTruck2_2
+# 2163 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_2
+# 2164 "data/maps/PetalburgCity/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgMartialArtsSensei_Text_5, PetalburgMartialArtsSensei_Text_6
+# 2166 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq ArcadeLotFuelScooperTruck2_6
+ArcadeLotFuelScooperTruck2_5:
+# 2170 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq ArcadeLotFuelScooperTruck2_8
+ArcadeLotFuelScooperTruck2_1:
+# 2184 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperTruck2_2:
+# 2156 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1Pointer_Text_0
+	goto ArcadeLotFuelScooperTruck2_1
+
+ArcadeLotFuelScooperTruck2_6:
+# 2167 "data/maps/PetalburgCity/scripts.pory"
+	goto endoffuelscooper2
+	goto ArcadeLotFuelScooperTruck2_5
+
+ArcadeLotFuelScooperTruck2_8:
+# 2172 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_TRUCK_STOP
+# 2173 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2174 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_TRUCK_STOP
+# 2175 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2177 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck2_Text_0
+	goto ArcadeLotFuelScooperTruck2_1
+
+
+ArcadeLotFuelScooperCar2Pointer::
+# 2192 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperCar2Pointer_2
+# 2199 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 2200 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 10, 35, 9
+ArcadeLotFuelScooperCar2Pointer_1:
+# 2201 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar2Pointer_2:
+# 2195 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar1Pointer_Text_0
+	goto ArcadeLotFuelScooperCar2Pointer_1
+
+
+ArcadeLotFuelScooperCar2::
+# 2208 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperCar2_2
+# 2215 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar2_Text_0
+ArcadeLotFuelScooperCar2_1:
+# 2217 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar2_2:
+# 2211 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar1Pointer_Text_0
+	goto ArcadeLotFuelScooperCar2_1
+
+
+ArcadeLotFuelScooperCar3Pointer::
+# 2225 "data/maps/PetalburgCity/scripts.pory"
+	lock
+	checkitem ITEM_SCIZORITE
+# 0 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq ArcadeLotFuelScooperCar3Pointer_2
+# 2232 "data/maps/PetalburgCity/scripts.pory"
+	msgbox HardwareStoreFuelScooperVanPointer_Text_1
+# 2233 "data/maps/PetalburgCity/scripts.pory"
+	dofieldeffectsparkle 18, 35, 9
+ArcadeLotFuelScooperCar3Pointer_1:
+# 2234 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar3Pointer_2:
+# 2228 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1Pointer_Text_0
+	goto ArcadeLotFuelScooperCar3Pointer_1
+
+
+ArcadeLotFuelScooperCar3::
+# 2243 "data/maps/PetalburgCity/scripts.pory"
+	lock
+# 2245 "data/maps/PetalburgCity/scripts.pory"
+	goto_if_set arcadelotcar3fuel, ArcadeLotFuelScooperCar3_2
+ArcadeLotFuelScooperCar3_1:
+# 2250 "data/maps/PetalburgCity/scripts.pory"
+	goto_if_unset arcadelotcar3fuel, ArcadeLotFuelScooperCar3_5
+ArcadeLotFuelScooperCar3_4:
+# 2353 "data/maps/PetalburgCity/scripts.pory"
+endoffuelscooper2:
+# 2354 "data/maps/PetalburgCity/scripts.pory"
+	release
+	return
+
+ArcadeLotFuelScooperCar3_2:
+# 2247 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_0
+# 2248 "data/maps/PetalburgCity/scripts.pory"
+	goto endoffuelscooper2
+	goto ArcadeLotFuelScooperCar3_1
+
+ArcadeLotFuelScooperCar3_5:
+# 2254 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_FUELSCOOPERLEVEL, 4
+	goto_if_eq ArcadeLotFuelScooperCar3_8
+ArcadeLotFuelScooperCar3_7:
+# 2260 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_2
+# 2261 "data/maps/PetalburgCity/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgMartialArtsSensei_Text_5, PetalburgMartialArtsSensei_Text_6
+# 2263 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq ArcadeLotFuelScooperCar3_11
+ArcadeLotFuelScooperCar3_10:
+# 2267 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq ArcadeLotFuelScooperCar3_13
+	goto ArcadeLotFuelScooperCar3_4
+
+ArcadeLotFuelScooperCar3_8:
+# 2255 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_1
+# 2258 "data/maps/PetalburgCity/scripts.pory"
+	goto endoffuelscooper
+	goto ArcadeLotFuelScooperCar3_7
+
+ArcadeLotFuelScooperCar3_11:
+# 2264 "data/maps/PetalburgCity/scripts.pory"
+	goto endoffuelscooper2
+	goto ArcadeLotFuelScooperCar3_10
+
+ArcadeLotFuelScooperCar3_13:
+# 2269 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2271 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_M_GIGA_DRAIN
+# 2272 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2273 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_M_GIGA_DRAIN
+# 2274 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2277 "data/maps/PetalburgCity/scripts.pory"
+	addvar VAR_FUELSCOOPERLEVEL, + 1
+# 2279 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_FUELSCOOPERLEVEL, 1
+	goto_if_eq ArcadeLotFuelScooperCar3_16
+ArcadeLotFuelScooperCar3_15:
+# 2283 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_FUELSCOOPERLEVEL, 2
+	goto_if_eq ArcadeLotFuelScooperCar3_19
+ArcadeLotFuelScooperCar3_18:
+# 2287 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_FUELSCOOPERLEVEL, 3
+	goto_if_eq ArcadeLotFuelScooperCar3_22
+ArcadeLotFuelScooperCar3_21:
+# 2291 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_FUELSCOOPERLEVEL, 4
+	goto_if_eq ArcadeLotFuelScooperCar3_25
+ArcadeLotFuelScooperCar3_24:
+# 2301 "data/maps/PetalburgCity/scripts.pory"
+	clearflag angryfuelownertwo
+# 2302 "data/maps/PetalburgCity/scripts.pory"
+	addobject 1
+# 2303 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2305 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_RG_DOOR
+# 2306 "data/maps/PetalburgCity/scripts.pory"
+	applymovement 1, ArcadeLotFuelScooperCar3_Movement_0
+# 2307 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2309 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_M_YAWN
+# 2311 "data/maps/PetalburgCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotDevonLead_Movement_0
+# 2312 "data/maps/PetalburgCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_FOLLOWER, PetalburgRiotDevonLead_Movement_0
+# 2313 "data/maps/PetalburgCity/scripts.pory"
+	waitmovement
+# 2315 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_1
+# 2317 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_2
+# 2318 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2320 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_LEDGE
+# 2321 "data/maps/PetalburgCity/scripts.pory"
+	applymovement 1, PetalburgRiotCutscene_Movement_8
+# 2322 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2324 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_3
+# 2326 "data/maps/PetalburgCity/scripts.pory"
+	trainerbattle_no_intro TRAINER_JUSTIN, FuelTrainerPetalburg2_Outro
+# 2328 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_4
+# 2330 "data/maps/PetalburgCity/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 2332 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_LEDGE
+# 2333 "data/maps/PetalburgCity/scripts.pory"
+	applymovement 1, ArcadeLotFuelScooperCar3_Movement_1
+# 2334 "data/maps/PetalburgCity/scripts.pory"
+	waitse
+# 2336 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperCar3_Text_5
+# 2338 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2339 "data/maps/PetalburgCity/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 2341 "data/maps/PetalburgCity/scripts.pory"
+	playse SE_FLEE
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	applymovement 1, ArcadeLotFuelScooperCar3_Movement_2
+# 2344 "data/maps/PetalburgCity/scripts.pory"
+	waitmovement 1
+# 2345 "data/maps/PetalburgCity/scripts.pory"
+	removeobject 1
+# 2346 "data/maps/PetalburgCity/scripts.pory"
+	setflag angryfuelownertwo
+# 2347 "data/maps/PetalburgCity/scripts.pory"
+	setflag arcadelotcar3fuel
+	goto ArcadeLotFuelScooperCar3_4
+
+ArcadeLotFuelScooperCar3_16:
+# 2280 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_3
+	goto ArcadeLotFuelScooperCar3_15
+
+ArcadeLotFuelScooperCar3_19:
+# 2284 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_4
+	goto ArcadeLotFuelScooperCar3_18
+
+ArcadeLotFuelScooperCar3_22:
+# 2288 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_5
+	goto ArcadeLotFuelScooperCar3_21
+
+ArcadeLotFuelScooperCar3_25:
+# 2292 "data/maps/PetalburgCity/scripts.pory"
+	playfanfare MUS_RG_PHOTO
+# 2293 "data/maps/PetalburgCity/scripts.pory"
+	msgbox ArcadeLotFuelScooperTruck1_Text_6
+	goto ArcadeLotFuelScooperCar3_24
+
+
+PetalburgTrendyPhraseGuitarist::
+# 2365 "data/maps/PetalburgCity/scripts.pory"
+	lock
+# 2366 "data/maps/PetalburgCity/scripts.pory"
 	call Common_EventScript_BufferTrendyPhrase
-# 2060 "data/maps/PetalburgCity/scripts.pory"
+# 2367 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgTrendyPhraseGuitarist_Text_0
-# 2063 "data/maps/PetalburgCity/scripts.pory"
+# 2370 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
 
 PetalburgWildZoneNPCIntroTrigger::
-# 2068 "data/maps/PetalburgCity/scripts.pory"
+# 2375 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2069 "data/maps/PetalburgCity/scripts.pory"
+# 2376 "data/maps/PetalburgCity/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2070 "data/maps/PetalburgCity/scripts.pory"
+# 2377 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_PIN
-# 2071 "data/maps/PetalburgCity/scripts.pory"
+# 2378 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotDontblockthewayRebel_Movement_0
-# 2072 "data/maps/PetalburgCity/scripts.pory"
+# 2379 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 12
-# 2073 "data/maps/PetalburgCity/scripts.pory"
+# 2380 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_9
-# 2074 "data/maps/PetalburgCity/scripts.pory"
+# 2381 "data/maps/PetalburgCity/scripts.pory"
 	goto PetalburgWildZoneNPC
 	return
 
 
 PetalburgWildZoneNPCBuyTrigger::
-# 2079 "data/maps/PetalburgCity/scripts.pory"
+# 2386 "data/maps/PetalburgCity/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2080 "data/maps/PetalburgCity/scripts.pory"
+# 2387 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_9
-# 2081 "data/maps/PetalburgCity/scripts.pory"
+# 2388 "data/maps/PetalburgCity/scripts.pory"
 	goto PetalburgWildZoneNPC
 	return
 
 
 PetalburgWildZoneNPCLeaveTrigger::
-# 2087 "data/maps/PetalburgCity/scripts.pory"
+# 2394 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2088 "data/maps/PetalburgCity/scripts.pory"
+# 2395 "data/maps/PetalburgCity/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2089 "data/maps/PetalburgCity/scripts.pory"
+# 2396 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_M_METRONOME
-# 2090 "data/maps/PetalburgCity/scripts.pory"
+# 2397 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgMartialArtsSensei_Movement_0
-# 2091 "data/maps/PetalburgCity/scripts.pory"
+# 2398 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 12
-# 2092 "data/maps/PetalburgCity/scripts.pory"
+# 2399 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_9
-# 2093 "data/maps/PetalburgCity/scripts.pory"
+# 2400 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement
-# 2094 "data/maps/PetalburgCity/scripts.pory"
+# 2401 "data/maps/PetalburgCity/scripts.pory"
 	goto PetalburgWildZoneNPC
 	return
 
 
 PetalburgWildZoneNPC::
-# 2100 "data/maps/PetalburgCity/scripts.pory"
+# 2407 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2101 "data/maps/PetalburgCity/scripts.pory"
+# 2408 "data/maps/PetalburgCity/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2103 "data/maps/PetalburgCity/scripts.pory"
+# 2410 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_PETALBURG_WILD_ZONE, 2
 	goto_if_eq PetalburgWildZoneNPC_2
 PetalburgWildZoneNPC_1:
-# 2145 "data/maps/PetalburgCity/scripts.pory"
+# 2467 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_PETALBURG_WILD_ZONE, 0
 	goto_if_eq PetalburgWildZoneNPC_5
 PetalburgWildZoneNPC_4:
-# 2209 "data/maps/PetalburgCity/scripts.pory"
+# 2531 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_PETALBURG_WILD_ZONE, 1
 	goto_if_eq PetalburgWildZoneNPC_11
 PetalburgWildZoneNPC_10:
-# 2294 "data/maps/PetalburgCity/scripts.pory"
+# 2616 "data/maps/PetalburgCity/scripts.pory"
 endofpetalburgwildzonenpc:
-# 2295 "data/maps/PetalburgCity/scripts.pory"
+# 2617 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
 PetalburgWildZoneNPC_2:
-# 2105 "data/maps/PetalburgCity/scripts.pory"
+# 2412 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotRebelLead_Movement_0
-# 2107 "data/maps/PetalburgCity/scripts.pory"
+# 2414 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_0
-# 2109 "data/maps/PetalburgCity/scripts.pory"
+# 2416 "data/maps/PetalburgCity/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgMartialArtsSensei_Text_5, PetalburgMartialArtsSensei_Text_6
-# 2113 "data/maps/PetalburgCity/scripts.pory"
+# 2420 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgWildZoneNPC_8
 PetalburgWildZoneNPC_7:
-# 2123 "data/maps/PetalburgCity/scripts.pory"
+# 2430 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgWildZoneNPC_16
 	goto PetalburgWildZoneNPC_1
 
 PetalburgWildZoneNPC_5:
-# 2147 "data/maps/PetalburgCity/scripts.pory"
+# 2469 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_PETALBURG_WILD_ZONE, 1
-# 2149 "data/maps/PetalburgCity/scripts.pory"
+# 2471 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_9
-# 2150 "data/maps/PetalburgCity/scripts.pory"
+# 2472 "data/maps/PetalburgCity/scripts.pory"
 	checkplayergender
-# 2151 "data/maps/PetalburgCity/scripts.pory"
+# 2473 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgWildZoneNPC_14
 PetalburgWildZoneNPC_13:
-# 2154 "data/maps/PetalburgCity/scripts.pory"
+# 2476 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgWildZoneNPC_22
 PetalburgWildZoneNPC_21:
-# 2157 "data/maps/PetalburgCity/scripts.pory"
+# 2479 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_6
-# 2159 "data/maps/PetalburgCity/scripts.pory"
+# 2481 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotDevonLead_Movement_0
-# 2160 "data/maps/PetalburgCity/scripts.pory"
+# 2482 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 52, PetalburgRiotRebelLead_Movement_1
-# 2161 "data/maps/PetalburgCity/scripts.pory"
+# 2483 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 52
-# 2162 "data/maps/PetalburgCity/scripts.pory"
+# 2484 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_7
-# 2164 "data/maps/PetalburgCity/scripts.pory"
+# 2486 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_LEDGE
-# 2165 "data/maps/PetalburgCity/scripts.pory"
+# 2487 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 52, PetalburgRiotCutscene_Movement_8
-# 2166 "data/maps/PetalburgCity/scripts.pory"
+# 2488 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 52
-# 2167 "data/maps/PetalburgCity/scripts.pory"
+# 2489 "data/maps/PetalburgCity/scripts.pory"
 	playmoncry SPECIES_ELECTRIKE, CRY_MODE_HIGH_PITCH
-# 2169 "data/maps/PetalburgCity/scripts.pory"
+# 2491 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_8
-# 2170 "data/maps/PetalburgCity/scripts.pory"
+# 2492 "data/maps/PetalburgCity/scripts.pory"
 	closemessage
-# 2172 "data/maps/PetalburgCity/scripts.pory"
+# 2494 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotCutscene_Movement_0
-# 2174 "data/maps/PetalburgCity/scripts.pory"
+# 2496 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_0
-# 2176 "data/maps/PetalburgCity/scripts.pory"
+# 2498 "data/maps/PetalburgCity/scripts.pory"
 	special SpawnCameraObject
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_CAMERA, PetalburgWildZoneNPC_Movement_2
-# 2178 "data/maps/PetalburgCity/scripts.pory"
+# 2500 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
-# 2179 "data/maps/PetalburgCity/scripts.pory"
+# 2501 "data/maps/PetalburgCity/scripts.pory"
 	special RemoveCameraObject
-# 2182 "data/maps/PetalburgCity/scripts.pory"
+# 2504 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_9
-# 2186 "data/maps/PetalburgCity/scripts.pory"
+# 2508 "data/maps/PetalburgCity/scripts.pory"
 petalburgwildzoneexplanation:
-# 2188 "data/maps/PetalburgCity/scripts.pory"
+# 2510 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_10
-# 2191 "data/maps/PetalburgCity/scripts.pory"
+# 2513 "data/maps/PetalburgCity/scripts.pory"
 	special SpawnCameraObject
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_CAMERA, PetalburgWildZoneNPC_Movement_3
-# 2193 "data/maps/PetalburgCity/scripts.pory"
+# 2515 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
-# 2194 "data/maps/PetalburgCity/scripts.pory"
+# 2516 "data/maps/PetalburgCity/scripts.pory"
 	special RemoveCameraObject
-# 2196 "data/maps/PetalburgCity/scripts.pory"
+# 2518 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotCutscene_Movement_4
-# 2197 "data/maps/PetalburgCity/scripts.pory"
+# 2519 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 52, PetalburgSmokerMilitia_Movement_0
-# 2199 "data/maps/PetalburgCity/scripts.pory"
+# 2521 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_5
-# 2200 "data/maps/PetalburgCity/scripts.pory"
+# 2522 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2203 "data/maps/PetalburgCity/scripts.pory"
+# 2525 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_11
-# 2204 "data/maps/PetalburgCity/scripts.pory"
+# 2526 "data/maps/PetalburgCity/scripts.pory"
 	goto petalburgwildzonechoice
 	goto PetalburgWildZoneNPC_4
 
 PetalburgWildZoneNPC_8:
-# 2115 "data/maps/PetalburgCity/scripts.pory"
+# 2422 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_1
-# 2116 "data/maps/PetalburgCity/scripts.pory"
+# 2423 "data/maps/PetalburgCity/scripts.pory"
 	closemessage
-# 2117 "data/maps/PetalburgCity/scripts.pory"
+# 2424 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgWildZoneNPC_Movement_0
-# 2118 "data/maps/PetalburgCity/scripts.pory"
+# 2425 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2119 "data/maps/PetalburgCity/scripts.pory"
+# 2426 "data/maps/PetalburgCity/scripts.pory"
 	goto endofpetalburgwildzonenpc
 	goto PetalburgWildZoneNPC_7
 
 PetalburgWildZoneNPC_11:
-# 2211 "data/maps/PetalburgCity/scripts.pory"
+# 2533 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_5
-# 2212 "data/maps/PetalburgCity/scripts.pory"
+# 2534 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2214 "data/maps/PetalburgCity/scripts.pory"
+# 2536 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_12
-# 2215 "data/maps/PetalburgCity/scripts.pory"
+# 2537 "data/maps/PetalburgCity/scripts.pory"
 petalburgwildzonechoice:
-# 2216 "data/maps/PetalburgCity/scripts.pory"
+# 2538 "data/maps/PetalburgCity/scripts.pory"
 	showmoneybox 18, 0
-# 2219 "data/maps/PetalburgCity/scripts.pory"
+# 2541 "data/maps/PetalburgCity/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, PetalburgMartialArtsSensei_Text_5, PetalburgMartialArtsSensei_Text_6, PetalburgWildZoneNPC_Text_13
-# 2224 "data/maps/PetalburgCity/scripts.pory"
+# 2546 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgWildZoneNPC_19
 PetalburgWildZoneNPC_18:
-# 2264 "data/maps/PetalburgCity/scripts.pory"
+# 2586 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq PetalburgWildZoneNPC_25
-PetalburgWildZoneNPC_24:
-# 2273 "data/maps/PetalburgCity/scripts.pory"
+	goto_if_eq PetalburgWildZoneNPC_28
+PetalburgWildZoneNPC_27:
+# 2595 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq PetalburgWildZoneNPC_30
+	goto_if_eq PetalburgWildZoneNPC_36
 	goto PetalburgWildZoneNPC_10
 
 PetalburgWildZoneNPC_14:
-# 2152 "data/maps/PetalburgCity/scripts.pory"
+# 2474 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_4
 	goto PetalburgWildZoneNPC_13
 
 PetalburgWildZoneNPC_16:
-# 2124 "data/maps/PetalburgCity/scripts.pory"
+# 2431 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_2
-# 2126 "data/maps/PetalburgCity/scripts.pory"
+# 2433 "data/maps/PetalburgCity/scripts.pory"
 	closemessage
-# 2127 "data/maps/PetalburgCity/scripts.pory"
+# 2434 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_BALL_TRAY_BALL
-# 2128 "data/maps/PetalburgCity/scripts.pory"
+# 2435 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 2129 "data/maps/PetalburgCity/scripts.pory"
+# 2436 "data/maps/PetalburgCity/scripts.pory"
 	removeitem ITEM_PARK_BALL, 30
-# 2130 "data/maps/PetalburgCity/scripts.pory"
+# 2437 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_3
-# 2131 "data/maps/PetalburgCity/scripts.pory"
+# 2438 "data/maps/PetalburgCity/scripts.pory"
 	closemessage
-# 2132 "data/maps/PetalburgCity/scripts.pory"
+# 2439 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgWildZoneNPC_Movement_1
-# 2133 "data/maps/PetalburgCity/scripts.pory"
+# 2440 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2136 "data/maps/PetalburgCity/scripts.pory"
+# 2443 "data/maps/PetalburgCity/scripts.pory"
 	clearflag FLAG_TEMP_HIDE_FOLLOWER
-# 2137 "data/maps/PetalburgCity/scripts.pory"
+# 2444 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_PETALBURG_WILD_ZONE, 1
-# 2139 "data/maps/PetalburgCity/scripts.pory"
+# 2445 "data/maps/PetalburgCity/scripts.pory"
+	fadeoutbgm 1
+# 2446 "data/maps/PetalburgCity/scripts.pory"
+	fadeinbgm 1
+# 2448 "data/maps/PetalburgCity/scripts.pory"
+	gettimeofday
+# 2449 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_0x8000, TIME_MORNING
+	goto_if_eq PetalburgWildZoneNPC_25
+PetalburgWildZoneNPC_24:
+# 2452 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_0x8000, TIME_DAY
+	goto_if_eq PetalburgWildZoneNPC_34
+PetalburgWildZoneNPC_33:
+# 2455 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_0x8000, TIME_EVENING
+	goto_if_eq PetalburgWildZoneNPC_41
+PetalburgWildZoneNPC_40:
+# 2458 "data/maps/PetalburgCity/scripts.pory"
+	compare VAR_0x8000, TIME_NIGHT
+	goto_if_eq PetalburgWildZoneNPC_44
+PetalburgWildZoneNPC_43:
+# 2461 "data/maps/PetalburgCity/scripts.pory"
 	goto endofpetalburgwildzonenpc
 	goto PetalburgWildZoneNPC_1
 
 PetalburgWildZoneNPC_19:
-# 2226 "data/maps/PetalburgCity/scripts.pory"
+# 2548 "data/maps/PetalburgCity/scripts.pory"
 	checkmoney 100
-# 2228 "data/maps/PetalburgCity/scripts.pory"
+# 2550 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq PetalburgWildZoneNPC_28
-PetalburgWildZoneNPC_27:
-# 2234 "data/maps/PetalburgCity/scripts.pory"
+	goto_if_eq PetalburgWildZoneNPC_31
+PetalburgWildZoneNPC_30:
+# 2556 "data/maps/PetalburgCity/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq PetalburgWildZoneNPC_32
+	goto_if_eq PetalburgWildZoneNPC_38
 	goto PetalburgWildZoneNPC_18
 
 PetalburgWildZoneNPC_22:
-# 2155 "data/maps/PetalburgCity/scripts.pory"
+# 2477 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_5
 	goto PetalburgWildZoneNPC_21
 
 PetalburgWildZoneNPC_25:
-# 2265 "data/maps/PetalburgCity/scripts.pory"
-	msgbox PetalburgWildZoneNPC_Text_17
-# 2266 "data/maps/PetalburgCity/scripts.pory"
-	closemessage
-# 2267 "data/maps/PetalburgCity/scripts.pory"
-	hidemoneybox
-# 2268 "data/maps/PetalburgCity/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, PetalburgWildZoneNPC_Movement_1
-# 2269 "data/maps/PetalburgCity/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
-# 2270 "data/maps/PetalburgCity/scripts.pory"
-	goto endofpetalburgwildzonenpc
+# 2450 "data/maps/PetalburgCity/scripts.pory"
+	playbgm MUS_TEAMGRDUEL, TRUE
 	goto PetalburgWildZoneNPC_24
 
 PetalburgWildZoneNPC_28:
-# 2229 "data/maps/PetalburgCity/scripts.pory"
-	msgbox PetalburgWildZoneNPC_Text_14
-# 2230 "data/maps/PetalburgCity/scripts.pory"
+# 2587 "data/maps/PetalburgCity/scripts.pory"
+	msgbox PetalburgWildZoneNPC_Text_17
+# 2588 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2589 "data/maps/PetalburgCity/scripts.pory"
 	hidemoneybox
-# 2231 "data/maps/PetalburgCity/scripts.pory"
+# 2590 "data/maps/PetalburgCity/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, PetalburgWildZoneNPC_Movement_1
+# 2591 "data/maps/PetalburgCity/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 2592 "data/maps/PetalburgCity/scripts.pory"
 	goto endofpetalburgwildzonenpc
 	goto PetalburgWildZoneNPC_27
 
-PetalburgWildZoneNPC_30:
-# 2274 "data/maps/PetalburgCity/scripts.pory"
-	msgbox PetalburgWildZoneNPC_Text_18
-# 2275 "data/maps/PetalburgCity/scripts.pory"
-	closemessage
-# 2276 "data/maps/PetalburgCity/scripts.pory"
+PetalburgWildZoneNPC_31:
+# 2551 "data/maps/PetalburgCity/scripts.pory"
+	msgbox PetalburgWildZoneNPC_Text_14
+# 2552 "data/maps/PetalburgCity/scripts.pory"
 	hidemoneybox
-# 2278 "data/maps/PetalburgCity/scripts.pory"
+# 2553 "data/maps/PetalburgCity/scripts.pory"
+	goto endofpetalburgwildzonenpc
+	goto PetalburgWildZoneNPC_30
+
+PetalburgWildZoneNPC_34:
+# 2453 "data/maps/PetalburgCity/scripts.pory"
+	playbgm MUS_TEAMGRDUEL, TRUE
+	goto PetalburgWildZoneNPC_33
+
+PetalburgWildZoneNPC_36:
+# 2596 "data/maps/PetalburgCity/scripts.pory"
+	msgbox PetalburgWildZoneNPC_Text_18
+# 2597 "data/maps/PetalburgCity/scripts.pory"
+	closemessage
+# 2598 "data/maps/PetalburgCity/scripts.pory"
+	hidemoneybox
+# 2600 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 12, PetalburgRiotCutscene_Movement_0
-# 2280 "data/maps/PetalburgCity/scripts.pory"
+# 2602 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgRiotCutscene_Movement_0
-# 2282 "data/maps/PetalburgCity/scripts.pory"
+# 2604 "data/maps/PetalburgCity/scripts.pory"
 	special SpawnCameraObject
-# 2283 "data/maps/PetalburgCity/scripts.pory"
+# 2605 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_CAMERA, PetalburgWildZoneNPC_Movement_2
-# 2284 "data/maps/PetalburgCity/scripts.pory"
+# 2606 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_CAMERA
-# 2285 "data/maps/PetalburgCity/scripts.pory"
+# 2607 "data/maps/PetalburgCity/scripts.pory"
 	special RemoveCameraObject
-# 2288 "data/maps/PetalburgCity/scripts.pory"
+# 2610 "data/maps/PetalburgCity/scripts.pory"
 	goto petalburgwildzoneexplanation
 	goto PetalburgWildZoneNPC_10
 
-PetalburgWildZoneNPC_32:
-# 2235 "data/maps/PetalburgCity/scripts.pory"
+PetalburgWildZoneNPC_38:
+# 2557 "data/maps/PetalburgCity/scripts.pory"
 	removemoney 100
-# 2236 "data/maps/PetalburgCity/scripts.pory"
+# 2558 "data/maps/PetalburgCity/scripts.pory"
 	updatemoneybox
-# 2237 "data/maps/PetalburgCity/scripts.pory"
+# 2559 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_RG_SHOP
-# 2238 "data/maps/PetalburgCity/scripts.pory"
+# 2560 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 2239 "data/maps/PetalburgCity/scripts.pory"
+# 2561 "data/maps/PetalburgCity/scripts.pory"
 	hidemoneybox
-# 2241 "data/maps/PetalburgCity/scripts.pory"
+# 2563 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_15
-# 2242 "data/maps/PetalburgCity/scripts.pory"
+# 2564 "data/maps/PetalburgCity/scripts.pory"
 	giveitem ITEM_PARK_BALL, 30
-# 2243 "data/maps/PetalburgCity/scripts.pory"
+# 2565 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_BALL_TRADE
-# 2244 "data/maps/PetalburgCity/scripts.pory"
+# 2566 "data/maps/PetalburgCity/scripts.pory"
 	waitse
-# 2246 "data/maps/PetalburgCity/scripts.pory"
+# 2568 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneNPC_Text_16
-# 2248 "data/maps/PetalburgCity/scripts.pory"
+# 2570 "data/maps/PetalburgCity/scripts.pory"
 	fadeoutbgm 1
-# 2249 "data/maps/PetalburgCity/scripts.pory"
+# 2571 "data/maps/PetalburgCity/scripts.pory"
 	fadeinbgm 1
-# 2250 "data/maps/PetalburgCity/scripts.pory"
+# 2572 "data/maps/PetalburgCity/scripts.pory"
 	playbgm MUS_SAFARI_ZONE, TRUE
-# 2254 "data/maps/PetalburgCity/scripts.pory"
+# 2576 "data/maps/PetalburgCity/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, PetalburgWildZoneNPC_Movement_4
-# 2255 "data/maps/PetalburgCity/scripts.pory"
+# 2577 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2257 "data/maps/PetalburgCity/scripts.pory"
+# 2579 "data/maps/PetalburgCity/scripts.pory"
 	setvar VAR_PETALBURG_WILD_ZONE, 2
-# 2258 "data/maps/PetalburgCity/scripts.pory"
+# 2580 "data/maps/PetalburgCity/scripts.pory"
 	goto endofpetalburgwildzonenpc
 	goto PetalburgWildZoneNPC_18
 
+PetalburgWildZoneNPC_41:
+# 2456 "data/maps/PetalburgCity/scripts.pory"
+	playbgm MUS_TEAMGRDUEL, TRUE
+	goto PetalburgWildZoneNPC_40
+
+PetalburgWildZoneNPC_44:
+# 2459 "data/maps/PetalburgCity/scripts.pory"
+	playbgm MUS_PANULACAVE, TRUE
+	goto PetalburgWildZoneNPC_43
+
 
 PetalburgWildZoneTourist::
-# 2301 "data/maps/PetalburgCity/scripts.pory"
+# 2623 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2302 "data/maps/PetalburgCity/scripts.pory"
+# 2624 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 62, PetalburgRiotRebelLead_Movement_0
-# 2303 "data/maps/PetalburgCity/scripts.pory"
+# 2625 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneTourist_Text_0
-# 2305 "data/maps/PetalburgCity/scripts.pory"
+# 2627 "data/maps/PetalburgCity/scripts.pory"
 	playmoncry SPECIES_NINKABURI, CRY_MODE_NORMAL
-# 2306 "data/maps/PetalburgCity/scripts.pory"
+# 2628 "data/maps/PetalburgCity/scripts.pory"
 	playse SE_M_HORN_ATTACK
-# 2307 "data/maps/PetalburgCity/scripts.pory"
+# 2629 "data/maps/PetalburgCity/scripts.pory"
 	applymovement 62, PetalburgRiotCutscene_Movement_0
-# 2308 "data/maps/PetalburgCity/scripts.pory"
+# 2630 "data/maps/PetalburgCity/scripts.pory"
 	waitmovement 62
-# 2309 "data/maps/PetalburgCity/scripts.pory"
+# 2631 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgWildZoneTourist_Text_1
-# 2310 "data/maps/PetalburgCity/scripts.pory"
+# 2632 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
 
 PetalburgBurgerMunchlax::
-# 2318 "data/maps/PetalburgCity/scripts.pory"
+# 2640 "data/maps/PetalburgCity/scripts.pory"
 	lock
-# 2319 "data/maps/PetalburgCity/scripts.pory"
+# 2641 "data/maps/PetalburgCity/scripts.pory"
 	playmoncry SPECIES_MUNCHLAX, CRY_MODE_WEAK
-# 2320 "data/maps/PetalburgCity/scripts.pory"
+# 2642 "data/maps/PetalburgCity/scripts.pory"
 	msgbox PetalburgBurgerMunchlax_Text_0
-# 2322 "data/maps/PetalburgCity/scripts.pory"
+# 2644 "data/maps/PetalburgCity/scripts.pory"
 	release
 	return
 
@@ -3963,81 +4412,115 @@ PetalburgMartialArtsSensei_Movement_3:
 	walk_fast_right
 	step_end
 
-# 2023 "data/maps/PetalburgCity/scripts.pory"
+# 2060 "data/maps/PetalburgCity/scripts.pory"
 ArcadeLotFuelScooperTruck1_Movement_0:
-# 2023 "data/maps/PetalburgCity/scripts.pory"
+# 2060 "data/maps/PetalburgCity/scripts.pory"
 	jump_down
-# 2023 "data/maps/PetalburgCity/scripts.pory"
+# 2060 "data/maps/PetalburgCity/scripts.pory"
 	face_left
 	step_end
 
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 ArcadeLotFuelScooperTruck1_Movement_1:
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_up
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_up
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_up
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
-# 2041 "data/maps/PetalburgCity/scripts.pory"
+# 2085 "data/maps/PetalburgCity/scripts.pory"
 	walk_fast_right
 	step_end
 
-# 2117 "data/maps/PetalburgCity/scripts.pory"
+# 2306 "data/maps/PetalburgCity/scripts.pory"
+ArcadeLotFuelScooperCar3_Movement_0:
+# 2306 "data/maps/PetalburgCity/scripts.pory"
+	walk_down
+# 2306 "data/maps/PetalburgCity/scripts.pory"
+	face_right
+	step_end
+
+# 2333 "data/maps/PetalburgCity/scripts.pory"
+ArcadeLotFuelScooperCar3_Movement_1:
+# 2333 "data/maps/PetalburgCity/scripts.pory"
+	jump_in_place_left
+	step_end
+
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+ArcadeLotFuelScooperCar3_Movement_2:
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_left
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_left
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+# 2343 "data/maps/PetalburgCity/scripts.pory"
+	walk_fast_up
+	step_end
+
+# 2424 "data/maps/PetalburgCity/scripts.pory"
 PetalburgWildZoneNPC_Movement_0:
-# 2117 "data/maps/PetalburgCity/scripts.pory"
+# 2424 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
 	step_end
 
-# 2132 "data/maps/PetalburgCity/scripts.pory"
+# 2439 "data/maps/PetalburgCity/scripts.pory"
 PetalburgWildZoneNPC_Movement_1:
-# 2132 "data/maps/PetalburgCity/scripts.pory"
+# 2439 "data/maps/PetalburgCity/scripts.pory"
 	walk_left
 	step_end
 
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 PetalburgWildZoneNPC_Movement_2:
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	walk_up
-# 2177 "data/maps/PetalburgCity/scripts.pory"
+# 2499 "data/maps/PetalburgCity/scripts.pory"
 	walk_up
 	step_end
 
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 PetalburgWildZoneNPC_Movement_3:
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	walk_left
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	walk_left
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	walk_left
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	walk_down
-# 2192 "data/maps/PetalburgCity/scripts.pory"
+# 2514 "data/maps/PetalburgCity/scripts.pory"
 	walk_down
 	step_end
 
-# 2254 "data/maps/PetalburgCity/scripts.pory"
+# 2576 "data/maps/PetalburgCity/scripts.pory"
 PetalburgWildZoneNPC_Movement_4:
-# 2254 "data/maps/PetalburgCity/scripts.pory"
+# 2576 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
-# 2254 "data/maps/PetalburgCity/scripts.pory"
+# 2576 "data/maps/PetalburgCity/scripts.pory"
 	walk_right
 	step_end
 
@@ -4617,54 +5100,72 @@ PetalburgMartialArtsSensei_Text_42:
 	.string "I would be happy to be your teacher.\n"
 	.string "Now, take care out there.$"
 
-ArcadeLotFuelScooperTruck1Pointer_Text_0:
-# 1947 "data/maps/PetalburgCity/scripts.pory"
+HardwareStoreFuelScooperVanPointer_Text_0:
+# 1949 "data/maps/PetalburgCity/scripts.pory"
+	.string "It's a Devon Hauler. A print on its door\n"
+	.string "reads “Petalburg Hardware Store”.$"
+
+HardwareStoreFuelScooperVanPointer_Text_1:
+# 1953 "data/maps/PetalburgCity/scripts.pory"
 	.string "This vehicle might have fuel... but this\n"
 	.string "is not the spot to scoop it from.$"
 
+HardwareStoreFuelScooperVan_Text_0:
+# 1968 "data/maps/PetalburgCity/scripts.pory"
+	.string "There's a paper strip attached to the\n"
+	.string "fuel cap of the van...\p"
+	.string "“If you are fuel-scooping for us, do\n"
+	.string "not scoop from our van!” - Petalburg\l"
+	.string "Hardware Store$"
+
+ArcadeLotFuelScooperTruck1Pointer_Text_0:
+# 1979 "data/maps/PetalburgCity/scripts.pory"
+	.string "It's a Devon Hauler. Seems to have been\n"
+	.string "parked for some time.$"
+
 ArcadeLotFuelScooperTruck1_Text_0:
-# 1960 "data/maps/PetalburgCity/scripts.pory"
-	.string "I've already scoped fuel from this\n"
-	.string "truck. Its tank is empty.$"
+# 1996 "data/maps/PetalburgCity/scripts.pory"
+	.string "Already scoped fuel from this truck.\n"
+	.string "Its tank is empty.$"
 
 ArcadeLotFuelScooperTruck1_Text_1:
-# 1968 "data/maps/PetalburgCity/scripts.pory"
+# 2004 "data/maps/PetalburgCity/scripts.pory"
 	.string "This vehicle might have fuel... but the\n"
 	.string "{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!\p"
 	.string "I should take this to the manager of\n"
 	.string "{COLOR GREEN}Petalburg's Hardware Store.$"
 
 ArcadeLotFuelScooperTruck1_Text_2:
-# 1972 "data/maps/PetalburgCity/scripts.pory"
+# 2009 "data/maps/PetalburgCity/scripts.pory"
 	.string "This vehicle might have fuel...\n"
 	.string "Use the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?$"
 
 ArcadeLotFuelScooperTruck1_Text_3:
-# 1992 "data/maps/PetalburgCity/scripts.pory"
+# 2029 "data/maps/PetalburgCity/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter\n"
 	.string "full!$"
 
 ArcadeLotFuelScooperTruck1_Text_4:
-# 1996 "data/maps/PetalburgCity/scripts.pory"
+# 2033 "data/maps/PetalburgCity/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!$"
 
 ArcadeLotFuelScooperTruck1_Text_5:
-# 2000 "data/maps/PetalburgCity/scripts.pory"
+# 2037 "data/maps/PetalburgCity/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three\n"
 	.string "quarters full!$"
 
 ArcadeLotFuelScooperTruck1_Text_6:
-# 2005 "data/maps/PetalburgCity/scripts.pory"
+# 2042 "data/maps/PetalburgCity/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely\n"
 	.string "full!$"
 
 ArcadeLotFuelScooperTruck1_Text_7:
-# 2030 "data/maps/PetalburgCity/scripts.pory"
+# 2071 "data/maps/PetalburgCity/scripts.pory"
 	.string "You thief! That's my hard-earned\n"
 	.string "gasoline you're taking!$"
 
 ArcadeLotFuelScooperTruck1_Text_8:
-# 2033 "data/maps/PetalburgCity/scripts.pory"
+# 2074 "data/maps/PetalburgCity/scripts.pory"
 	.string "Wait a minute - that {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}!\n"
 	.string "You're working for the Hardware Store!\p"
 	.string "Those jerks have been sending idiots\n"
@@ -4676,115 +5177,166 @@ ArcadeLotFuelScooperTruck1_Text_8:
 	.string "I hope whatever they're paying you for\n"
 	.string "this is worh it! Piss off!$"
 
+ArcadeLotFuelScooperCar1Pointer_Text_0:
+# 2108 "data/maps/PetalburgCity/scripts.pory"
+	.string "It's a Devon Roader. Seems to have been\n"
+	.string "parked for some time.$"
+
+ArcadeLotFuelScooperCar1_Text_0:
+# 2128 "data/maps/PetalburgCity/scripts.pory"
+	.string "This Devon Roader is an electric model...\n"
+	.string "can't scoop any fuel from it.$"
+
+ArcadeLotFuelScooperTruck2_Text_0:
+# 2177 "data/maps/PetalburgCity/scripts.pory"
+	.string "{COLOR GREEN}The Fuel Scooper{COLOR DARK_GRAY} does not scoop\n"
+	.string "anything... the fuel tank seems empty.$"
+
+ArcadeLotFuelScooperCar2_Text_0:
+# 2215 "data/maps/PetalburgCity/scripts.pory"
+	.string "Upon closer inspection, the Devon\n"
+	.string "Roader is missing several key parts...\p"
+	.string "Including the fuel tank. There's\n"
+	.string "nothing to scoop fuel from.$"
+
+ArcadeLotFuelScooperCar3_Text_0:
+# 2247 "data/maps/PetalburgCity/scripts.pory"
+	.string "Already scoped fuel from this car. Its\n"
+	.string "tank is empty.$"
+
+ArcadeLotFuelScooperCar3_Text_1:
+# 2315 "data/maps/PetalburgCity/scripts.pory"
+	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Yaaawn...{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}$"
+
+ArcadeLotFuelScooperCar3_Text_2:
+# 2317 "data/maps/PetalburgCity/scripts.pory"
+	.string "That was a nice nap... mhm... hmm?$"
+
+ArcadeLotFuelScooperCar3_Text_3:
+# 2324 "data/maps/PetalburgCity/scripts.pory"
+	.string "H-hey, you thief!$"
+
+ArcadeLotFuelScooperCar3_Text_4:
+# 2328 "data/maps/PetalburgCity/scripts.pory"
+	.string "P-please, help yourself, mister Thief -\n"
+	.string "I-I don't mind sharing fuel!\p"
+	.string "I-I guess I shouldn't be parking here -\n"
+	.string "is that it?$"
+
+ArcadeLotFuelScooperCar3_Text_5:
+# 2336 "data/maps/PetalburgCity/scripts.pory"
+	.string "I'll move my car right now! W-well, once I\n"
+	.string "get some more fuel to do it...$"
+
 PetalburgTrendyPhraseGuitarist_Text_0:
-# 2060 "data/maps/PetalburgCity/scripts.pory"
+# 2367 "data/maps/PetalburgCity/scripts.pory"
 	.string "Listen to my new song... {STR_VAR_1}!\p"
 	.string "What, you don't know the phrase? It's\n"
 	.string "like, the Rebel Zone's slogan right now!\p"
 	.string "{STR_VAR_1}!!!!!$"
 
 PetalburgWildZoneNPC_Text_0:
-# 2107 "data/maps/PetalburgCity/scripts.pory"
+# 2414 "data/maps/PetalburgCity/scripts.pory"
 	.string "Done already?$"
 
 PetalburgWildZoneNPC_Text_1:
-# 2115 "data/maps/PetalburgCity/scripts.pory"
+# 2422 "data/maps/PetalburgCity/scripts.pory"
 	.string "No hurries then - enjoy the time you\n"
 	.string "got left!$"
 
 PetalburgWildZoneNPC_Text_2:
-# 2124 "data/maps/PetalburgCity/scripts.pory"
+# 2431 "data/maps/PetalburgCity/scripts.pory"
 	.string "Really? Well, I'll have your leftover\n"
 	.string "Pokéballs back then!$"
 
 PetalburgWildZoneNPC_Text_3:
-# 2130 "data/maps/PetalburgCity/scripts.pory"
+# 2437 "data/maps/PetalburgCity/scripts.pory"
 	.string "Come back soon!$"
 
 PetalburgWildZoneNPC_Text_4:
-# 2152 "data/maps/PetalburgCity/scripts.pory"
+# 2474 "data/maps/PetalburgCity/scripts.pory"
 	.string "Oh hey, you're the guy from Oldale\n"
 	.string "Warehouse! Remember me!?$"
 
 PetalburgWildZoneNPC_Text_5:
-# 2155 "data/maps/PetalburgCity/scripts.pory"
+# 2477 "data/maps/PetalburgCity/scripts.pory"
 	.string "Oh hey, you're the girl from Oldale\n"
 	.string "Warehouse! Remember me!?$"
 
 PetalburgWildZoneNPC_Text_6:
-# 2157 "data/maps/PetalburgCity/scripts.pory"
+# 2479 "data/maps/PetalburgCity/scripts.pory"
 	.string "I'm the Rebel who was left behind there.\n"
 	.string "But that was the old me!\p"
 	.string "Electrike and I, we're done working for\n"
 	.string "others!$"
 
 PetalburgWildZoneNPC_Text_7:
-# 2162 "data/maps/PetalburgCity/scripts.pory"
+# 2484 "data/maps/PetalburgCity/scripts.pory"
 	.string "We've started our own business, to make\n"
 	.string "it big on our own - right buddy?$"
 
 PetalburgWildZoneNPC_Text_8:
-# 2169 "data/maps/PetalburgCity/scripts.pory"
+# 2491 "data/maps/PetalburgCity/scripts.pory"
 	.string "IIIKE!$"
 
 PetalburgWildZoneNPC_Text_9:
-# 2182 "data/maps/PetalburgCity/scripts.pory"
+# 2504 "data/maps/PetalburgCity/scripts.pory"
 	.string "And this is it - the first and only Wild\n"
 	.string "Zone in Petalburg!$"
 
 PetalburgWildZoneNPC_Text_10:
-# 2188 "data/maps/PetalburgCity/scripts.pory"
+# 2510 "data/maps/PetalburgCity/scripts.pory"
 	.string "It's simple - I give you Pokéballs, and\n"
 	.string "you enter the area to catch rare\l"
 	.string "Pokémon.$"
 
 PetalburgWildZoneNPC_Text_11:
-# 2203 "data/maps/PetalburgCity/scripts.pory"
+# 2525 "data/maps/PetalburgCity/scripts.pory"
 	.string "It's 100¥ per entry. You want in?$"
 
 PetalburgWildZoneNPC_Text_12:
-# 2214 "data/maps/PetalburgCity/scripts.pory"
+# 2536 "data/maps/PetalburgCity/scripts.pory"
 	.string "Welcome back! Want a round of the Wild\n"
 	.string "Zone?$"
 
 PetalburgWildZoneNPC_Text_13:
-# 2222 "data/maps/PetalburgCity/scripts.pory"
+# 2544 "data/maps/PetalburgCity/scripts.pory"
 	.string "Wild Zone?$"
 
 PetalburgWildZoneNPC_Text_14:
-# 2229 "data/maps/PetalburgCity/scripts.pory"
+# 2551 "data/maps/PetalburgCity/scripts.pory"
 	.string "Hey, you ain't got enough! It's a Wild\n"
 	.string "Zone pal, not a Free Zone!$"
 
 PetalburgWildZoneNPC_Text_15:
-# 2241 "data/maps/PetalburgCity/scripts.pory"
+# 2563 "data/maps/PetalburgCity/scripts.pory"
 	.string "Alrighty! Here's your Pokéballs!$"
 
 PetalburgWildZoneNPC_Text_16:
-# 2246 "data/maps/PetalburgCity/scripts.pory"
+# 2568 "data/maps/PetalburgCity/scripts.pory"
 	.string "Have a good time!$"
 
 PetalburgWildZoneNPC_Text_17:
-# 2265 "data/maps/PetalburgCity/scripts.pory"
+# 2587 "data/maps/PetalburgCity/scripts.pory"
 	.string "You sure? You're going to miss on some\n"
 	.string "raaaare Pokémon...$"
 
 PetalburgWildZoneNPC_Text_18:
-# 2274 "data/maps/PetalburgCity/scripts.pory"
+# 2596 "data/maps/PetalburgCity/scripts.pory"
 	.string "Geez, I explained this to you already.$"
 
 PetalburgWildZoneTourist_Text_0:
-# 2303 "data/maps/PetalburgCity/scripts.pory"
+# 2625 "data/maps/PetalburgCity/scripts.pory"
 	.string "This Wild Zone is a bit dirtier than the\n"
 	.string "one we have in Lumiose...\p"
 	.string "But it's an interesting regional spin!$"
 
 PetalburgWildZoneTourist_Text_1:
-# 2309 "data/maps/PetalburgCity/scripts.pory"
+# 2631 "data/maps/PetalburgCity/scripts.pory"
 	.string "Ouch, something just bit me...!$"
 
 PetalburgBurgerMunchlax_Text_0:
-# 2320 "data/maps/PetalburgCity/scripts.pory"
+# 2642 "data/maps/PetalburgCity/scripts.pory"
 	.string "Mun-muuun...\p"
 	.string "The Munchlax is scraping the griller for\n"
 	.string "leftover meat.$"
@@ -4812,3 +5364,11 @@ Georgia_MultiOutro::
 Dawson_MultiOutro::
 # 1378 "data/maps/PetalburgCity/scripts.pory"
 	.string "You are quite strong. You would make\nan excellent Devon Grunt.$"
+
+FuelTrainerPetalburg1_Outro::
+# 2100 "data/maps/PetalburgCity/scripts.pory"
+	.string "What has this city come to...?$"
+
+FuelTrainerPetalburg2_Outro::
+# 2358 "data/maps/PetalburgCity/scripts.pory"
+	.string "A-alright, alright, you can have it...! \nPlease don't hurt me!$"

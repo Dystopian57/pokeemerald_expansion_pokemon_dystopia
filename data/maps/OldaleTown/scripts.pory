@@ -114,7 +114,7 @@ script BalsamCallAfterWarehouse {
     Therapy should have finished ages ago, but you haven't returned like we discussed.\p It's
     okay if you want to stretch your legs, but you should have told us.\pYour grandpa Birch
     was worried sick.\p Since you're feeling adventurous, why don't you go visit your
-    other grandpa at {COLOR GREEN}Petalburg City{COLOR DARK_GRAY}? \p A change of scenery will do you good. It's very close, but
+    other grandpa at {COLOR GREEN}Petalburg City{COLOR DARK_GRAY}? \pA change of scenery will do you good. It's very close, but
     give me a call if you get lost."))
 
 
@@ -459,6 +459,19 @@ script Oldale102Sign {
     lock
     msgbox(format("{LEFT_ARROW}West - Road 002."))
     releaseall      
+}
+
+script OldaleDevonMercenary {
+
+    lock
+    applymovement (13, moves(face_player))
+    waitmovement (13)
+    msgbox(format("I've been hired as an extra hand, to help keep this place safe from
+    Rebels.\pIt's mighty boring, but at least the pay is good."))
+    applymovement (13, moves(face_down))
+    waitmovement (13)
+    releaseall  
+
 }
 
 script OldalePeekingOldman {
@@ -1319,21 +1332,137 @@ script OldaleWareHouseSign {
 
 script OldaleMotorBike {
     lock
-    msgbox(format("A motorbike. A decal on its die reads 'Rebel 4 Life'."))
+    msgbox(format("A motorbike. A decal on its die reads “Rebel 4 Life”."))
     release 
 }
 
 script OldaleCar {
-    lock
-    msgbox(format("It's a Devon Roader. It's got footprints all over the ceiling.")) 
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Roader. It's got footprints all over the ceiling."))  }
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (31, 13, 9)}
     release 
 }
 
+
+script OldaleCarFuelScooper {
+	
+	lock
+
+	if (flag(oldalecarfuel))
+
+	{msgbox(format("It's a Devon Roader. It's got footprints all over the ceiling."))
+	goto (endoffuelscooper5)}
+
+	if (!flag(oldalecarfuel))
+
+	{
+
+    if(var(VAR_FUELSCOOPERLEVEL) == 4)
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
+	goto (endoffuelscooper5)}
+
+	msgbox(format("This vehicle might have fuel...
+    \pBut a sign on the windshield reads “Protected by Devon Anti-Theft.”
+    \pUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}? anyway"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper5)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+
+			closemessage
+
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+
+
+			addvar (VAR_FUELSCOOPERLEVEL, + 1)
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 1){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 2){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 3){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three quarters full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 4){
+			playfanfare (MUS_RG_PHOTO)
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely full!"))
+			}
+
+			msgbox(format("{PLAYER} scoops the fuel... but then something emerges from inside
+            the car!"))
+
+			setwildbattle (SPECIES_VERDOOM, 14)
+			dowildbattle
+
+			    if(var(VAR_RESULT) == B_OUTCOME_WON){
+				msgbox(format("The Verdoom retreats inside the car..."))
+                setflag (oldalecarfuel)
+				closemessage
+				}
+
+            
+
+			}
+
+			}
+
+		endoffuelscooper5:
+		release
+
+}
+
+
+
+
 script Oldale4x4 {
-    lock
-    msgbox(format("It's a Devon Hauler. Seems to have been parked for some time.")) 
+
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{    msgbox(format("It's a Devon Hauler. Seems to have been parked for some time."))   }
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (30, 15, 9)}
+
     release 
 }
+
+
+
+script Oldale4x4FuelScooper {
+	
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{    msgbox(format("It's a Devon Hauler. Seems to have been parked for some time."))   }
+
+	else
+	{msgbox(format("The van has barely a drop of fuel left."))}
+
+}
+
+
 
 script OldaleBike {
     lock
@@ -1358,16 +1487,150 @@ script OldaleDLCWindow {
     release 
 }
 
+
 script OldaleDevonTruck {
     lock 
-    msgbox(format("Dirt has accumulated on the Devon truck. Seems to have been parked for some time."))
+
+    if (flag(devonreturnstooldale))
+    {msgbox(format("Dirt has accumulated on the Devon truck.
+    Seems to have been parked for some time."))}
+
+    if (!flag(devonreturnstooldale))
+    {msgbox(format("It's a Devon Truck. It seems well-maintained."))
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{goto (endofoldaledevontruck)}
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (26, 7, 9)}
+    
+    }
+
+    endofoldaledevontruck:
+    release 
+    }
+
+
+script OldaleDevonTruckFuelScooper {
+    lock 
+
+    if (flag(devonreturnstooldale))
+    {msgbox(format("Dirt has accumulated on the Devon truck.
+    Seems to have been parked for some time."))}
+
+    if (!flag(devonreturnstooldale))
+    {msgbox(format("It's a Devon Truck. It seems well-maintained."))
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{goto (endofoldaledevontruck)}
+
+	else
+	{msgbox(format("This vehicle might have fuel... use the
+    {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+            closemessage
+			playse (SE_PIN)
+			applymovement (19, moves(walk_in_place_left, emote_exclamation_mark))
+			waitse
+            waitmovement (19)
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_right))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_right))
+			waitmovement
+
+            msgbox(format("Hey, the hells you think you're doing?
+            \pStep away from that truck, if you don't want a world of hurt."))
+            closemessage
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_down * 1))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_down * 1))
+			waitmovement (OBJ_EVENT_ID_PLAYER)
+
+            applymovement (19, moves(walk_in_place_down))
+            waitmovement (19)
+
+        }
+    
+    }
+    
+    }
+
     release 
 }
 
+
+
 script OldaleDevonTruckDamaged {
     lock 
+
     msgbox(format("There's many hit marks on the truck. Someone tried to open it, to no avail."))
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{goto (endofoldaledevontruck)}
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (26, 5, 9)}
+    
     release 
+    }
+
+script OldaleDevonTruckDamagedFuelScooper {
+
+    lock 
+
+    msgbox(format("There's many hit marks on the truck. Someone tried to open it, to no avail."))
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{goto (endofoldaledevontruck)}
+
+	else
+	{msgbox(format("This vehicle might have fuel... use the
+    {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+            closemessage
+			playse (SE_PIN)
+			applymovement (19, moves(walk_in_place_left, emote_exclamation_mark))
+			waitse
+            waitmovement (19)
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_right))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_right))
+			waitmovement
+
+            msgbox(format("Hey, the hells you think you're doing?
+            \pStep away from that truck, if you don't want a world of hurt."))
+            closemessage
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_right * 1))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_right * 1))
+			waitmovement
+
+            applymovement (19, moves(walk_in_place_down))
+            waitmovement (19)
+
+        }
+    
+    }
+
+    release 
+
+
 }
 
 script OldalePostFenceItem {

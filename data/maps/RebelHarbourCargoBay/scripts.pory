@@ -850,3 +850,27 @@ script RebelHarborCartGrab {
 
 	release
 }
+
+
+script RebelHarborCargoBaySign {
+	lock
+	msgbox(format("To Eastern Bay."))
+	release
+	}
+
+script RebelHarborCargoBayForklift {
+    lock
+
+
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{	msgbox(format("It's a forklift - suspiciously similar to the ones in Oldale Warehouse...")) }
+
+
+	else
+	{
+    msgbox(format("The forklift could have fuel to scoop, but there's no way to reach the fuel cap."))
+	}
+
+
+    releaseall
+    }

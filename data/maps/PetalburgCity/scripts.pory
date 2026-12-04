@@ -1940,12 +1940,48 @@ script PetalburgMartialArtsSensei {
 
 			}
 
+
+script HardwareStoreFuelScooperVanPointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. A print on its door reads “Petalburg Hardware Store”.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (31, 33, 9)}
+	release
+
+}
+
+script HardwareStoreFuelScooperVan {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. A print on its door reads “Petalburg Hardware Store”.")) }
+
+
+	else
+	{msgbox(format("There's a paper strip attached to the fuel cap of the van...
+	\p“If you are fuel-scooping for us, do not scoop from our van!” - Petalburg Hardware Store"))}
+	release
+
+}
+
 script ArcadeLotFuelScooperTruck1Pointer {
 
 	lock
 	
-	msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
-	dofieldeffectsparkle (10, 31, 9)
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (10, 31, 9)}
 	release
 
 }
@@ -1957,7 +1993,7 @@ script ArcadeLotFuelScooperTruck1 {
 
 	if (flag(arcadelottruck1fuel))
 
-	{msgbox(format("I've already scoped fuel from this truck. Its tank is empty."))
+	{msgbox(format("Already scoped fuel from this truck. Its tank is empty."))
 	goto (endoffuelscooper)}
 
 	if (!flag(arcadelottruck1fuel))
@@ -1965,7 +2001,8 @@ script ArcadeLotFuelScooperTruck1 {
 	{
 
     if(var(VAR_FUELSCOOPERLEVEL) == 4)
-    {msgbox(format("This vehicle might have fuel... but the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
 	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
 	goto (endoffuelscooper)}
 
@@ -2027,8 +2064,12 @@ script ArcadeLotFuelScooperTruck1 {
 			applymovement (59, moves(emote_exclamation_mark))
 			waitmovement
 
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_right))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_right))
+			waitmovement (OBJ_EVENT_ID_FOLLOWER)
+
 			msgbox(format("You thief! That's my hard-earned gasoline you're taking!"))
-			trainerbattle_no_intro(TRAINER_RICKY_1, ConstructionWorkerM102_Outro)
+			trainerbattle_no_intro(TRAINER_ANDREW, FuelTrainerPetalburg1_Outro)
 
 			msgbox(format("Wait a minute - that {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}!
 			You're working for the Hardware Store!
@@ -2036,7 +2077,10 @@ script ArcadeLotFuelScooperTruck1 {
 			\pSo they can resell it to the same people they're stealing from!
 			\pBah, I ain't servicing there anymore, even if I have to walk everywhere.
 			\pI hope whatever they're paying you for this is worh it! Piss off!"))
+			closemessage
 			setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
+
+			playse (SE_FLEE)
 
 			applymovement (59, moves(walk_fast_right * 2, walk_fast_up * 3, walk_fast_right * 4))
 			waitmovement (59)
@@ -2052,6 +2096,269 @@ script ArcadeLotFuelScooperTruck1 {
 		release
 
 }
+
+	text FuelTrainerPetalburg1_Outro{
+		"What has this city come to...?"}
+
+script ArcadeLotFuelScooperCar1Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Roader. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (12, 33, 9)}
+	release
+
+}
+
+
+script ArcadeLotFuelScooperCar1 {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Roader. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This Devon Roader is an electric model... can't scoop any fuel from it."))}
+	release
+
+}
+
+
+
+script ArcadeLotFuelScooperTruck2Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (18, 33, 9)}
+	release
+
+}
+
+
+script ArcadeLotFuelScooperTruck2 {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. Seems to have been parked for some time.")) }
+
+
+	else
+	{
+		
+		
+	msgbox(format("This vehicle might have fuel...\nUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper2)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+		
+			playse (SE_TRUCK_STOP)
+			waitse
+			playse (SE_TRUCK_STOP)
+			waitse
+
+			msgbox(format("{COLOR GREEN}The Fuel Scooper{COLOR DARK_GRAY} does not scoop anything...
+			the fuel tank seems empty."))
+
+		}
+	
+	
+	}
+	release
+
+}
+
+
+
+script ArcadeLotFuelScooperCar2Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Roader. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (10, 35, 9)}
+	release
+
+}
+
+
+script ArcadeLotFuelScooperCar2 {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Roader. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("Upon closer inspection, the Devon Roader is missing several key parts...
+	\pIncluding the fuel tank. There's nothing to scoop fuel from."))}
+	release
+
+}
+
+
+
+script ArcadeLotFuelScooperCar3Pointer {
+
+	lock
+	
+    if (checkitem (ITEM_SCIZORITE)  == FALSE)
+	{msgbox(format("It's a Devon Hauler. Seems to have been parked for some time.")) }
+
+
+	else
+	{msgbox(format("This vehicle might have fuel... but this is not the spot to scoop it from."))
+	dofieldeffectsparkle (18, 35, 9)}
+	release
+
+}
+
+
+
+
+script ArcadeLotFuelScooperCar3 {
+	
+	lock
+
+	if (flag(arcadelotcar3fuel))
+
+	{msgbox(format("Already scoped fuel from this car. Its tank is empty."))
+	goto (endoffuelscooper2)}
+
+	if (!flag(arcadelotcar3fuel))
+
+	{
+
+    if(var(VAR_FUELSCOOPERLEVEL) == 4)
+    {msgbox(format("This vehicle might have fuel... but the
+	{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!
+	\pI should take this to the manager of {COLOR GREEN}Petalburg's Hardware Store."))
+	goto (endoffuelscooper)}
+
+	msgbox(format("This vehicle might have fuel...\nUse the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?"))
+	dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endoffuelscooper2)
+		}
+
+		if (var(VAR_RESULT) == 0) {
+
+			closemessage
+
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+			playse (SE_M_GIGA_DRAIN)
+			waitse
+
+
+			addvar (VAR_FUELSCOOPERLEVEL, + 1)
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 1){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 2){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 3){
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three quarters full!"))
+			}
+
+        	if(var(VAR_FUELSCOOPERLEVEL) == 4){
+			playfanfare (MUS_RG_PHOTO)
+			msgbox(format("The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely full!"))
+			}
+
+
+
+
+
+
+			clearflag (angryfuelownertwo)
+			addobject (1)
+			waitse
+
+			playse (SE_RG_DOOR)
+			applymovement (1, moves(walk_down * 1, face_right))
+			waitse
+
+			playse (SE_M_YAWN)
+
+			applymovement (OBJ_EVENT_ID_PLAYER, moves(face_left))
+			applymovement (OBJ_EVENT_ID_FOLLOWER, moves(face_left))
+			waitmovement
+
+			msgbox(format("{COLOR LIGHT_GRAY}{SHADOW WHITE}Yaaawn...{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}"))
+
+			msgbox(format("That was a nice nap... mhm... hmm?"))
+			closemessage
+
+			playse (SE_LEDGE)
+			applymovement (1, moves(jump_in_place_right))
+			waitse
+
+			msgbox(format("H-hey, you thief!"))
+
+			trainerbattle_no_intro(TRAINER_JUSTIN, FuelTrainerPetalburg2_Outro)
+
+			msgbox(format("P-please, help yourself, mister Thief - I-I don't mind sharing fuel!
+			\pI-I guess I shouldn't be parking here - is that it?"))
+			setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
+
+			playse (SE_LEDGE)
+			applymovement (1, moves(jump_in_place_left))
+			waitse
+
+			msgbox(format("I'll move my car right now! W-well, once I get some more fuel to do it..."))
+
+			closemessage
+			setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
+
+			playse (SE_FLEE)
+
+			applymovement (1, moves(walk_fast_left* 2, walk_fast_up * 6))
+			waitmovement (1)
+			removeobject (1)
+			setflag (angryfuelownertwo)
+			setflag (arcadelotcar3fuel)
+
+			}
+
+			}
+
+		endoffuelscooper2:
+		release
+
+}
+
+	text FuelTrainerPetalburg2_Outro{
+		"A-alright, alright, you can have it...! \nPlease don't hurt me!"}
+
+
 
 
 script PetalburgTrendyPhraseGuitarist {
@@ -2135,6 +2442,21 @@ script PetalburgWildZoneNPC {
 			//special (ExitSafariMode)
 			clearflag (FLAG_TEMP_HIDE_FOLLOWER)
 			setvar (VAR_PETALBURG_WILD_ZONE, 1)
+			fadeoutbgm (1)
+			fadeinbgm (1)
+
+		gettimeofday
+			if (var(VAR_0x8000) == TIME_MORNING)
+			{playbgm (MUS_TEAMGRDUEL, TRUE)}
+
+			if (var(VAR_0x8000) == TIME_DAY)
+			{playbgm (MUS_TEAMGRDUEL, TRUE)}
+
+			if (var(VAR_0x8000) == TIME_EVENING)
+			{playbgm (MUS_TEAMGRDUEL, TRUE)}
+
+			if (var(VAR_0x8000) == TIME_NIGHT)
+			{playbgm (MUS_PANULACAVE, TRUE)}
 
 			goto (endofpetalburgwildzonenpc)
 	
