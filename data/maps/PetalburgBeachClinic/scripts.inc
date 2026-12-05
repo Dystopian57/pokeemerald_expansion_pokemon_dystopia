@@ -2422,23 +2422,27 @@ WallyIdle::
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 1428 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 1, WallyIdle_Movement_0
+# 1429 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_NORMAL
 # 1430 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1431 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 0
 	goto_if_eq WallyIdle_2
 WallyIdle_1:
-# 1461 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1473 "data/maps/PetalburgBeachClinic/scripts.pory"
 wallyidlechoice:
-# 1463 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_7, WallyIdle_Text_8, WallyIdle_Text_9
-# 1468 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1475 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_8, WallyIdle_Text_9, WallyIdle_Text_10
+# 1480 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_5
 WallyIdle_4:
-# 1671 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1683 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq WallyIdle_11
 WallyIdle_10:
-# 1676 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1688 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_19
 	return
@@ -2454,871 +2458,897 @@ WallyIdle_2:
 	applymovement 1, WallyIdle_Movement_1
 # 1437 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement
+# 1438 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_CONFUSED
 # 1439 "data/maps/PetalburgBeachClinic/scripts.pory"
-	checkplayergender
+	setspeaker [ SP_NAME_WALLY ]
 # 1440 "data/maps/PetalburgBeachClinic/scripts.pory"
+	checkplayergender
+# 1441 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_8
 WallyIdle_7:
-# 1446 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1449 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_17
 WallyIdle_16:
-# 1452 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_5
-# 1455 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_6
-# 1456 "data/maps/PetalburgBeachClinic/scripts.pory"
-	setvar VAR_WALLYBERRYQUEST, 1
 # 1457 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_NORMAL
+# 1458 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1459 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_5
+# 1461 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_SAD
+# 1462 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1463 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_6
+# 1465 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_NORMAL
+# 1466 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1467 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_7
+# 1468 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setvar VAR_WALLYBERRYQUEST, 1
+# 1469 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto wallyidlechoice
 	goto WallyIdle_1
 
 WallyIdle_5:
-# 1472 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1484 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 1
 	goto_if_eq WallyIdle_14
 WallyIdle_13:
-# 1478 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1490 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 2
 	goto_if_eq WallyIdle_22
 WallyIdle_21:
-# 1485 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1497 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 3
 	goto_if_eq WallyIdle_28
 WallyIdle_27:
-# 1521 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1533 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 4
 	goto_if_le WallyIdle_35
 WallyIdle_33:
-# 1532 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1544 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYBERRYQUEST, 4
 	goto_if_le WallyIdle_48
 	goto WallyIdle_4
 
 WallyIdle_8:
-# 1441 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_1
 # 1442 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_1
+# 1443 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_SAD
+# 1444 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1445 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_2
 	goto WallyIdle_7
 
 WallyIdle_11:
-# 1673 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_52
-# 1674 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1685 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_53
+# 1686 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_10
 
 WallyIdle_14:
-# 1474 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_10
+# 1486 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_11
 	goto WallyIdle_13
 
 WallyIdle_17:
-# 1447 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1450 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_3
-# 1448 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1451 "data/maps/PetalburgBeachClinic/scripts.pory"
+	createfieldmugshot MUGSHOT_WALLY, EMOTE_SAD
+# 1452 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setspeaker [ SP_NAME_WALLY ]
+# 1453 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_4
 	goto WallyIdle_16
 
 WallyIdle_19:
-# 1679 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_53
-# 1680 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_54, WallyIdle_Text_55, WallyIdle_Text_56
-# 1685 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1691 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_54
+# 1692 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_55, WallyIdle_Text_56, WallyIdle_Text_57
+# 1697 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq WallyIdle_25
 WallyIdle_24:
-# 1691 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1703 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_31
 WallyIdle_30:
-# 1749 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1761 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_42
 WallyIdle_41:
-# 2037 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2049 "data/maps/PetalburgBeachClinic/scripts.pory"
 endofwallyidle:
-# 2039 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2051 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 1, WallyPartTimeDaily_Movement_1
-# 2040 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2052 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 1
-# 2041 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2053 "data/maps/PetalburgBeachClinic/scripts.pory"
 	release
 	return
 
 WallyIdle_22:
-# 1480 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_11
-# 1481 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1492 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_12
+# 1493 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYBERRYQUEST, 3
 	goto WallyIdle_21
 
 WallyIdle_25:
-# 1687 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_57
-# 1688 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1699 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_58
+# 1700 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_24
 
 WallyIdle_28:
-# 1488 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_12
-# 1490 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1500 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_13
-# 1492 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_14
-# 1494 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_15
-# 1496 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_16
-# 1498 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_17, WallyIdle_Text_18
 # 1502 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_14
+# 1504 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_15
+# 1506 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_16
+# 1508 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_17
+# 1510 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_18, WallyIdle_Text_19
+# 1514 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_39
 WallyIdle_38:
-# 1510 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1522 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_51
 	goto WallyIdle_27
 
 WallyIdle_31:
-# 1693 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_58
-# 1694 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1705 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_59
+# 1706 "data/maps/PetalburgBeachClinic/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 1696 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1708 "data/maps/PetalburgBeachClinic/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 1698 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1710 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_SENSEIQTRAININGQUEST, 0
 	goto_if_eq WallyIdle_45
 WallyIdle_44:
-# 1715 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1727 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_SENSEIQTRAININGQUEST, 1
 	goto_if_eq WallyIdle_57
 WallyIdle_56:
-# 1724 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1736 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1725 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1737 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_65
 WallyIdle_64:
-# 1731 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1743 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_74
 WallyIdle_73:
-# 1736 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_69
-# 1741 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1748 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_70
-# 1744 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1753 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_71
+# 1756 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_30
 
 WallyIdle_34:
-# 1523 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1535 "data/maps/PetalburgBeachClinic/scripts.pory"
 wallyparttimequeststart:
-# 1524 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_21
-# 1527 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1536 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_22
-# 1528 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1539 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_23
+# 1540 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
-# 1529 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1541 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setflag acceptedwallyparttimequest
 	goto WallyIdle_33
 
 WallyIdle_35:
-# 1521 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1533 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset acceptedwallyparttimequest, WallyIdle_34
 	goto WallyIdle_33
 
 WallyIdle_39:
-# 1505 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_19
-# 1507 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1517 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_20
+# 1519 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_38
 
 WallyIdle_42:
-# 1751 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_71
-# 1754 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 1755 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playmoncry SPECIES_GARDEVOIR, CRY_MODE_NORMAL
-# 1756 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadeoutbgm 1
-# 1757 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadeinbgm 1
-# 1758 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playbgm MUS_GYMNOPEDIE, TRUE
-# 1759 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 8, WallyPartTimeDaily_Movement_1
-# 1760 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 1, WallyIdle_Movement_2
 # 1763 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
-# 1766 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_72
+# 1766 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
 # 1767 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 1, WallyPartTimeDaily_Movement_4
+	playmoncry SPECIES_GARDEVOIR, CRY_MODE_NORMAL
 # 1768 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 8, WallyPartTimeDaily_Movement_4
+	fadeoutbgm 1
 # 1769 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitmovement 8
+	fadeinbgm 1
+# 1770 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playbgm MUS_GYMNOPEDIE, TRUE
 # 1771 "data/maps/PetalburgBeachClinic/scripts.pory"
+	applymovement 8, WallyPartTimeDaily_Movement_1
+# 1772 "data/maps/PetalburgBeachClinic/scripts.pory"
+	applymovement 1, WallyIdle_Movement_2
+# 1775 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 1778 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_73
+# 1779 "data/maps/PetalburgBeachClinic/scripts.pory"
+	applymovement 1, WallyPartTimeDaily_Movement_4
+# 1780 "data/maps/PetalburgBeachClinic/scripts.pory"
+	applymovement 8, WallyPartTimeDaily_Movement_4
+# 1781 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitmovement 8
+# 1783 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_FLASHBACK_DREAM, 0
 	goto_if_eq WallyIdle_54
 WallyIdle_53:
-# 1788 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1800 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_FLASHBACK_DREAM, 7
 	goto_if_eq WallyIdle_62
 	goto WallyIdle_41
 
 WallyIdle_45:
-# 1700 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_59
-# 1702 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_60
-# 1704 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_61
-# 1706 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_62
-# 1708 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_63
-# 1711 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_64
 # 1712 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_60
+# 1714 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_61
+# 1716 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_62
+# 1718 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_63
+# 1720 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_64
+# 1723 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_65
+# 1724 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_44
 
 WallyIdle_47:
-# 1535 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1547 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset completedwallyparttimequest, WallyIdle_60
 WallyIdle_59:
-# 1541 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1553 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_set completedwallyparttimequest, WallyIdle_68
 WallyIdle_67:
-# 1665 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1677 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_4
 
 WallyIdle_48:
-# 1532 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1544 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_set acceptedwallyparttimequest, WallyIdle_47
 	goto WallyIdle_4
 
 WallyIdle_51:
-# 1513 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_20
-# 1514 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1525 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_21
+# 1526 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYBERRYQUEST, 4
-# 1515 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1527 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto wallyparttimequeststart
 	goto WallyIdle_27
 
 WallyIdle_54:
-# 1773 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_73
-# 1775 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1785 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_74
-# 1777 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1787 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_75
-# 1780 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1789 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_76
-# 1783 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1792 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_77
+# 1795 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_78
 	goto WallyIdle_53
 
 WallyIdle_57:
-# 1717 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_65
-# 1719 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1729 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_66
-# 1721 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1731 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_67
+# 1733 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_68
 	goto WallyIdle_56
 
 WallyIdle_60:
-# 1537 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_23
+# 1549 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_24
 	goto WallyIdle_59
 
 WallyIdle_62:
-# 1794 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_78
-# 1796 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_79
-# 1799 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_80
-# 1801 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_81
-# 1804 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_82
 # 1806 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_83, WallyIdle_Text_84
-# 1810 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_79
+# 1808 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_80
+# 1811 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_81
+# 1813 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_82
+# 1816 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_83
+# 1818 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_84, WallyIdle_Text_85
+# 1822 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_71
 WallyIdle_70:
-# 1816 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1828 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_80
 WallyIdle_79:
-# 1825 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_88
-# 1830 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1837 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_89
-# 1832 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_90, WallyIdle_Text_91
-# 1836 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1842 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_90
+# 1844 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_91, WallyIdle_Text_92
+# 1848 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_88
 WallyIdle_87:
-# 1859 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1871 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_94
 WallyIdle_93:
-# 1905 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_106
-# 1907 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1917 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_107
-# 1909 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1919 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_108
+# 1921 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1910 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1922 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_103
 WallyIdle_102:
-# 1918 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1930 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_115
 WallyIdle_114:
-# 1926 "data/maps/PetalburgBeachClinic/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_114, WallyIdle_Text_115, WallyIdle_Text_116, WallyIdle_Text_117
-# 1932 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1938 "data/maps/PetalburgBeachClinic/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, WallyIdle_Text_115, WallyIdle_Text_116, WallyIdle_Text_117, WallyIdle_Text_118
+# 1944 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq WallyIdle_124
 WallyIdle_123:
-# 1955 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1967 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq WallyIdle_130
 WallyIdle_129:
-# 1988 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2000 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq WallyIdle_139
 WallyIdle_138:
-# 2018 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2030 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq WallyIdle_149
 	goto WallyIdle_41
 
 WallyIdle_65:
-# 1726 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_68
+# 1738 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_69
 	goto WallyIdle_64
 
 WallyIdle_68:
-# 1544 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1556 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset dailywallyparttimequest, WallyIdle_77
 WallyIdle_76:
-# 1657 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1669 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_set dailywallyparttimequest, WallyIdle_82
 	goto WallyIdle_67
 
 WallyIdle_71:
-# 1812 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_85
+# 1824 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_86
 	goto WallyIdle_70
 
 WallyIdle_74:
-# 1732 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_68
+# 1744 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_69
 	goto WallyIdle_73
 
 WallyIdle_77:
-# 1547 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_24
-# 1549 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_25
-# 1551 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadescreenswapbuffers FADE_TO_BLACK
-# 1552 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL_OPEN
-# 1553 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitse
-# 1554 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL_OPEN
-# 1555 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitse
-# 1556 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL_OPEN
-# 1557 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitse
 # 1559 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL
-# 1560 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitse
+	msgbox WallyIdle_Text_25
 # 1561 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL
-# 1562 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitse
+	msgbox WallyIdle_Text_26
 # 1563 "data/maps/PetalburgBeachClinic/scripts.pory"
-	playse SE_BALL
+	fadescreenswapbuffers FADE_TO_BLACK
 # 1564 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_BALL_OPEN
+# 1565 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitse
 # 1566 "data/maps/PetalburgBeachClinic/scripts.pory"
-	fadescreenswapbuffers FADE_FROM_BLACK
+	playse SE_BALL_OPEN
+# 1567 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
 # 1568 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_BALL_OPEN
+# 1569 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 1571 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_BALL
+# 1572 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 1573 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_BALL
+# 1574 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 1575 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_BALL
+# 1576 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 1578 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreenswapbuffers FADE_FROM_BLACK
+# 1580 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset firstwallypatientcured, WallyIdle_85
 WallyIdle_84:
-# 1574 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1586 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_set firstwallypatientcured, WallyIdle_91
 WallyIdle_90:
-# 1580 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1592 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset secondwallypatientcured, WallyIdle_100
 WallyIdle_99:
-# 1585 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1597 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset secondwallypatientcured, WallyIdle_112
 WallyIdle_111:
-# 1590 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1602 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset thirdwallypatientcured, WallyIdle_121
 WallyIdle_120:
-# 1595 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1607 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset thirdwallypatientcured, WallyIdle_127
 WallyIdle_126:
-# 1601 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1613 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYPARTTIMESUCCESS, 0
 	goto_if_eq WallyIdle_136
 WallyIdle_135:
-# 1614 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1626 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYPARTTIMESUCCESS, 1
 	goto_if_eq WallyIdle_147
 WallyIdle_146:
-# 1627 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1639 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYPARTTIMESUCCESS, 2
 	goto_if_eq WallyIdle_157
 WallyIdle_156:
-# 1638 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1650 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_WALLYPARTTIMESUCCESS, 3
 	goto_if_eq WallyIdle_162
 WallyIdle_161:
-# 1651 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1663 "data/maps/PetalburgBeachClinic/scripts.pory"
 	clearflag firstwallypatientcured
-# 1652 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1664 "data/maps/PetalburgBeachClinic/scripts.pory"
 	clearflag secondwallypatientcured
-# 1653 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1665 "data/maps/PetalburgBeachClinic/scripts.pory"
 	clearflag thirdwallypatientcured
-# 1654 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1666 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setflag dailywallyparttimequest
 	goto WallyIdle_76
 
 WallyIdle_80:
-# 1818 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_86
-# 1821 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1830 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_87
+# 1833 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_88
 	goto WallyIdle_79
 
 WallyIdle_82:
-# 1659 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_50
-# 1661 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1671 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_51
+# 1673 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_52
 	goto WallyIdle_67
 
 WallyIdle_85:
-# 1570 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_26
+# 1582 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_27
 	goto WallyIdle_84
 
 WallyIdle_88:
-# 1838 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_92
-# 1840 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1850 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_93
+# 1852 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1841 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1853 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_97
 WallyIdle_96:
-# 1846 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1858 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_109
 WallyIdle_108:
-# 1852 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_95
+# 1864 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_96
 	goto WallyIdle_87
 
 WallyIdle_91:
-# 1576 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_27
+# 1588 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_28
 	goto WallyIdle_90
 
 WallyIdle_94:
-# 1862 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_96
-# 1865 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1874 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_97
-# 1867 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1877 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_98
+# 1879 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 1, WallyIdle_Movement_3
-# 1868 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1880 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 8, WallyPartTimeDaily_Movement_5
-# 1870 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1882 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 8
-# 1872 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1884 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1873 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1885 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_106
 WallyIdle_105:
-# 1877 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1889 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_118
 WallyIdle_117:
-# 1881 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1893 "data/maps/PetalburgBeachClinic/scripts.pory"
 	playmoncry SPECIES_GARDEVOIR, CRY_MODE_NORMAL
-# 1883 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_100
-# 1886 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 1, WallyPartTimeDaily_Movement_4
-# 1887 "data/maps/PetalburgBeachClinic/scripts.pory"
-	applymovement 8, WallyPartTimeDaily_Movement_4
-# 1888 "data/maps/PetalburgBeachClinic/scripts.pory"
-	waitmovement 8
-# 1890 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_101
-# 1892 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_102
 # 1895 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_103
+	msgbox WallyIdle_Text_101
 # 1898 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_104
+	applymovement 1, WallyPartTimeDaily_Movement_4
+# 1899 "data/maps/PetalburgBeachClinic/scripts.pory"
+	applymovement 8, WallyPartTimeDaily_Movement_4
 # 1900 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitmovement 8
+# 1902 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_102
+# 1904 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_103
+# 1907 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_104
+# 1910 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_105
+# 1912 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_106
 	goto WallyIdle_93
 
 WallyIdle_97:
-# 1842 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_93
+# 1854 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_94
 	goto WallyIdle_96
 
 WallyIdle_100:
-# 1582 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_28
+# 1594 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_29
 	goto WallyIdle_99
 
 WallyIdle_103:
-# 1911 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_108
-# 1913 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1923 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_109
-# 1915 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1925 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_110
+# 1927 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_111
 	goto WallyIdle_102
 
 WallyIdle_106:
-# 1874 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_98
+# 1886 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_99
 	goto WallyIdle_105
 
 WallyIdle_109:
-# 1847 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_94
+# 1859 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_95
 	goto WallyIdle_108
 
 WallyIdle_112:
-# 1587 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_29
+# 1599 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_30
 	goto WallyIdle_111
 
 WallyIdle_115:
-# 1919 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_111
-# 1921 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1931 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_112
-# 1923 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1933 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_113
+# 1935 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_114
 	goto WallyIdle_114
 
 WallyIdle_118:
-# 1878 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_99
+# 1890 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_100
 	goto WallyIdle_117
 
 WallyIdle_121:
-# 1592 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_30
+# 1604 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_31
 	goto WallyIdle_120
 
 WallyIdle_124:
-# 1934 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_118
-# 1936 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1946 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_119
+# 1948 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1937 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1949 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_133
 WallyIdle_132:
-# 1945 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1957 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_144
 	goto WallyIdle_123
 
 WallyIdle_127:
-# 1597 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_31
+# 1609 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_32
 	goto WallyIdle_126
 
 WallyIdle_130:
-# 1957 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1969 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1958 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1970 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_142
 WallyIdle_141:
-# 1972 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1984 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_154
 	goto WallyIdle_129
 
 WallyIdle_133:
-# 1939 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_119
+# 1951 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_120
 	goto WallyIdle_132
 
 WallyIdle_136:
-# 1603 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_32
-# 1605 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1615 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_33
-# 1606 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1617 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_34
-# 1608 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1618 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_35
-# 1611 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1620 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_36
+# 1623 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_37
 	goto WallyIdle_135
 
 WallyIdle_139:
-# 1990 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2002 "data/maps/PetalburgBeachClinic/scripts.pory"
 	checkplayergender
-# 1991 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2003 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq WallyIdle_152
 WallyIdle_151:
-# 2003 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2015 "data/maps/PetalburgBeachClinic/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq WallyIdle_159
 	goto WallyIdle_138
 
 WallyIdle_142:
-# 1959 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_121
-# 1961 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1971 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_122
-# 1967 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1973 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_123
+# 1979 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_124
 	goto WallyIdle_141
 
 WallyIdle_144:
-# 1947 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_120
+# 1959 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_121
 	goto WallyIdle_123
 
 WallyIdle_147:
-# 1616 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_37
-# 1618 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1628 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_38
-# 1619 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1630 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_39
-# 1621 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1631 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_40
-# 1624 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1633 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_41
+# 1636 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_42
 	goto WallyIdle_146
 
 WallyIdle_149:
-# 2020 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_133
-# 2022 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2032 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_134
-# 2024 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2034 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_135
-# 2026 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2036 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_136
+# 2038 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_137
 	goto WallyIdle_41
 
 WallyIdle_152:
-# 1992 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_127
-# 1995 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2004 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_128
-# 1998 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2007 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_129
+# 2010 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_130
 	goto WallyIdle_151
 
 WallyIdle_154:
-# 1973 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_124
-# 1975 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1985 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_125
-# 1981 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1987 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_126
+# 1993 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_127
 	goto WallyIdle_129
 
 WallyIdle_157:
-# 1629 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_42
-# 1630 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1641 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_43
-# 1632 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1642 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_44
-# 1634 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1644 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_45
+# 1646 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_46
 	goto WallyIdle_156
 
 WallyIdle_159:
-# 2004 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_130
-# 2007 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2016 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_131
-# 2010 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2019 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_132
+# 2022 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_133
 	goto WallyIdle_138
 
 WallyIdle_162:
-# 1640 "data/maps/PetalburgBeachClinic/scripts.pory"
-	msgbox WallyIdle_Text_46
-# 1642 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1652 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_47
-# 1644 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1654 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_48
-# 1646 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1656 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallyIdle_Text_49
-# 1648 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1658 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallyIdle_Text_50
+# 1660 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto endofwallyidle
 	goto WallyIdle_161
 
 
 WallysClinicPatientM::
-# 2047 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2059 "data/maps/PetalburgBeachClinic/scripts.pory"
 	lock
-# 2048 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2060 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 5, WallyIdle_Movement_0
-# 2049 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2061 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 5
-# 2050 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2062 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallysClinicPatientM_Text_0
-# 2053 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2065 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 5, WallyIdle_Movement_3
-# 2054 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2066 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 5
-# 2055 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2067 "data/maps/PetalburgBeachClinic/scripts.pory"
 	release
 	return
 
 
 WallysClinicPatientF::
-# 2059 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2071 "data/maps/PetalburgBeachClinic/scripts.pory"
 	lock
-# 2060 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2072 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 6, WallyIdle_Movement_0
-# 2061 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2073 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 6
-# 2062 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2074 "data/maps/PetalburgBeachClinic/scripts.pory"
 	msgbox WallysClinicPatientF_Text_0
-# 2064 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2076 "data/maps/PetalburgBeachClinic/scripts.pory"
 	applymovement 6, WallyPartTimeDaily_Movement_5
-# 2065 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2077 "data/maps/PetalburgBeachClinic/scripts.pory"
 	waitmovement 6
-# 2066 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2078 "data/maps/PetalburgBeachClinic/scripts.pory"
 	release
 	return
 
 
 OldWallyClinicRandomPokePatientSpawn::
-# 2074 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2086 "data/maps/PetalburgBeachClinic/scripts.pory"
 	goto_if_unset dailypokepatientatwallysclinic, OldWallyClinicRandomPokePatientSpawn_1
 	return
 
 OldWallyClinicRandomPokePatientSpawn_1:
-# 2076 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2088 "data/maps/PetalburgBeachClinic/scripts.pory"
 	clearflag swinubatwallysclinic
-# 2077 "data/maps/PetalburgBeachClinic/scripts.pory"
-	clearflag cuboneatwallysclinic
-# 2078 "data/maps/PetalburgBeachClinic/scripts.pory"
-	clearflag numelatwallysclinic
-# 2079 "data/maps/PetalburgBeachClinic/scripts.pory"
-	clearflag shuckleatwallysclinic
-# 2080 "data/maps/PetalburgBeachClinic/scripts.pory"
-	clearflag scraggyatwallysclinic
-# 2081 "data/maps/PetalburgBeachClinic/scripts.pory"
-	random 5
-# 2082 "data/maps/PetalburgBeachClinic/scripts.pory"
-	copyvar VAR_TEMP_1, VAR_RESULT
-# 2083 "data/maps/PetalburgBeachClinic/scripts.pory"
-	switch VAR_RESULT
-# 2085 "data/maps/PetalburgBeachClinic/scripts.pory"
-	case 0, OldWallyClinicRandomPokePatientSpawn_5
 # 2089 "data/maps/PetalburgBeachClinic/scripts.pory"
-	case 1, OldWallyClinicRandomPokePatientSpawn_6
+	clearflag cuboneatwallysclinic
+# 2090 "data/maps/PetalburgBeachClinic/scripts.pory"
+	clearflag numelatwallysclinic
+# 2091 "data/maps/PetalburgBeachClinic/scripts.pory"
+	clearflag shuckleatwallysclinic
+# 2092 "data/maps/PetalburgBeachClinic/scripts.pory"
+	clearflag scraggyatwallysclinic
 # 2093 "data/maps/PetalburgBeachClinic/scripts.pory"
-	case 2, OldWallyClinicRandomPokePatientSpawn_7
+	random 5
+# 2094 "data/maps/PetalburgBeachClinic/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 2095 "data/maps/PetalburgBeachClinic/scripts.pory"
+	switch VAR_RESULT
 # 2097 "data/maps/PetalburgBeachClinic/scripts.pory"
-	case 3, OldWallyClinicRandomPokePatientSpawn_8
+	case 0, OldWallyClinicRandomPokePatientSpawn_5
 # 2101 "data/maps/PetalburgBeachClinic/scripts.pory"
+	case 1, OldWallyClinicRandomPokePatientSpawn_6
+# 2105 "data/maps/PetalburgBeachClinic/scripts.pory"
+	case 2, OldWallyClinicRandomPokePatientSpawn_7
+# 2109 "data/maps/PetalburgBeachClinic/scripts.pory"
+	case 3, OldWallyClinicRandomPokePatientSpawn_8
+# 2113 "data/maps/PetalburgBeachClinic/scripts.pory"
 	case 4, OldWallyClinicRandomPokePatientSpawn_9
 OldWallyClinicRandomPokePatientSpawn_3:
-# 2108 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2120 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setflag dailypokepatientatwallysclinic
 	return
 
 OldWallyClinicRandomPokePatientSpawn_5:
-# 2086 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2098 "data/maps/PetalburgBeachClinic/scripts.pory"
 	addobject 7
-# 2087 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2099 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setobjectxy 7, 1, 16
-# 2088 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2100 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYPARTTIMEPOKE, 1
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
 OldWallyClinicRandomPokePatientSpawn_6:
-# 2090 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2102 "data/maps/PetalburgBeachClinic/scripts.pory"
 	addobject 11
-# 2091 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2103 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setobjectxy 11, 1, 16
-# 2092 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2104 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYPARTTIMEPOKE, 2
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
 OldWallyClinicRandomPokePatientSpawn_7:
-# 2094 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2106 "data/maps/PetalburgBeachClinic/scripts.pory"
 	addobject 12
-# 2095 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2107 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setobjectxy 12, 1, 16
-# 2096 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2108 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYPARTTIMEPOKE, 3
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
 OldWallyClinicRandomPokePatientSpawn_8:
-# 2098 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2110 "data/maps/PetalburgBeachClinic/scripts.pory"
 	addobject 13
-# 2099 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2111 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setobjectxy 13, 1, 16
-# 2100 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2112 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYPARTTIMEPOKE, 4
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
 OldWallyClinicRandomPokePatientSpawn_9:
-# 2102 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2114 "data/maps/PetalburgBeachClinic/scripts.pory"
 	addobject 14
-# 2103 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2115 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setobjectxy 14, 1, 16
-# 2104 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2116 "data/maps/PetalburgBeachClinic/scripts.pory"
 	setvar VAR_WALLYPARTTIMEPOKE, 5
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
@@ -3441,15 +3471,15 @@ WallyIdle_Movement_1:
 	emote_exclamation_mark
 	step_end
 
-# 1760 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1772 "data/maps/PetalburgBeachClinic/scripts.pory"
 WallyIdle_Movement_2:
-# 1760 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1772 "data/maps/PetalburgBeachClinic/scripts.pory"
 	face_right
 	step_end
 
-# 1867 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1879 "data/maps/PetalburgBeachClinic/scripts.pory"
 WallyIdle_Movement_3:
-# 1867 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1879 "data/maps/PetalburgBeachClinic/scripts.pory"
 	walk_in_place_right
 	step_end
 
@@ -4018,342 +4048,345 @@ WallyIdle_Text_0:
 	.string "of this cli-...$"
 
 WallyIdle_Text_1:
-# 1441 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1442 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Wait... you're {PLAYER}, aren't you?\n"
 	.string "Brendan's son?$"
 
 WallyIdle_Text_2:
-# 1442 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1445 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I suppose you don't remember me... I was\n"
 	.string "friends with your father, but you were\l"
 	.string "very young the last time we met.$"
 
 WallyIdle_Text_3:
-# 1447 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1450 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Wait... you're {PLAYER}, aren't you?\n"
 	.string "May's daugther?$"
 
 WallyIdle_Text_4:
-# 1448 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1453 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I suppose you don't remember me... I was\n"
 	.string "friends with your mother, but you were\l"
 	.string "very young the last time we met.$"
 
 WallyIdle_Text_5:
-# 1452 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1459 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "About your parents... I'm sorry about\n"
-	.string "what happened.\p"
+	.string "what happened.$"
+
+WallyIdle_Text_6:
+# 1463 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I always feel I could have done more, if\n"
 	.string "I kept on the trainer path...$"
 
-WallyIdle_Text_6:
-# 1455 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "But that's not why you're here, aren't\n"
-	.string "you? What can I do for you?$"
-
 WallyIdle_Text_7:
-# 1464 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Check-up$"
+# 1467 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "But I doubt you're here to listen to my\n"
+	.string "mopings. What can I do for you?$"
 
 WallyIdle_Text_8:
-# 1465 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Part time job$"
+# 1476 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Check-up$"
 
 WallyIdle_Text_9:
-# 1466 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Nothing$"
+# 1477 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Part time job$"
 
 WallyIdle_Text_10:
-# 1474 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Berry quest not done.$"
+# 1478 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Nothing$"
 
 WallyIdle_Text_11:
-# 1480 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "You brought berry. Nice.$"
+# 1486 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Berry quest not done.$"
 
 WallyIdle_Text_12:
-# 1488 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Ah, you wish to help in the clinic? Hmm...$"
+# 1492 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "You brought berry. Nice.$"
 
 WallyIdle_Text_13:
-# 1490 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 1500 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Ah, you wish to help in the clinic? Hmm...$"
+
+WallyIdle_Text_14:
+# 1502 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As a former soldier, you must have had\n"
 	.string "solid first-aid training, right?$"
 
-WallyIdle_Text_14:
-# 1492 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_15:
+# 1504 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You could be a great help for certain\n"
 	.string "cases, on the Pokémon side of things.$"
 
-WallyIdle_Text_15:
-# 1494 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_16:
+# 1506 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Sadly, we can only offer you some\n"
 	.string "surplus medicine as payment.$"
 
-WallyIdle_Text_16:
-# 1496 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_17:
+# 1508 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Does this sound acceptable to you?$"
 
-WallyIdle_Text_17:
-# 1499 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_18:
+# 1511 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Yes, of course$"
 
-WallyIdle_Text_18:
-# 1500 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_19:
+# 1512 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "No, I'm sorry$"
 
-WallyIdle_Text_19:
-# 1505 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_20:
+# 1517 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "That's understandable. If you change\n"
 	.string "your mind, we'd never reject your help.$"
 
-WallyIdle_Text_20:
-# 1513 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_21:
+# 1525 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I am very glad to hear that. You are as\n"
 	.string "kind as your parents, {PLAYER}.$"
 
-WallyIdle_Text_21:
-# 1524 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_22:
+# 1536 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "There is a Pokémon in need of\n"
 	.string "treatment, on the bed behind you.\p"
 	.string "Once you treat it, there's two more in\n"
 	.string "the Pokéball tray next to the bed.$"
 
-WallyIdle_Text_22:
-# 1527 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_23:
+# 1539 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Do your best to help them!$"
 
-WallyIdle_Text_23:
-# 1537 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_24:
+# 1549 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Don't be afraid, {PLAYER}. I know you\n"
 	.string "can help the Pokémon on that bed.$"
 
-WallyIdle_Text_24:
-# 1547 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_25:
+# 1559 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I saw you hard at work over there,\n"
 	.string "{PLAYER}.$"
 
-WallyIdle_Text_25:
-# 1549 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_26:
+# 1561 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Let me see how your patients have\n"
 	.string "fared...$"
 
-WallyIdle_Text_26:
-# 1570 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_27:
+# 1582 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It seems {STR_VAR_1}'s treatment\n"
 	.string "could have gone a bit better...$"
 
-WallyIdle_Text_27:
-# 1576 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_28:
+# 1588 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It seems {STR_VAR_1}'s treatment\n"
 	.string "was a success. Congratulations.$"
 
-WallyIdle_Text_28:
-# 1582 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_29:
+# 1594 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As for {STR_VAR_2}'s condition, it\n"
 	.string "does not seeme much improved...$"
 
-WallyIdle_Text_29:
-# 1587 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_30:
+# 1599 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As for {STR_VAR_2}'s, its condition\n"
 	.string "has remarkably improved.$"
 
-WallyIdle_Text_30:
-# 1592 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_31:
+# 1604 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Lastly, {STR_VAR_3}'s health is still\n"
 	.string "the same...$"
 
-WallyIdle_Text_31:
-# 1597 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_32:
+# 1609 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Lastly, {STR_VAR_3} is on its way to\n"
 	.string "a full recovery.$"
 
-WallyIdle_Text_32:
-# 1603 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_33:
+# 1615 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You still have much to learn,\n"
 	.string "{PLAYER}. But no one is born an\l"
 	.string "expert...$"
 
-WallyIdle_Text_33:
-# 1605 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_34:
+# 1617 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Much less in the complex field of\n"
 	.string "Pokémon health.$"
 
-WallyIdle_Text_34:
-# 1606 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_35:
+# 1618 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I want you to have this for your\n"
 	.string "efforts.$"
 
-WallyIdle_Text_35:
-# 1608 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_36:
+# 1620 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I hope you look back on this not as a\n"
 	.string "failure, but as a learning experience.$"
 
-WallyIdle_Text_36:
-# 1611 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_37:
+# 1623 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "We would gladly have you back tomorrow.\n"
 	.string "Take care, {PLAYER}.$"
 
-WallyIdle_Text_37:
-# 1616 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_38:
+# 1628 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You did help a Pokémon today,\n"
 	.string "{PLAYER}. That alone is something to\l"
 	.string "be proud of.$"
 
-WallyIdle_Text_38:
-# 1618 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_39:
+# 1630 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As for the other two, I'm sure they\n"
 	.string "appreciated your efforts.$"
 
-WallyIdle_Text_39:
-# 1619 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_40:
+# 1631 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As do I. Allow me to compensate you for\n"
 	.string "them.$"
 
-WallyIdle_Text_40:
-# 1621 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_41:
+# 1633 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I'm sure you'll do even better next time\n"
 	.string "- which can be as soon as tomorrow.$"
 
-WallyIdle_Text_41:
-# 1624 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_42:
+# 1636 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Take care now, {PLAYER}.$"
 
-WallyIdle_Text_42:
-# 1629 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_43:
+# 1641 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It seems one of these cases was a\n"
 	.string "tricky one.$"
 
-WallyIdle_Text_43:
-# 1630 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_44:
+# 1642 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But don't worry, {PLAYER}. You did\n"
 	.string "great, considering your experience.$"
 
-WallyIdle_Text_44:
-# 1632 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_45:
+# 1644 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Please, have this as a token of\n"
 	.string "appreciation.$"
 
-WallyIdle_Text_45:
-# 1634 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_46:
+# 1646 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "We could really use your help again\n"
 	.string "tomorrow, {PLAYER}. Take care out\l"
 	.string "there.$"
 
-WallyIdle_Text_46:
-# 1640 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_47:
+# 1652 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I am impressed, {PLAYER}. All of your\n"
 	.string "solutions worked splendidly.$"
 
-WallyIdle_Text_47:
-# 1642 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_48:
+# 1654 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I would have fared not much better\n"
 	.string "myself - you are a natural at this.$"
 
-WallyIdle_Text_48:
-# 1644 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_49:
+# 1656 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As a token of my gratitude, I want you\n"
 	.string "to accept this.$"
 
-WallyIdle_Text_49:
-# 1646 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_50:
+# 1658 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Our patients would thank you if you\n"
 	.string "came back tomorrow. Take care,\l"
 	.string "{PLAYER}.$"
 
-WallyIdle_Text_50:
-# 1659 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "You were a great help today, {PLAYER}.$"
-
 WallyIdle_Text_51:
-# 1661 "data/maps/PetalburgBeachClinic/scripts.pory"
-	.string "Come back tomorrow - we will surely need\n"
-	.string "your assistance again.$"
+# 1671 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "You were a great help today, {PLAYER}.$"
 
 WallyIdle_Text_52:
 # 1673 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Come back tomorrow - we will surely need\n"
+	.string "your assistance again.$"
+
+WallyIdle_Text_53:
+# 1685 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Well, I'm glad you don't need my\n"
 	.string "services. Take care, {PLAYER}.$"
 
-WallyIdle_Text_53:
-# 1679 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_54:
+# 1691 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Of course. What kind of check up?$"
 
-WallyIdle_Text_54:
-# 1681 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_55:
+# 1693 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Physical Health$"
 
-WallyIdle_Text_55:
-# 1682 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_56:
+# 1694 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Mental Health$"
 
-WallyIdle_Text_56:
-# 1683 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_57:
+# 1695 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Nevermind$"
 
-WallyIdle_Text_57:
-# 1687 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_58:
+# 1699 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Changed your mind? Well, I'll be here if\n"
 	.string "you need me.$"
 
-WallyIdle_Text_58:
-# 1693 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_59:
+# 1705 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Very well. If you could undress, I'll\n"
 	.string "have a look over.$"
 
-WallyIdle_Text_59:
-# 1700 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_60:
+# 1712 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Hmm... you have several bruises, on a few\n"
 	.string "different stages.$"
 
-WallyIdle_Text_60:
-# 1702 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_61:
+# 1714 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You have been into fights recently,\n"
 	.string "haven't you?$"
 
-WallyIdle_Text_61:
-# 1704 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_62:
+# 1716 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I understand they're hard to avoid\n"
 	.string "around here, but you should be careful.$"
 
-WallyIdle_Text_62:
-# 1706 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_63:
+# 1718 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Your body is a bit out of shape as well.\n"
 	.string "Have you considered some exercise?$"
 
-WallyIdle_Text_63:
-# 1708 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_64:
+# 1720 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "During the day, you can find a group of\n"
 	.string "people practicing martial arts, behind\l"
 	.string "Norman's dojo.$"
 
-WallyIdle_Text_64:
-# 1711 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_65:
+# 1723 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Given your military background, perhaps\n"
 	.string "you'll be interested.$"
 
-WallyIdle_Text_65:
-# 1717 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_66:
+# 1729 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Your musculature is quite good, as well\n"
 	.string "as your reflexes.$"
 
-WallyIdle_Text_66:
-# 1719 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_67:
+# 1731 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I guess training with Musashi-sensei\n"
 	.string "must have helped with that.$"
 
-WallyIdle_Text_67:
-# 1721 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_68:
+# 1733 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Don't look so surprised. Petalburg is\n"
 	.string "not so big - word gets around.$"
 
-WallyIdle_Text_68:
-# 1726 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_69:
+# 1738 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "As for your leg... I'm afraid there's\n"
 	.string "little to do for it, training or no.$"
 
-WallyIdle_Text_69:
-# 1736 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_70:
+# 1748 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You suffer from a condition called\n"
 	.string "monoparesis. It involves muscle\l"
 	.string "weakness in a single limb.\p"
@@ -4362,103 +4395,103 @@ WallyIdle_Text_69:
 	.string "seems to have its origin in a spinal\l"
 	.string "chord injury.$"
 
-WallyIdle_Text_70:
-# 1741 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_71:
+# 1753 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It is treatable, but not fully curable\n"
 	.string "by modern medicine.\p"
 	.string "Perhaps a breakthrough will come one\n"
 	.string "day. It is all I can tell you.$"
 
-WallyIdle_Text_71:
-# 1751 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_72:
+# 1763 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Very well. If you don't mind, I will have\n"
 	.string "Gardevoir assist us with her Telepathy.$"
 
-WallyIdle_Text_72:
-# 1766 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_73:
+# 1778 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Thank you, Gardevoir..$"
 
-WallyIdle_Text_73:
-# 1773 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_74:
+# 1785 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Hmm... there are many issues worth\n"
 	.string "addressing, but...$"
 
-WallyIdle_Text_74:
-# 1775 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_75:
+# 1787 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I think the most pressing one is your\n"
 	.string "lack of sleep.$"
 
-WallyIdle_Text_75:
-# 1777 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_76:
+# 1789 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Insufficient rest does not only lead to\n"
 	.string "exhaustion - it can also cause anxiety\l"
 	.string "and depression, among other things.$"
 
-WallyIdle_Text_76:
-# 1780 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_77:
+# 1792 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Why don't you go back home and sleep a\n"
 	.string "bit? Or lodge at a Devon Inn.\p"
 	.string "Of course, you can also use the bed to\n"
 	.string "the left of the entrance.$"
 
-WallyIdle_Text_77:
-# 1783 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_78:
+# 1795 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "We will keep our voice down. Please, have\n"
 	.string "some rest, and let's discuss how you\l"
 	.string "feel afterwards.$"
 
-WallyIdle_Text_78:
-# 1794 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_79:
+# 1806 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Hmm... I saw you had a very vivid dream\n"
 	.string "recently.$"
 
-WallyIdle_Text_79:
-# 1796 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_80:
+# 1808 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Dreams are windows to one's psyche,\n"
 	.string "though gleaning their meaning is not\l"
 	.string "always easy.$"
 
-WallyIdle_Text_80:
-# 1799 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_81:
+# 1811 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "There's several things worth exploring\n"
 	.string "in your dream. Let's see...$"
 
-WallyIdle_Text_81:
-# 1801 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_82:
+# 1813 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Let's start with how you feel about the\n"
 	.string "different people that appeared in it.$"
 
-WallyIdle_Text_82:
-# 1804 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_83:
+# 1816 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "How do you feel about your parents?$"
 
-WallyIdle_Text_83:
-# 1807 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_84:
+# 1819 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I miss them$"
 
-WallyIdle_Text_84:
-# 1808 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_85:
+# 1820 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I resent them$"
 
-WallyIdle_Text_85:
-# 1812 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_86:
+# 1824 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Of course... that's only natural. You\n"
 	.string "were parted from them too soon. But...$"
 
-WallyIdle_Text_86:
-# 1818 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_87:
+# 1830 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I see... that's regrettable. But I can\n"
 	.string "understand that feeling.$"
 
-WallyIdle_Text_87:
-# 1821 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_88:
+# 1833 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Perhaps you feel their duties made them\n"
 	.string "too absent as parents.\p"
 	.string "Or that they risked too much for Hoenn.\n"
 	.string "But...$"
 
-WallyIdle_Text_88:
-# 1825 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_89:
+# 1837 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "They lost their lives defending a\n"
 	.string "peaceful future for this region.\p"
 	.string "I'm sure your future was at the\n"
@@ -4466,36 +4499,36 @@ WallyIdle_Text_88:
 	.string "I hope you can one day come to terms\n"
 	.string "with this difficult truth.$"
 
-WallyIdle_Text_89:
-# 1830 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_90:
+# 1842 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Now, let's proceed... how do you feel\n"
 	.string "about your grandfather, Norman?$"
 
-WallyIdle_Text_90:
-# 1833 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_91:
+# 1845 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I respect him$"
 
-WallyIdle_Text_91:
-# 1834 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_92:
+# 1846 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I resent him$"
 
-WallyIdle_Text_92:
-# 1838 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_93:
+# 1850 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I see... of course, Norman is a person\n"
 	.string "worthy of respect.$"
 
-WallyIdle_Text_93:
-# 1842 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_94:
+# 1854 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "He and your father helped me meet\n"
 	.string "Gardevoir, when she was only a Ralts...$"
 
-WallyIdle_Text_94:
-# 1847 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_95:
+# 1859 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "He and your mother helped me meet\n"
 	.string "Gardevoir, when she was only a Ralts...$"
 
-WallyIdle_Text_95:
-# 1852 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_96:
+# 1864 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "So I share your respect, and I am\n"
 	.string "grateful to him. But... he is your\l"
 	.string "grandfather.\p"
@@ -4506,120 +4539,120 @@ WallyIdle_Text_95:
 	.string "Family can prove a great support\n"
 	.string "network.$"
 
-WallyIdle_Text_96:
-# 1862 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_97:
+# 1874 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I see... he can be a bit cold at times,\n"
 	.string "can't he? I know first-hand.$"
 
-WallyIdle_Text_97:
-# 1865 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_98:
+# 1877 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "He taught me how to catch Pokémon when\n"
 	.string "I was a young trainer.$"
 
-WallyIdle_Text_98:
-# 1874 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_99:
+# 1886 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It was thanks to him and your father\n"
 	.string "that Gardevoir and I met, right?$"
 
-WallyIdle_Text_99:
-# 1878 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_100:
+# 1890 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "It was thanks to him and your mother\n"
 	.string "that Gardevoir and I met, right?$"
 
-WallyIdle_Text_100:
-# 1883 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_101:
+# 1895 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Gaaa...$"
 
-WallyIdle_Text_101:
-# 1890 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_102:
+# 1902 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But he was not the softest teacher -\n"
 	.string "that's for certain...$"
 
-WallyIdle_Text_102:
-# 1892 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_103:
+# 1904 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Perhaps he had certain expectations\n"
 	.string "for you, and pushed them too strongly.$"
 
-WallyIdle_Text_103:
-# 1895 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_104:
+# 1907 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Maybe I ought to have a chat with him\n"
 	.string "as well, hehe. But, that aside...$"
 
-WallyIdle_Text_104:
-# 1898 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_105:
+# 1910 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Never forget, {PLAYER}. You are your\n"
 	.string "own person.$"
 
-WallyIdle_Text_105:
-# 1900 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_106:
+# 1912 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You have your own strengths and\n"
 	.string "weaknesses, which may often differ\l"
 	.string "from those of your parents.\p"
 	.string "So be proud of your heritage, but do not\n"
 	.string "let it chain you.$"
 
-WallyIdle_Text_106:
-# 1905 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_107:
+# 1917 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Now, last but not least... there's\n"
 	.string "someone in your dream I'm not familiar\l"
 	.string "with.$"
 
-WallyIdle_Text_107:
-# 1907 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_108:
+# 1919 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "And that's {RIVAL}.$"
 
-WallyIdle_Text_108:
-# 1911 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_109:
+# 1923 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "There are some things that don't quite\n"
 	.string "add up about her...$"
 
-WallyIdle_Text_109:
-# 1913 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_110:
+# 1925 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But we're not here to diagnose her.$"
 
-WallyIdle_Text_110:
-# 1915 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_111:
+# 1927 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You fought alongside {RIVAL} during\n"
 	.string "the Assault on Fuchsia City, didn't you?\p"
 	.string "How do you feel about her?$"
 
-WallyIdle_Text_111:
-# 1919 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_112:
+# 1931 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "There are some things that don't quite\n"
 	.string "add up about him.$"
 
-WallyIdle_Text_112:
-# 1921 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_113:
+# 1933 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But we're not here to diagnose him.$"
 
-WallyIdle_Text_113:
-# 1923 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_114:
+# 1935 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You fought alongside {RIVAL} during\n"
 	.string "the Assault on Fuchsia City, didn't you?\p"
 	.string "How do you feel about him?$"
 
-WallyIdle_Text_114:
-# 1927 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_115:
+# 1939 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I pity {RIVAL}$"
 
-WallyIdle_Text_115:
-# 1928 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_116:
+# 1940 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I envy {RIVAL}$"
 
-WallyIdle_Text_116:
-# 1929 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_117:
+# 1941 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I fear {RIVAL}$"
 
-WallyIdle_Text_117:
-# 1930 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_118:
+# 1942 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I like {RIVAL}$"
 
-WallyIdle_Text_118:
-# 1934 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_119:
+# 1946 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "I see... I can see why.$"
 
-WallyIdle_Text_119:
-# 1939 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_120:
+# 1951 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Not unlike you, the war has affected\n"
 	.string "her on a mental level.\p"
 	.string "But in her case, it's come with a certain\n"
@@ -4629,8 +4662,8 @@ WallyIdle_Text_119:
 	.string "I hope you can lend her a hand, when the\n"
 	.string "time comes.$"
 
-WallyIdle_Text_120:
-# 1947 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_121:
+# 1959 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Not unlike you, the war has affected\n"
 	.string "him on a mental level.\p"
 	.string "But in his case, it's come with a certain\n"
@@ -4640,13 +4673,13 @@ WallyIdle_Text_120:
 	.string "I hope you can lend him a hand, when the\n"
 	.string "time comes.$"
 
-WallyIdle_Text_121:
-# 1959 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_122:
+# 1971 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You envy her? Hmm... I believe I see the\n"
 	.string "logic behind that.$"
 
-WallyIdle_Text_122:
-# 1961 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_123:
+# 1973 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Her mind is protecting him with the\n"
 	.string "illusion that the war is still going.\p"
 	.string "At least, a fictional version of the war,\n"
@@ -4655,8 +4688,8 @@ WallyIdle_Text_122:
 	.string "said moments, nor the losses of the\l"
 	.string "conflict's aftermath.$"
 
-WallyIdle_Text_123:
-# 1967 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_124:
+# 1979 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But you should not envy this. The\n"
 	.string "longer she suffers from his delusions,\l"
 	.string "the harder it will be for her to process\l"
@@ -4665,13 +4698,13 @@ WallyIdle_Text_123:
 	.string "hope you can help her when the time\l"
 	.string "comes.$"
 
-WallyIdle_Text_124:
-# 1973 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_125:
+# 1985 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You envy him? Hmm... I believe I see the\n"
 	.string "logic behind that.$"
 
-WallyIdle_Text_125:
-# 1975 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_126:
+# 1987 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "His mind is protecting him with the\n"
 	.string "illusion that the war is still going.\p"
 	.string "At least, a fictional version of the war,\n"
@@ -4680,8 +4713,8 @@ WallyIdle_Text_125:
 	.string "said moments, nor the losses of the\l"
 	.string "conflict's aftermath.$"
 
-WallyIdle_Text_126:
-# 1981 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_127:
+# 1993 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But you should not envy this. The\n"
 	.string "longer he suffers from his delusions,\l"
 	.string "the harder it will be for him to process\l"
@@ -4690,19 +4723,19 @@ WallyIdle_Text_126:
 	.string "hope you can help him when the time\l"
 	.string "comes.$"
 
-WallyIdle_Text_127:
-# 1992 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_128:
+# 2004 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You fear her? Well... it's true she is\n"
 	.string "rather unpredictable from what I saw in\l"
 	.string "your memories...$"
 
-WallyIdle_Text_128:
-# 1995 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_129:
+# 2007 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But she sees you as a comrade, doesn't\n"
 	.string "he? You of all should be safe.$"
 
-WallyIdle_Text_129:
-# 1998 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_130:
+# 2010 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Now, in all seriousness... I think you\n"
 	.string "should stop her from doing things he\l"
 	.string "might regret later on.\p"
@@ -4710,19 +4743,19 @@ WallyIdle_Text_129:
 	.string "{RIVAL} might have done that for\l"
 	.string "you, don't you think?$"
 
-WallyIdle_Text_130:
-# 2004 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_131:
+# 2016 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "You fear him? Well... it's true he is\n"
 	.string "rather unpredictable from what I saw in\l"
 	.string "your memories...$"
 
-WallyIdle_Text_131:
-# 2007 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_132:
+# 2019 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "But he sees you as a comrade, doesn't\n"
 	.string "he? You of all should be safe.$"
 
-WallyIdle_Text_132:
-# 2010 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_133:
+# 2022 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Now, in all seriousness... I think you\n"
 	.string "should stop him from doing things he\l"
 	.string "might regret later on.\p"
@@ -4730,29 +4763,29 @@ WallyIdle_Text_132:
 	.string "{RIVAL} might have done that for\l"
 	.string "you, don't you think?$"
 
-WallyIdle_Text_133:
-# 2020 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_134:
+# 2032 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Ah, interesting... but the word “like”,\n"
 	.string "has many different meanings...$"
 
-WallyIdle_Text_134:
-# 2022 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_135:
+# 2034 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Don't worry, I'm only teasing. We can\n"
 	.string "leave love for a future session.$"
 
-WallyIdle_Text_135:
-# 2024 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_136:
+# 2036 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "What's certain is that both of you\n"
 	.string "share many things in common.$"
 
-WallyIdle_Text_136:
-# 2026 "data/maps/PetalburgBeachClinic/scripts.pory"
+WallyIdle_Text_137:
+# 2038 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "If nothing else, you may become\n"
 	.string "friends. Partners in healing. You could\l"
 	.string "give it a thought.$"
 
 WallysClinicPatientM_Text_0:
-# 2050 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2062 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "The war made many folks poor, and not\n"
 	.string "everyone can afford the new Devon\l"
 	.string "Center fees. Wally stepped up to helped\l"
@@ -4761,7 +4794,7 @@ WallysClinicPatientM_Text_0:
 	.string "free!$"
 
 WallysClinicPatientF_Text_0:
-# 2062 "data/maps/PetalburgBeachClinic/scripts.pory"
+# 2074 "data/maps/PetalburgBeachClinic/scripts.pory"
 	.string "Wally doesn't only treat Pokémon, but\n"
 	.string "also people.\p"
 	.string "But I wonder... who takes care of him\n"

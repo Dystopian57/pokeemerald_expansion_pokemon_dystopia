@@ -1426,33 +1426,45 @@ script WallyIdle {
 	lock
 	setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
     applymovement (1, moves(face_player))
-
+		createfieldmugshot (MUGSHOT_WALLY , EMOTE_NORMAL)
+		setspeaker ([SP_NAME_WALLY])
     if (var(VAR_WALLYBERRYQUEST) == 0) 
-
         {msgbox(format("Hello there - I'm Wally, head physician of this cli-..."))
         closemessage
         
         playse (SE_PIN)
         applymovement (1, moves(emote_exclamation_mark))
         waitmovement
-
+			createfieldmugshot (MUGSHOT_WALLY , EMOTE_CONFUSED)
+			setspeaker ([SP_NAME_WALLY])
             checkplayergender
             if(var(VAR_RESULT) == MALE){
             msgbox(format("Wait... you're {PLAYER}, aren't you? Brendan's son?"))
+			createfieldmugshot (MUGSHOT_WALLY , EMOTE_SAD)
+			setspeaker ([SP_NAME_WALLY])
             msgbox(format("I suppose you don't remember me... I was friends with your
             father, but you were very young the last time we met."))
             }
 
             if(var(VAR_RESULT) == FEMALE){
             msgbox(format("Wait... you're {PLAYER}, aren't you? May's daugther?"))
+			createfieldmugshot (MUGSHOT_WALLY , EMOTE_SAD)
+			setspeaker ([SP_NAME_WALLY])
             msgbox(format("I suppose you don't remember me... I was friends with your
             mother, but you were very young the last time we met."))
             }
 
-            msgbox(format("About your parents... I'm sorry about what happened.\pI always feel
-            I could have done more, if I kept on the trainer path..."))
+            createfieldmugshot (MUGSHOT_WALLY , EMOTE_NORMAL)
+            setspeaker ([SP_NAME_WALLY])
+            msgbox(format("About your parents... I'm sorry about what happened."))
 
-            msgbox(format("But that's not why you're here, aren't you? What can I do for you?"))
+			createfieldmugshot (MUGSHOT_WALLY , EMOTE_SAD)
+			setspeaker ([SP_NAME_WALLY])
+            msgbox(format("I always feel I could have done more, if I kept on the trainer path..."))
+
+            createfieldmugshot (MUGSHOT_WALLY , EMOTE_NORMAL)
+            setspeaker ([SP_NAME_WALLY])
+            msgbox(format("But I doubt you're here to listen to my mopings. What can I do for you?"))
             setvar (VAR_WALLYBERRYQUEST, 1)
             goto (wallyidlechoice)
 

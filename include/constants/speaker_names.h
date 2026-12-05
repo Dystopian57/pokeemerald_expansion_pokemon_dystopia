@@ -32,6 +32,7 @@ enum SpeakerNames {
     SP_NAME_DAD,
     SP_NAME_NORMAN,
     SP_NAME_PRIMEAPE,
+    SP_NAME_WALLY,
 
     SP_NAME_COUNT
 };

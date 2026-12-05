@@ -79,6 +79,18 @@ static const u16 sFieldMugshotPal_NormanMenacing[] = INCBIN_U16("graphics/field_
 static const u32 sFieldMugshotGfx_NormanTalk[] = INCBIN_U32("graphics/field_mugshots/norman/talk.4bpp.lz");
 static const u16 sFieldMugshotPal_NormanTalk[] = INCBIN_U16("graphics/field_mugshots/norman/talk.gbapal");
 
+//Wally
+static const u32 sFieldMugshotGfx_WallyNormal[] = INCBIN_U32("graphics/field_mugshots/wally/normal.4bpp.lz");
+static const u16 sFieldMugshotPal_WallyNormal[] = INCBIN_U16("graphics/field_mugshots/wally/normal.gbapal");
+static const u32 sFieldMugshotGfx_WallyHappy[] = INCBIN_U32("graphics/field_mugshots/wally/happy.4bpp.lz");
+static const u16 sFieldMugshotPal_WallyHappy[] = INCBIN_U16("graphics/field_mugshots/wally/happy.gbapal");
+static const u32 sFieldMugshotGfx_WallySad[] = INCBIN_U32("graphics/field_mugshots/wally/sad.4bpp.lz");
+static const u16 sFieldMugshotPal_WallySad[] = INCBIN_U16("graphics/field_mugshots/wally/sad.gbapal");
+static const u32 sFieldMugshotGfx_WallyConfused[] = INCBIN_U32("graphics/field_mugshots/wally/confused.4bpp.lz");
+static const u16 sFieldMugshotPal_WallyConfused[] = INCBIN_U16("graphics/field_mugshots/wally/confused.gbapal");
+static const u32 sFieldMugshotGfx_WallyPokeball[] = INCBIN_U32("graphics/field_mugshots/wally/pokeball.4bpp.lz");
+static const u16 sFieldMugshotPal_WallyPokeball[] = INCBIN_U16("graphics/field_mugshots/wally/pokeball.gbapal");
+
 struct MugshotGfx
 {
     const u32 *gfx;
@@ -314,6 +326,41 @@ static const struct MugshotGfx sFieldMugshots[MUGSHOT_COUNT][EMOTE_COUNT] =
             .gfx = sFieldMugshotGfx_NormanTalk,
             .pal = sFieldMugshotPal_NormanTalk,
         },
+    },
+
+
+    [MUGSHOT_WALLY] =
+    {
+        [EMOTE_NORMAL] =
+        {
+            .gfx = sFieldMugshotGfx_WallyNormal,
+            .pal = sFieldMugshotPal_WallyNormal,
+        },
+
+        [EMOTE_HAPPY] =
+        {
+            .gfx = sFieldMugshotGfx_WallyHappy,
+            .pal = sFieldMugshotPal_WallyHappy,
+        },
+
+         [EMOTE_SAD] =
+        {
+            .gfx = sFieldMugshotGfx_WallySad,
+            .pal = sFieldMugshotPal_WallySad,
+        },
+
+         [EMOTE_POKEBALL] =
+        {
+            .gfx = sFieldMugshotGfx_WallyPokeball,
+            .pal = sFieldMugshotPal_WallyPokeball,
+        },
+
+        [EMOTE_CONFUSED] =
+        {
+            .gfx = sFieldMugshotGfx_WallyConfused,
+            .pal = sFieldMugshotPal_WallyConfused,
+        },
+
     },
 
 };

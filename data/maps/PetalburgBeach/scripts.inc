@@ -66,3 +66,9 @@ MiningTest::
 	special StartMining
 	return
 
+
+HelpWindowTest::
+# 36 "data/maps/PetalburgBeach/scripts.pory"
+	helpwindow HELP_START_MENU
+	return
+

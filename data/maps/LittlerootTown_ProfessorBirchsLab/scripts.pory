@@ -1036,6 +1036,7 @@ script Littleroot_Idletalk_Aidee{
 
 		if (var(VAR_BALSAM_LORE) == 1){
 
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_NORMAL)
 			setvar (VAR_BALSAM_LORE, 2)
 			msgbox (format("Hey, {PLAYER}... couldn't help but overhear your chat with the
 			Professor before.\p"))
