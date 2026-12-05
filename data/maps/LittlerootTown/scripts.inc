@@ -3592,157 +3592,163 @@ LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 LittlerootTown_MapScripts::
 # 1822 "data/maps/LittlerootTown/scripts.pory"
 	map_script MAP_SCRIPT_ON_TRANSITION, NoRain
+# 1823 "data/maps/LittlerootTown/scripts.pory"
+	map_script MAP_SCRIPT_ON_LOAD, NoRain
+# 1824 "data/maps/LittlerootTown/scripts.pory"
+	map_script MAP_SCRIPT_ON_RESUME, NoRain
 	.byte 0
 
 
 NoRain::
-# 1827 "data/maps/LittlerootTown/scripts.pory"
+# 1829 "data/maps/LittlerootTown/scripts.pory"
+	setstepcallback STEP_CB_TIMED_RIPPLE
+# 1831 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 4
 	goto_if_gt NoRain_1
 	return
 
 NoRain_1:
-# 1828 "data/maps/LittlerootTown/scripts.pory"
+# 1832 "data/maps/LittlerootTown/scripts.pory"
 	setweather WEATHER_SHADE
 	return
 
 
 FatGuyExclMark::
-# 1835 "data/maps/LittlerootTown/scripts.pory"
+# 1840 "data/maps/LittlerootTown/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 1836 "data/maps/LittlerootTown/scripts.pory"
+# 1841 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset Donutquestaccepted, FatGuyExclMark_4
 FatGuyExclMark_3:
-# 1845 "data/maps/LittlerootTown/scripts.pory"
+# 1850 "data/maps/LittlerootTown/scripts.pory"
 	release
 FatGuyExclMark_1:
-# 1846 "data/maps/LittlerootTown/scripts.pory"
+# 1851 "data/maps/LittlerootTown/scripts.pory"
 endfatguyexlmarkscript:
-# 1847 "data/maps/LittlerootTown/scripts.pory"
+# 1852 "data/maps/LittlerootTown/scripts.pory"
 	release
 	return
 
 FatGuyExclMark_2:
-# 1838 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_PIN
-# 1839 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 3, FatGuyExclMark_Movement_0
-# 1840 "data/maps/LittlerootTown/scripts.pory"
-	waitse
-# 1841 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 3
-# 1842 "data/maps/LittlerootTown/scripts.pory"
-	setflag fatguyseesplayerleavelittl
 # 1843 "data/maps/LittlerootTown/scripts.pory"
+	playse SE_PIN
+# 1844 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 3, FatGuyExclMark_Movement_0
+# 1845 "data/maps/LittlerootTown/scripts.pory"
+	waitse
+# 1846 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 3
+# 1847 "data/maps/LittlerootTown/scripts.pory"
+	setflag fatguyseesplayerleavelittl
+# 1848 "data/maps/LittlerootTown/scripts.pory"
 	goto endfatguyexlmarkscript
 	goto FatGuyExclMark_1
 
 FatGuyExclMark_4:
-# 1836 "data/maps/LittlerootTown/scripts.pory"
+# 1841 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset fatguyseesplayerleavelittl, FatGuyExclMark_2
 	goto FatGuyExclMark_3
 
 
 RivalHouseSign::
-# 1851 "data/maps/LittlerootTown/scripts.pory"
+# 1856 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 1852 "data/maps/LittlerootTown/scripts.pory"
+# 1857 "data/maps/LittlerootTown/scripts.pory"
 	msgbox RivalHouseSign_Text_0
-# 1853 "data/maps/LittlerootTown/scripts.pory"
+# 1858 "data/maps/LittlerootTown/scripts.pory"
 	release
 	return
 
 
 Littleroot_Techguy_Talk::
-# 1857 "data/maps/LittlerootTown/scripts.pory"
+# 1862 "data/maps/LittlerootTown/scripts.pory"
 	lockall
-# 1858 "data/maps/LittlerootTown/scripts.pory"
+# 1863 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 3, Littleroot_Techguy_Talk_Movement_0
-# 1861 "data/maps/LittlerootTown/scripts.pory"
+# 1866 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_MAUSOLEUM_HEXGIRL, 3
 	goto_if_eq Littleroot_Techguy_Talk_2
 Littleroot_Techguy_Talk_1:
-# 1866 "data/maps/LittlerootTown/scripts.pory"
+# 1871 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 3
 	goto_if_eq Littleroot_Techguy_Talk_5
 Littleroot_Techguy_Talk_4:
-# 1874 "data/maps/LittlerootTown/scripts.pory"
+# 1879 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 5
 	goto_if_ge Littleroot_Techguy_Talk_9
 Littleroot_Techguy_Talk_7:
-# 1890 "data/maps/LittlerootTown/scripts.pory"
+# 1895 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 5
 	goto_if_ge Littleroot_Techguy_Talk_14
 Littleroot_Techguy_Talk_12:
-# 1934 "data/maps/LittlerootTown/scripts.pory"
+# 1939 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set donutquestcomplete, Littleroot_Techguy_Talk_21
-# 1938 "data/maps/LittlerootTown/scripts.pory"
+# 1943 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_13
 Littleroot_Techguy_Talk_20:
-# 1941 "data/maps/LittlerootTown/scripts.pory"
+# 1946 "data/maps/LittlerootTown/scripts.pory"
 endlitlfatguy:
-# 1942 "data/maps/LittlerootTown/scripts.pory"
+# 1947 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 Littleroot_Techguy_Talk_2:
-# 1862 "data/maps/LittlerootTown/scripts.pory"
+# 1867 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_0
-# 1863 "data/maps/LittlerootTown/scripts.pory"
+# 1868 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_1
 
 Littleroot_Techguy_Talk_5:
-# 1867 "data/maps/LittlerootTown/scripts.pory"
+# 1872 "data/maps/LittlerootTown/scripts.pory"
 	bufferleadmonspeciesname STR_VAR_1
-# 1869 "data/maps/LittlerootTown/scripts.pory"
+# 1874 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_1
-# 1871 "data/maps/LittlerootTown/scripts.pory"
+# 1876 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_4
 
 Littleroot_Techguy_Talk_8:
-# 1875 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Techguy_Talk_Text_2
 # 1880 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Techguy_Talk_Text_2
+# 1885 "data/maps/LittlerootTown/scripts.pory"
 	setflag Donutquestaccepted
 	checkitem ITEM_SHALOUR_SABLE
 # 0 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Littleroot_Techguy_Talk_18
 Littleroot_Techguy_Talk_17:
-# 1889 "data/maps/LittlerootTown/scripts.pory"
+# 1894 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_7
 
 Littleroot_Techguy_Talk_9:
-# 1874 "data/maps/LittlerootTown/scripts.pory"
+# 1879 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset Donutquestaccepted, Littleroot_Techguy_Talk_8
 	goto Littleroot_Techguy_Talk_7
 
 Littleroot_Techguy_Talk_13:
-# 1891 "data/maps/LittlerootTown/scripts.pory"
+# 1896 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset donutquestcomplete, Littleroot_Techguy_Talk_24
 	goto Littleroot_Techguy_Talk_12
 
 Littleroot_Techguy_Talk_14:
-# 1890 "data/maps/LittlerootTown/scripts.pory"
+# 1895 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set Donutquestaccepted, Littleroot_Techguy_Talk_13
 	goto Littleroot_Techguy_Talk_12
 
 Littleroot_Techguy_Talk_18:
-# 1883 "data/maps/LittlerootTown/scripts.pory"
+# 1888 "data/maps/LittlerootTown/scripts.pory"
 	playse SE_PIN
-# 1884 "data/maps/LittlerootTown/scripts.pory"
+# 1889 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 3, Littleroot_Techguy_Talk_Movement_1
-# 1885 "data/maps/LittlerootTown/scripts.pory"
+# 1890 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_3
-# 1886 "data/maps/LittlerootTown/scripts.pory"
+# 1891 "data/maps/LittlerootTown/scripts.pory"
 	goto playerhasdonutfromstart
 	goto Littleroot_Techguy_Talk_17
 
 Littleroot_Techguy_Talk_21:
-# 1935 "data/maps/LittlerootTown/scripts.pory"
+# 1940 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_12
 	goto Littleroot_Techguy_Talk_20
 
@@ -3751,786 +3757,786 @@ Littleroot_Techguy_Talk_24:
 # 0 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Littleroot_Techguy_Talk_26
-# 1904 "data/maps/LittlerootTown/scripts.pory"
-playerhasdonutfromstart:
-# 1905 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Techguy_Talk_Text_5
-# 1907 "data/maps/LittlerootTown/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, Littleroot_Techguy_Talk_Text_6, Littleroot_Techguy_Talk_Text_7
 # 1909 "data/maps/LittlerootTown/scripts.pory"
+playerhasdonutfromstart:
+# 1910 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Techguy_Talk_Text_5
+# 1912 "data/maps/LittlerootTown/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, Littleroot_Techguy_Talk_Text_6, Littleroot_Techguy_Talk_Text_7
+# 1914 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Littleroot_Techguy_Talk_30
 Littleroot_Techguy_Talk_29:
-# 1927 "data/maps/LittlerootTown/scripts.pory"
+# 1932 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Littleroot_Techguy_Talk_32
 	goto Littleroot_Techguy_Talk_12
 
 Littleroot_Techguy_Talk_26:
-# 1896 "data/maps/LittlerootTown/scripts.pory"
+# 1901 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_4
-# 1900 "data/maps/LittlerootTown/scripts.pory"
+# 1905 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_12
 
 Littleroot_Techguy_Talk_30:
-# 1910 "data/maps/LittlerootTown/scripts.pory"
-	removeitem ITEM_SHALOUR_SABLE, 1
-# 1911 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Techguy_Talk_Text_8
-# 1912 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_M_BITE
-# 1913 "data/maps/LittlerootTown/scripts.pory"
-	waitse
-# 1914 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_M_BITE
 # 1915 "data/maps/LittlerootTown/scripts.pory"
-	waitse
+	removeitem ITEM_SHALOUR_SABLE, 1
 # 1916 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_M_SCRATCH
+	msgbox Littleroot_Techguy_Talk_Text_8
 # 1917 "data/maps/LittlerootTown/scripts.pory"
-	waitse
+	playse SE_M_BITE
 # 1918 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Techguy_Talk_Text_9
+	waitse
+# 1919 "data/maps/LittlerootTown/scripts.pory"
+	playse SE_M_BITE
 # 1920 "data/maps/LittlerootTown/scripts.pory"
-	giveitem ITEM_PARK_BALL, 5
+	waitse
 # 1921 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Techguy_Talk_Text_10
+	playse SE_M_SCRATCH
+# 1922 "data/maps/LittlerootTown/scripts.pory"
+	waitse
 # 1923 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Techguy_Talk_Text_9
+# 1925 "data/maps/LittlerootTown/scripts.pory"
+	giveitem ITEM_PARK_BALL, 5
+# 1926 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Techguy_Talk_Text_10
+# 1928 "data/maps/LittlerootTown/scripts.pory"
 	setflag donutquestcomplete
-# 1924 "data/maps/LittlerootTown/scripts.pory"
+# 1929 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_29
 
 Littleroot_Techguy_Talk_32:
-# 1928 "data/maps/LittlerootTown/scripts.pory"
+# 1933 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Techguy_Talk_Text_11
-# 1929 "data/maps/LittlerootTown/scripts.pory"
+# 1934 "data/maps/LittlerootTown/scripts.pory"
 	goto endlitlfatguy
 	goto Littleroot_Techguy_Talk_12
 
 
 SamanthaDontgotoRivals::
-# 1947 "data/maps/LittlerootTown/scripts.pory"
+# 1952 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 1948 "data/maps/LittlerootTown/scripts.pory"
+# 1953 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset Samanthagotsnacks, SamanthaDontgotoRivals_2
-# 1971 "data/maps/LittlerootTown/scripts.pory"
+# 1976 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 1972 "data/maps/LittlerootTown/scripts.pory"
+# 1977 "data/maps/LittlerootTown/scripts.pory"
 	msgbox SamanthaDontgotoRivals_Text_3
 SamanthaDontgotoRivals_1:
-# 1974 "data/maps/LittlerootTown/scripts.pory"
+# 1979 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_1
-# 1975 "data/maps/LittlerootTown/scripts.pory"
+# 1980 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
-# 1976 "data/maps/LittlerootTown/scripts.pory"
+# 1981 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_3
-# 1977 "data/maps/LittlerootTown/scripts.pory"
+# 1982 "data/maps/LittlerootTown/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 1978 "data/maps/LittlerootTown/scripts.pory"
+# 1983 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 SamanthaDontgotoRivals_2:
-# 1950 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_0
-# 1951 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_PIN
-# 1952 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_SAMANTHA ]
-# 1953 "data/maps/LittlerootTown/scripts.pory"
-	msgbox SamanthaDontgotoRivals_Text_0
 # 1955 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
+	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_0
 # 1956 "data/maps/LittlerootTown/scripts.pory"
+	playse SE_PIN
+# 1957 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_SAMANTHA ]
+# 1958 "data/maps/LittlerootTown/scripts.pory"
+	msgbox SamanthaDontgotoRivals_Text_0
+# 1960 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 1961 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq SamanthaDontgotoRivals_6
 SamanthaDontgotoRivals_5:
-# 1962 "data/maps/LittlerootTown/scripts.pory"
+# 1967 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq SamanthaDontgotoRivals_8
 	goto SamanthaDontgotoRivals_1
 
 SamanthaDontgotoRivals_6:
-# 1957 "data/maps/LittlerootTown/scripts.pory"
+# 1962 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 1958 "data/maps/LittlerootTown/scripts.pory"
+# 1963 "data/maps/LittlerootTown/scripts.pory"
 	msgbox SamanthaDontgotoRivals_Text_1
-# 1959 "data/maps/LittlerootTown/scripts.pory"
+# 1964 "data/maps/LittlerootTown/scripts.pory"
 	closemessage
 	goto SamanthaDontgotoRivals_5
 
 SamanthaDontgotoRivals_8:
-# 1963 "data/maps/LittlerootTown/scripts.pory"
+# 1968 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 1964 "data/maps/LittlerootTown/scripts.pory"
+# 1969 "data/maps/LittlerootTown/scripts.pory"
 	msgbox SamanthaDontgotoRivals_Text_2
-# 1965 "data/maps/LittlerootTown/scripts.pory"
+# 1970 "data/maps/LittlerootTown/scripts.pory"
 	closemessage
 	goto SamanthaDontgotoRivals_1
 
 
 SamanthaDontgotoPlayers::
-# 1982 "data/maps/LittlerootTown/scripts.pory"
+# 1987 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 1983 "data/maps/LittlerootTown/scripts.pory"
+# 1988 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset Samanthagotsnacks, SamanthaDontgotoPlayers_2
-# 1998 "data/maps/LittlerootTown/scripts.pory"
+# 2003 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 1999 "data/maps/LittlerootTown/scripts.pory"
+# 2004 "data/maps/LittlerootTown/scripts.pory"
 	msgbox SamanthaDontgotoPlayers_Text_2
-# 2001 "data/maps/LittlerootTown/scripts.pory"
+# 2006 "data/maps/LittlerootTown/scripts.pory"
 	closemessage
 SamanthaDontgotoPlayers_1:
-# 2002 "data/maps/LittlerootTown/scripts.pory"
+# 2007 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_1
-# 2003 "data/maps/LittlerootTown/scripts.pory"
+# 2008 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
-# 2004 "data/maps/LittlerootTown/scripts.pory"
+# 2009 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_3
-# 2005 "data/maps/LittlerootTown/scripts.pory"
+# 2010 "data/maps/LittlerootTown/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 2006 "data/maps/LittlerootTown/scripts.pory"
+# 2011 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 SamanthaDontgotoPlayers_2:
-# 1985 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_0
-# 1986 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_PIN
-# 1987 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_SAMANTHA ]
-# 1988 "data/maps/LittlerootTown/scripts.pory"
-	msgbox SamanthaDontgotoPlayers_Text_0
 # 1990 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_SAMANTHA ]
+	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, SamanthaDontgotoRivals_Movement_0
 # 1991 "data/maps/LittlerootTown/scripts.pory"
-	msgbox SamanthaDontgotoPlayers_Text_1
+	playse SE_PIN
+# 1992 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_SAMANTHA ]
 # 1993 "data/maps/LittlerootTown/scripts.pory"
+	msgbox SamanthaDontgotoPlayers_Text_0
+# 1995 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_SAMANTHA ]
+# 1996 "data/maps/LittlerootTown/scripts.pory"
+	msgbox SamanthaDontgotoPlayers_Text_1
+# 1998 "data/maps/LittlerootTown/scripts.pory"
 	closemessage
 	goto SamanthaDontgotoPlayers_1
 
 
 Littleroot_Player_Mailbox::
-# 2011 "data/maps/LittlerootTown/scripts.pory"
+# 2016 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2012 "data/maps/LittlerootTown/scripts.pory"
+# 2017 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset FLAG_ITEM_LITTLEROOT_MAILBOX, Littleroot_Player_Mailbox_2
 Littleroot_Player_Mailbox_1:
-# 2022 "data/maps/LittlerootTown/scripts.pory"
+# 2027 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set sentdemomysterygift, Littleroot_Player_Mailbox_7
 Littleroot_Player_Mailbox_6:
-# 2031 "data/maps/LittlerootTown/scripts.pory"
+# 2036 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Player_Mailbox_Text_3
 Littleroot_Player_Mailbox_4:
-# 2033 "data/maps/LittlerootTown/scripts.pory"
+# 2038 "data/maps/LittlerootTown/scripts.pory"
 endmailboxscript:
-# 2034 "data/maps/LittlerootTown/scripts.pory"
+# 2039 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 Littleroot_Player_Mailbox_2:
-# 2013 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Player_Mailbox_Text_0
-# 2016 "data/maps/LittlerootTown/scripts.pory"
-	playse MUS_OBTAIN_ITEM
-# 2017 "data/maps/LittlerootTown/scripts.pory"
-	giveitem ITEM_BOTTLE_CAP
 # 2018 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Player_Mailbox_Text_0
+# 2021 "data/maps/LittlerootTown/scripts.pory"
+	playse MUS_OBTAIN_ITEM
+# 2022 "data/maps/LittlerootTown/scripts.pory"
+	giveitem ITEM_BOTTLE_CAP
+# 2023 "data/maps/LittlerootTown/scripts.pory"
 	setflag FLAG_ITEM_LITTLEROOT_MAILBOX
-# 2019 "data/maps/LittlerootTown/scripts.pory"
+# 2024 "data/maps/LittlerootTown/scripts.pory"
 	goto endmailboxscript
 	goto Littleroot_Player_Mailbox_1
 
 Littleroot_Player_Mailbox_5:
-# 2023 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Player_Mailbox_Text_1
-# 2025 "data/maps/LittlerootTown/scripts.pory"
-	playfanfare MUS_OBTAIN_SYMBOL
-# 2026 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Player_Mailbox_Text_2
-# 2027 "data/maps/LittlerootTown/scripts.pory"
-	givemon SPECIES_SNOVER, 10, ITEM_EXP_CHARM, ITEM_CHERISH_BALL, NATURE_QUIRKY, 1, MALE, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, MOVE_ICE_SHARD, MOVE_SPLASH, MOVE_MOONLIGHT, MOVE_SPARK
 # 2028 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Player_Mailbox_Text_1
+# 2030 "data/maps/LittlerootTown/scripts.pory"
+	playfanfare MUS_OBTAIN_SYMBOL
+# 2031 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Player_Mailbox_Text_2
+# 2032 "data/maps/LittlerootTown/scripts.pory"
+	givemon SPECIES_SNOVER, 10, ITEM_EXP_CHARM, ITEM_CHERISH_BALL, NATURE_QUIRKY, 1, MALE, 0, 0, 0, 0, 0, 0, 31, 31, 31, 31, 31, 31, MOVE_ICE_SHARD, MOVE_SPLASH, MOVE_MOONLIGHT, MOVE_SPARK
+# 2033 "data/maps/LittlerootTown/scripts.pory"
 	setflag receiveddemomysterygift
 	goto Littleroot_Player_Mailbox_4
 
 Littleroot_Player_Mailbox_7:
-# 2022 "data/maps/LittlerootTown/scripts.pory"
+# 2027 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset receiveddemomysterygift, Littleroot_Player_Mailbox_5
 	goto Littleroot_Player_Mailbox_6
 
 
 Littleroot_Rival_Mailbox::
-# 2038 "data/maps/LittlerootTown/scripts.pory"
+# 2043 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2039 "data/maps/LittlerootTown/scripts.pory"
+# 2044 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Player_Mailbox_Text_3
-# 2040 "data/maps/LittlerootTown/scripts.pory"
+# 2045 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_PlayerHouseSign::
-# 2044 "data/maps/LittlerootTown/scripts.pory"
+# 2049 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2045 "data/maps/LittlerootTown/scripts.pory"
+# 2050 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_PlayerHouseSign_Text_0
-# 2046 "data/maps/LittlerootTown/scripts.pory"
+# 2051 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_RivalHouseSign::
-# 2051 "data/maps/LittlerootTown/scripts.pory"
+# 2056 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2052 "data/maps/LittlerootTown/scripts.pory"
+# 2057 "data/maps/LittlerootTown/scripts.pory"
 	msgbox RivalHouseSign_Text_0
-# 2053 "data/maps/LittlerootTown/scripts.pory"
+# 2058 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_LabSign::
-# 2057 "data/maps/LittlerootTown/scripts.pory"
+# 2062 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2058 "data/maps/LittlerootTown/scripts.pory"
+# 2063 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_LabSign_Text_0
-# 2059 "data/maps/LittlerootTown/scripts.pory"
+# 2064 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_CemeterySign::
-# 2063 "data/maps/LittlerootTown/scripts.pory"
+# 2068 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2064 "data/maps/LittlerootTown/scripts.pory"
+# 2069 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_CemeterySign_Text_0
-# 2065 "data/maps/LittlerootTown/scripts.pory"
+# 2070 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_Boxpillar::
-# 2069 "data/maps/LittlerootTown/scripts.pory"
+# 2074 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2070 "data/maps/LittlerootTown/scripts.pory"
+# 2075 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Boxpillar_Text_0
-# 2071 "data/maps/LittlerootTown/scripts.pory"
+# 2076 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_Bycicle::
-# 2075 "data/maps/LittlerootTown/scripts.pory"
+# 2080 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2076 "data/maps/LittlerootTown/scripts.pory"
+# 2081 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Bycicle_Text_0
-# 2077 "data/maps/LittlerootTown/scripts.pory"
+# 2082 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Littleroot_Car::
-# 2081 "data/maps/LittlerootTown/scripts.pory"
+# 2086 "data/maps/LittlerootTown/scripts.pory"
 	lock
 	checkitem ITEM_SCIZORITE
 # 0 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Littleroot_Car_2
-# 2089 "data/maps/LittlerootTown/scripts.pory"
+# 2094 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Car_Text_1
 Littleroot_Car_1:
-# 2093 "data/maps/LittlerootTown/scripts.pory"
+# 2098 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 Littleroot_Car_2:
-# 2084 "data/maps/LittlerootTown/scripts.pory"
+# 2089 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Car_Text_0
 	goto Littleroot_Car_1
 
 
 Littleroot_Fence::
-# 2097 "data/maps/LittlerootTown/scripts.pory"
+# 2102 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2098 "data/maps/LittlerootTown/scripts.pory"
+# 2103 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Fence_Text_0
-# 2099 "data/maps/LittlerootTown/scripts.pory"
+# 2104 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Sandbag::
-# 2103 "data/maps/LittlerootTown/scripts.pory"
+# 2108 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2104 "data/maps/LittlerootTown/scripts.pory"
+# 2109 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Sandbag_Text_0
-# 2105 "data/maps/LittlerootTown/scripts.pory"
+# 2110 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 RustyFence::
-# 2109 "data/maps/LittlerootTown/scripts.pory"
+# 2114 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2110 "data/maps/LittlerootTown/scripts.pory"
+# 2115 "data/maps/LittlerootTown/scripts.pory"
 	msgbox RustyFence_Text_0
-# 2111 "data/maps/LittlerootTown/scripts.pory"
+# 2116 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 GoodFence::
-# 2115 "data/maps/LittlerootTown/scripts.pory"
+# 2120 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2116 "data/maps/LittlerootTown/scripts.pory"
+# 2121 "data/maps/LittlerootTown/scripts.pory"
 	msgbox GoodFence_Text_0
-# 2117 "data/maps/LittlerootTown/scripts.pory"
+# 2122 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 DevonTruck::
-# 2121 "data/maps/LittlerootTown/scripts.pory"
+# 2126 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2122 "data/maps/LittlerootTown/scripts.pory"
+# 2127 "data/maps/LittlerootTown/scripts.pory"
 	msgbox DevonTruck_Text_0
-# 2123 "data/maps/LittlerootTown/scripts.pory"
+# 2128 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Streetlight::
-# 2127 "data/maps/LittlerootTown/scripts.pory"
+# 2132 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2128 "data/maps/LittlerootTown/scripts.pory"
+# 2133 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Streetlight_Text_0
-# 2129 "data/maps/LittlerootTown/scripts.pory"
+# 2134 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 CratePile::
-# 2133 "data/maps/LittlerootTown/scripts.pory"
+# 2138 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2134 "data/maps/LittlerootTown/scripts.pory"
+# 2139 "data/maps/LittlerootTown/scripts.pory"
 	msgbox CratePile_Text_0
-# 2135 "data/maps/LittlerootTown/scripts.pory"
+# 2140 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 TreeStump::
-# 2139 "data/maps/LittlerootTown/scripts.pory"
+# 2144 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2140 "data/maps/LittlerootTown/scripts.pory"
+# 2145 "data/maps/LittlerootTown/scripts.pory"
 	msgbox TreeStump_Text_0
-# 2141 "data/maps/LittlerootTown/scripts.pory"
+# 2146 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 TrafficCone::
-# 2145 "data/maps/LittlerootTown/scripts.pory"
+# 2150 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2146 "data/maps/LittlerootTown/scripts.pory"
+# 2151 "data/maps/LittlerootTown/scripts.pory"
 	msgbox TrafficCone_Text_0
-# 2147 "data/maps/LittlerootTown/scripts.pory"
+# 2152 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Bones::
-# 2151 "data/maps/LittlerootTown/scripts.pory"
+# 2156 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2152 "data/maps/LittlerootTown/scripts.pory"
+# 2157 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Bones_Text_0
-# 2153 "data/maps/LittlerootTown/scripts.pory"
+# 2158 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 Foodtray::
-# 2157 "data/maps/LittlerootTown/scripts.pory"
+# 2162 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2158 "data/maps/LittlerootTown/scripts.pory"
+# 2163 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Foodtray_Text_0
-# 2159 "data/maps/LittlerootTown/scripts.pory"
+# 2164 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 TrafficBarrier::
-# 2163 "data/maps/LittlerootTown/scripts.pory"
+# 2168 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2164 "data/maps/LittlerootTown/scripts.pory"
+# 2169 "data/maps/LittlerootTown/scripts.pory"
 	msgbox TrafficBarrier_Text_0
-# 2165 "data/maps/LittlerootTown/scripts.pory"
+# 2170 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LabBasementVentShaft::
-# 2169 "data/maps/LittlerootTown/scripts.pory"
+# 2174 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2170 "data/maps/LittlerootTown/scripts.pory"
-	goto_if_unset Unsafeningtutodone, LabBasementVentShaft_2
 # 2175 "data/maps/LittlerootTown/scripts.pory"
+	goto_if_unset Unsafeningtutodone, LabBasementVentShaft_2
+# 2180 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LabBasementVentShaft_Text_1
 LabBasementVentShaft_1:
-# 2177 "data/maps/LittlerootTown/scripts.pory"
+# 2182 "data/maps/LittlerootTown/scripts.pory"
 	release
 	return
 
 LabBasementVentShaft_2:
-# 2172 "data/maps/LittlerootTown/scripts.pory"
+# 2177 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LabBasementVentShaft_Text_0
 	goto LabBasementVentShaft_1
 
 
 Littleroot_TownSign::
-# 2181 "data/maps/LittlerootTown/scripts.pory"
+# 2186 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2182 "data/maps/LittlerootTown/scripts.pory"
+# 2187 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_TownSign_Text_0
-# 2184 "data/maps/LittlerootTown/scripts.pory"
+# 2189 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LittlerootTown_Trigger_Blocknopokes::
-# 2188 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2189 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_Blocknopokes_Text_0
-# 2190 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2191 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
-# 2192 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
 # 2193 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 2194 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_Trigger_Blocknopokes_Text_0
+# 2195 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2196 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
+# 2197 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2198 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LittlerootTown_Trigger_Blockgorival::
-# 2197 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2198 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_Blockgorival_Text_0
-# 2199 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2200 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
-# 2201 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
 # 2202 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 2203 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_Trigger_Blockgorival_Text_0
+# 2204 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2205 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
+# 2206 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2207 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LittlerootTown_Trigger_Blocknopokesnocemetery::
-# 2206 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2207 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_Blocknopokes_Text_0
-# 2208 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2209 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, LittlerootTown_Trigger_Blocknopokesnocemetery_Movement_0
-# 2210 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
 # 2211 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 2212 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_Trigger_Blocknopokes_Text_0
+# 2213 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2214 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, LittlerootTown_Trigger_Blocknopokesnocemetery_Movement_0
+# 2215 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2216 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LittlerootTown_Trigger_Blockgorivalnocemetery::
-# 2215 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2216 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_Blockgorival_Text_0
-# 2217 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2218 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, LittlerootTown_Trigger_Blocknopokesnocemetery_Movement_0
-# 2219 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
 # 2220 "data/maps/LittlerootTown/scripts.pory"
+	lock
+# 2221 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_Trigger_Blockgorival_Text_0
+# 2222 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2223 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, LittlerootTown_Trigger_Blocknopokesnocemetery_Movement_0
+# 2224 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2225 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 
 LittlerootTown_Trigger_NoEnterRival1::
-# 2224 "data/maps/LittlerootTown/scripts.pory"
+# 2229 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2225 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_0
-# 2226 "data/maps/LittlerootTown/scripts.pory"
-	playbgm MUS_HELP, TRUE
 # 2230 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_RIVAL ]
+	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_0
 # 2231 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_1
-# 2233 "data/maps/LittlerootTown/scripts.pory"
-	call RivalShake
-# 2234 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_BANG
-# 2238 "data/maps/LittlerootTown/scripts.pory"
+	playbgm MUS_HELP, TRUE
+# 2235 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_RIVAL ]
+# 2236 "data/maps/LittlerootTown/scripts.pory"
+	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_1
+# 2238 "data/maps/LittlerootTown/scripts.pory"
+	call RivalShake
 # 2239 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_2
-# 2241 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ NULL ]
-# 2242 "data/maps/LittlerootTown/scripts.pory"
-	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_3
+	playse SE_BANG
 # 2243 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
+	setspeaker [ SP_NAME_RIVAL ]
 # 2244 "data/maps/LittlerootTown/scripts.pory"
-	waitmessage
-# 2245 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
+	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_2
 # 2246 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
+	setspeaker [ NULL ]
 # 2247 "data/maps/LittlerootTown/scripts.pory"
-	release
+	msgbox LittlerootTown_Trigger_NoEnterRival1_Text_3
 # 2248 "data/maps/LittlerootTown/scripts.pory"
-	fadeoutbgm 1
+	closemessage
 # 2249 "data/maps/LittlerootTown/scripts.pory"
-	fadeinbgm 1
+	waitmessage
 # 2250 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, SamanthaDontgotoRivals_Movement_2
+# 2251 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2252 "data/maps/LittlerootTown/scripts.pory"
+	release
+# 2253 "data/maps/LittlerootTown/scripts.pory"
+	fadeoutbgm 1
+# 2254 "data/maps/LittlerootTown/scripts.pory"
+	fadeinbgm 1
+# 2255 "data/maps/LittlerootTown/scripts.pory"
 	playbgm MUS_LITTLEROOT_TEST, TRUE
 	return
 
 
 RivalShake::
-# 2255 "data/maps/LittlerootTown/scripts.pory"
+# 2260 "data/maps/LittlerootTown/scripts.pory"
 	setvar VAR_0x8004, 2
-# 2256 "data/maps/LittlerootTown/scripts.pory"
+# 2261 "data/maps/LittlerootTown/scripts.pory"
 	setvar VAR_0x8005, 6
-# 2257 "data/maps/LittlerootTown/scripts.pory"
+# 2262 "data/maps/LittlerootTown/scripts.pory"
 	setvar VAR_0x8006, 4
-# 2258 "data/maps/LittlerootTown/scripts.pory"
+# 2263 "data/maps/LittlerootTown/scripts.pory"
 	setvar VAR_0x8007, 4
-# 2259 "data/maps/LittlerootTown/scripts.pory"
+# 2264 "data/maps/LittlerootTown/scripts.pory"
 	special ShakeCamera
 	return
 
 
 Littleroot_Idletalk_Oldman::
-# 2266 "data/maps/LittlerootTown/scripts.pory"
+# 2271 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_MAUSOLEUM_HEXGIRL, 3
 	goto_if_eq Littleroot_Idletalk_Oldman_1
-# 2310 "data/maps/LittlerootTown/scripts.pory"
+# 2315 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2311 "data/maps/LittlerootTown/scripts.pory"
+# 2316 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 1, Littleroot_Techguy_Talk_Movement_0
-# 2312 "data/maps/LittlerootTown/scripts.pory"
+# 2317 "data/maps/LittlerootTown/scripts.pory"
 	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2313 "data/maps/LittlerootTown/scripts.pory"
+# 2318 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
-# 2314 "data/maps/LittlerootTown/scripts.pory"
+# 2319 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 0
 	goto_if_eq Littleroot_Idletalk_Oldman_9
 Littleroot_Idletalk_Oldman_7:
-# 2319 "data/maps/LittlerootTown/scripts.pory"
+# 2324 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 0
 	goto_if_eq Littleroot_Idletalk_Oldman_19
 Littleroot_Idletalk_Oldman_17:
-# 2322 "data/maps/LittlerootTown/scripts.pory"
+# 2327 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 3
 	goto_if_eq Littleroot_Idletalk_Oldman_27
 Littleroot_Idletalk_Oldman_25:
-# 2326 "data/maps/LittlerootTown/scripts.pory"
+# 2331 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 3
 	goto_if_eq Littleroot_Idletalk_Oldman_32
 Littleroot_Idletalk_Oldman_30:
-# 2339 "data/maps/LittlerootTown/scripts.pory"
+# 2344 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 5
 	goto_if_eq Littleroot_Idletalk_Oldman_37
 Littleroot_Idletalk_Oldman_35:
-# 2348 "data/maps/LittlerootTown/scripts.pory"
+# 2353 "data/maps/LittlerootTown/scripts.pory"
 endfirstgreeting:
-# 2350 "data/maps/LittlerootTown/scripts.pory"
+# 2355 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 5
 	goto_if_eq Littleroot_Idletalk_Oldman_45
 Littleroot_Idletalk_Oldman_43:
-# 2355 "data/maps/LittlerootTown/scripts.pory"
+# 2360 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 6
 	goto_if_eq Littleroot_Idletalk_Oldman_54
 Littleroot_Idletalk_Oldman_53:
-# 2361 "data/maps/LittlerootTown/scripts.pory"
+# 2366 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_LITTLEROOT_PHASE, 7
 	goto_if_eq Littleroot_Idletalk_Oldman_57
 Littleroot_Idletalk_Oldman_56:
-# 2472 "data/maps/LittlerootTown/scripts.pory"
-endofbirchscript:
-# 2473 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2474 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
-# 2475 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_7
-# 2476 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 1
 # 2477 "data/maps/LittlerootTown/scripts.pory"
+endofbirchscript:
+# 2478 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2479 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
+# 2480 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_7
+# 2481 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 1
+# 2482 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 Littleroot_Idletalk_Oldman_1:
-# 2267 "data/maps/LittlerootTown/scripts.pory"
+# 2272 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2268 "data/maps/LittlerootTown/scripts.pory"
+# 2273 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 1, Littleroot_Techguy_Talk_Movement_0
-# 2269 "data/maps/LittlerootTown/scripts.pory"
+# 2274 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset SamanthaBirchInteraction, Littleroot_Idletalk_Oldman_5
 Littleroot_Idletalk_Oldman_4:
-# 2298 "data/maps/LittlerootTown/scripts.pory"
+# 2303 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set SamanthaBirchInteraction, Littleroot_Idletalk_Oldman_12
 	return
 
 Littleroot_Idletalk_Oldman_5:
-# 2270 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2271 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2272 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_0
-# 2273 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Littleroot_Techguy_Talk_Movement_0
-# 2274 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
 # 2275 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_SAMANTHA ]
-# 2276 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_1
-# 2277 "data/maps/LittlerootTown/scripts.pory"
-	setflag SamanthaBirchInteraction
-# 2278 "data/maps/LittlerootTown/scripts.pory"
 	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2279 "data/maps/LittlerootTown/scripts.pory"
+# 2276 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
+# 2277 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_0
+# 2278 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Littleroot_Techguy_Talk_Movement_0
+# 2279 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
 # 2280 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
+	setspeaker [ SP_NAME_SAMANTHA ]
 # 2281 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_1
+# 2282 "data/maps/LittlerootTown/scripts.pory"
+	setflag SamanthaBirchInteraction
+# 2283 "data/maps/LittlerootTown/scripts.pory"
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+# 2284 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2285 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 2286 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq Littleroot_Idletalk_Oldman_15
 Littleroot_Idletalk_Oldman_14:
-# 2288 "data/maps/LittlerootTown/scripts.pory"
+# 2293 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq Littleroot_Idletalk_Oldman_23
 Littleroot_Idletalk_Oldman_22:
-# 2294 "data/maps/LittlerootTown/scripts.pory"
+# 2299 "data/maps/LittlerootTown/scripts.pory"
 	goto endofbirchscript
 	goto Littleroot_Idletalk_Oldman_4
 
 Littleroot_Idletalk_Oldman_8:
-# 2315 "data/maps/LittlerootTown/scripts.pory"
+# 2320 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_8
-# 2317 "data/maps/LittlerootTown/scripts.pory"
+# 2322 "data/maps/LittlerootTown/scripts.pory"
 	setflag Birchafter1stgreeting
-# 2318 "data/maps/LittlerootTown/scripts.pory"
+# 2323 "data/maps/LittlerootTown/scripts.pory"
 	goto endfirstgreeting
 	goto Littleroot_Idletalk_Oldman_7
 
 Littleroot_Idletalk_Oldman_9:
-# 2314 "data/maps/LittlerootTown/scripts.pory"
+# 2319 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset Birchafter1stgreeting, Littleroot_Idletalk_Oldman_8
 	goto Littleroot_Idletalk_Oldman_7
 
 Littleroot_Idletalk_Oldman_12:
-# 2299 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2300 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2301 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_6
-# 2302 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2303 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
 # 2304 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_7
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
 # 2305 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2306 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_6
+# 2307 "data/maps/LittlerootTown/scripts.pory"
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+# 2308 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2309 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_7
+# 2310 "data/maps/LittlerootTown/scripts.pory"
 	goto endofbirchscript
 	return
 
 Littleroot_Idletalk_Oldman_15:
-# 2282 "data/maps/LittlerootTown/scripts.pory"
+# 2287 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_2
-# 2283 "data/maps/LittlerootTown/scripts.pory"
+# 2288 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 2284 "data/maps/LittlerootTown/scripts.pory"
+# 2289 "data/maps/LittlerootTown/scripts.pory"
 	removefieldmugshot
-# 2285 "data/maps/LittlerootTown/scripts.pory"
+# 2290 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_3
 	goto Littleroot_Idletalk_Oldman_14
 
 Littleroot_Idletalk_Oldman_18:
-# 2320 "data/maps/LittlerootTown/scripts.pory"
+# 2325 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_9
 	goto Littleroot_Idletalk_Oldman_17
 
 Littleroot_Idletalk_Oldman_19:
-# 2319 "data/maps/LittlerootTown/scripts.pory"
+# 2324 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set Birchafter1stgreeting, Littleroot_Idletalk_Oldman_18
 	goto Littleroot_Idletalk_Oldman_17
 
 Littleroot_Idletalk_Oldman_23:
-# 2289 "data/maps/LittlerootTown/scripts.pory"
+# 2294 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_4
-# 2290 "data/maps/LittlerootTown/scripts.pory"
+# 2295 "data/maps/LittlerootTown/scripts.pory"
 	removefieldmugshot
-# 2291 "data/maps/LittlerootTown/scripts.pory"
+# 2296 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 2292 "data/maps/LittlerootTown/scripts.pory"
+# 2297 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_5
 	goto Littleroot_Idletalk_Oldman_22
 
 Littleroot_Idletalk_Oldman_26:
-# 2323 "data/maps/LittlerootTown/scripts.pory"
+# 2328 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_10
-# 2324 "data/maps/LittlerootTown/scripts.pory"
+# 2329 "data/maps/LittlerootTown/scripts.pory"
 	goto birchaskscheckonrival
 	goto Littleroot_Idletalk_Oldman_25
 
 Littleroot_Idletalk_Oldman_27:
-# 2322 "data/maps/LittlerootTown/scripts.pory"
+# 2327 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset checkonrival, Littleroot_Idletalk_Oldman_26
 	goto Littleroot_Idletalk_Oldman_25
 
 Littleroot_Idletalk_Oldman_31:
-# 2327 "data/maps/LittlerootTown/scripts.pory"
+# 2332 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_11
-# 2330 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
-# 2331 "data/maps/LittlerootTown/scripts.pory"
-	compare VAR_RESULT, MALE
-	goto_if_eq Littleroot_Idletalk_Oldman_41
-Littleroot_Idletalk_Oldman_40:
 # 2335 "data/maps/LittlerootTown/scripts.pory"
 	checkplayergender
 # 2336 "data/maps/LittlerootTown/scripts.pory"
+	compare VAR_RESULT, MALE
+	goto_if_eq Littleroot_Idletalk_Oldman_41
+Littleroot_Idletalk_Oldman_40:
+# 2340 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 2341 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq Littleroot_Idletalk_Oldman_51
 	goto Littleroot_Idletalk_Oldman_30
 
 Littleroot_Idletalk_Oldman_32:
-# 2326 "data/maps/LittlerootTown/scripts.pory"
+# 2331 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set checkonrival, Littleroot_Idletalk_Oldman_31
 	goto Littleroot_Idletalk_Oldman_30
 
 Littleroot_Idletalk_Oldman_36:
-# 2341 "data/maps/LittlerootTown/scripts.pory"
+# 2346 "data/maps/LittlerootTown/scripts.pory"
 	checkplayergender
-# 2342 "data/maps/LittlerootTown/scripts.pory"
+# 2347 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq Littleroot_Idletalk_Oldman_48
-# 2346 "data/maps/LittlerootTown/scripts.pory"
+# 2351 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_15
 	goto Littleroot_Idletalk_Oldman_35
 
@@ -4542,12 +4548,12 @@ Littleroot_Idletalk_Oldman_37:
 	goto Littleroot_Idletalk_Oldman_35
 
 Littleroot_Idletalk_Oldman_41:
-# 2332 "data/maps/LittlerootTown/scripts.pory"
+# 2337 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_12
 	goto Littleroot_Idletalk_Oldman_40
 
 Littleroot_Idletalk_Oldman_44:
-# 2351 "data/maps/LittlerootTown/scripts.pory"
+# 2356 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_16
 	goto Littleroot_Idletalk_Oldman_43
 
@@ -4559,162 +4565,162 @@ Littleroot_Idletalk_Oldman_45:
 	goto Littleroot_Idletalk_Oldman_43
 
 Littleroot_Idletalk_Oldman_48:
-# 2343 "data/maps/LittlerootTown/scripts.pory"
+# 2348 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_14
 	goto Littleroot_Idletalk_Oldman_35
 
 Littleroot_Idletalk_Oldman_51:
-# 2337 "data/maps/LittlerootTown/scripts.pory"
+# 2342 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_13
 	goto Littleroot_Idletalk_Oldman_30
 
 Littleroot_Idletalk_Oldman_54:
-# 2356 "data/maps/LittlerootTown/scripts.pory"
+# 2361 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_17
 	goto Littleroot_Idletalk_Oldman_53
 
 Littleroot_Idletalk_Oldman_57:
-# 2363 "data/maps/LittlerootTown/scripts.pory"
+# 2368 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset birchbackstoryspeech, Littleroot_Idletalk_Oldman_59
-# 2468 "data/maps/LittlerootTown/scripts.pory"
+# 2473 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_34
 	goto Littleroot_Idletalk_Oldman_56
 
 Littleroot_Idletalk_Oldman_59:
-# 2364 "data/maps/LittlerootTown/scripts.pory"
+# 2369 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_18
-# 2368 "data/maps/LittlerootTown/scripts.pory"
+# 2373 "data/maps/LittlerootTown/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Littleroot_Idletalk_Oldman_Text_19, Littleroot_Idletalk_Oldman_Text_20
-# 2370 "data/maps/LittlerootTown/scripts.pory"
+# 2375 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Littleroot_Idletalk_Oldman_63
 Littleroot_Idletalk_Oldman_62:
-# 2461 "data/maps/LittlerootTown/scripts.pory"
+# 2466 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Littleroot_Idletalk_Oldman_66
 Littleroot_Idletalk_Oldman_65:
-# 2462 "data/maps/LittlerootTown/scripts.pory"
+# 2467 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_33
-# 2463 "data/maps/LittlerootTown/scripts.pory"
+# 2468 "data/maps/LittlerootTown/scripts.pory"
 	goto endofbirchscript
 	goto Littleroot_Idletalk_Oldman_56
 
 Littleroot_Idletalk_Oldman_63:
-# 2371 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_21
 # 2376 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_0
-# 2377 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2378 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_22
-# 2380 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Techguy_Talk_Movement_0
+	msgbox Littleroot_Idletalk_Oldman_Text_21
 # 2381 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_0
 # 2382 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_23
-# 2384 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
+	setspeaker [ SP_NAME_BIRCH ]
+# 2383 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_22
 # 2385 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
+	applymovement 1, Littleroot_Techguy_Talk_Movement_0
 # 2386 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_LEDGE
-# 2388 "data/maps/LittlerootTown/scripts.pory"
-	goto_if_set moveplayerforbirchpoochyenaspawn, Littleroot_Idletalk_Oldman_69
+	setspeaker [ SP_NAME_BIRCH ]
+# 2387 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_23
+# 2389 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2390 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
 # 2391 "data/maps/LittlerootTown/scripts.pory"
+	playse SE_LEDGE
+# 2393 "data/maps/LittlerootTown/scripts.pory"
+	goto_if_set moveplayerforbirchpoochyenaspawn, Littleroot_Idletalk_Oldman_69
+# 2396 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 1, Littleroot_Idletalk_Oldman_Movement_2
 Littleroot_Idletalk_Oldman_68:
-# 2393 "data/maps/LittlerootTown/scripts.pory"
-	waitse
-# 2394 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2395 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2396 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_24
-# 2397 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_3
 # 2398 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	waitse
 # 2399 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_25
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
 # 2400 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
-# 2401 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
+# 2401 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_24
 # 2402 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_3
+# 2403 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2404 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_25
+# 2405 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 2406 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2407 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq Littleroot_Idletalk_Oldman_73
 Littleroot_Idletalk_Oldman_72:
-# 2405 "data/maps/LittlerootTown/scripts.pory"
+# 2410 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq Littleroot_Idletalk_Oldman_76
 Littleroot_Idletalk_Oldman_75:
-# 2408 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2409 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_28
 # 2413 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
 # 2414 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_29
-# 2415 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2416 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
-# 2417 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
+	msgbox Littleroot_Idletalk_Oldman_Text_28
 # 2418 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 1
+	setspeaker [ SP_NAME_BIRCH ]
+# 2419 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_29
+# 2420 "data/maps/LittlerootTown/scripts.pory"
+	closemessage
+# 2421 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
 # 2422 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
+# 2423 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 1
+# 2427 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_set moveplayerforbirchpoochyenaspawn, Littleroot_Idletalk_Oldman_79
-# 2426 "data/maps/LittlerootTown/scripts.pory"
+# 2431 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_0
 Littleroot_Idletalk_Oldman_78:
-# 2427 "data/maps/LittlerootTown/scripts.pory"
-	clearflag birchpoochyena
-# 2428 "data/maps/LittlerootTown/scripts.pory"
-	addobject 5
-# 2429 "data/maps/LittlerootTown/scripts.pory"
-	playse SE_BALL_OPEN
-# 2430 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 5, Littleroot_Idletalk_Oldman_Movement_6
-# 2431 "data/maps/LittlerootTown/scripts.pory"
-	waitse
 # 2432 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker NULL
+	clearflag birchpoochyena
 # 2433 "data/maps/LittlerootTown/scripts.pory"
-	playmoncry SPECIES_POOCHYENA, CRY_MODE_NORMAL
+	addobject 5
 # 2434 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_30
+	playse SE_BALL_OPEN
 # 2435 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+	applymovement 5, Littleroot_Idletalk_Oldman_Movement_6
 # 2436 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	waitse
 # 2437 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_31
-# 2441 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_7
-# 2442 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 5, Littleroot_Idletalk_Oldman_Movement_7
-# 2443 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_8
-# 2445 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2446 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_32
-# 2453 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
-# 2454 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker NULL
-# 2455 "data/maps/LittlerootTown/scripts.pory"
+# 2438 "data/maps/LittlerootTown/scripts.pory"
 	playmoncry SPECIES_POOCHYENA, CRY_MODE_NORMAL
-# 2456 "data/maps/LittlerootTown/scripts.pory"
+# 2439 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_30
-# 2457 "data/maps/LittlerootTown/scripts.pory"
-	setflag birchbackstoryspeech
+# 2440 "data/maps/LittlerootTown/scripts.pory"
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+# 2441 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2442 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_31
+# 2446 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_7
+# 2447 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 5, Littleroot_Idletalk_Oldman_Movement_7
+# 2448 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_8
+# 2450 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2451 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_32
 # 2458 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
+# 2459 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker NULL
+# 2460 "data/maps/LittlerootTown/scripts.pory"
+	playmoncry SPECIES_POOCHYENA, CRY_MODE_NORMAL
+# 2461 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_30
+# 2462 "data/maps/LittlerootTown/scripts.pory"
+	setflag birchbackstoryspeech
+# 2463 "data/maps/LittlerootTown/scripts.pory"
 	goto endofbirchscript
 	goto Littleroot_Idletalk_Oldman_62
 
@@ -4722,454 +4728,454 @@ Littleroot_Idletalk_Oldman_66:
 	goto Littleroot_Idletalk_Oldman_65
 
 Littleroot_Idletalk_Oldman_69:
-# 2389 "data/maps/LittlerootTown/scripts.pory"
+# 2394 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 1, Littleroot_Idletalk_Oldman_Movement_1
 	goto Littleroot_Idletalk_Oldman_68
 
 Littleroot_Idletalk_Oldman_73:
-# 2402 "data/maps/LittlerootTown/scripts.pory"
+# 2407 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_26
 	goto Littleroot_Idletalk_Oldman_72
 
 Littleroot_Idletalk_Oldman_76:
-# 2405 "data/maps/LittlerootTown/scripts.pory"
+# 2410 "data/maps/LittlerootTown/scripts.pory"
 	msgbox Littleroot_Idletalk_Oldman_Text_27
 	goto Littleroot_Idletalk_Oldman_75
 
 Littleroot_Idletalk_Oldman_79:
-# 2423 "data/maps/LittlerootTown/scripts.pory"
+# 2428 "data/maps/LittlerootTown/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_5
-# 2424 "data/maps/LittlerootTown/scripts.pory"
+# 2429 "data/maps/LittlerootTown/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
 	goto Littleroot_Idletalk_Oldman_78
 
 
 BirchPoochyenaPlacementSet::
-# 2482 "data/maps/LittlerootTown/scripts.pory"
+# 2487 "data/maps/LittlerootTown/scripts.pory"
 	setflag moveplayerforbirchpoochyenaspawn
 	return
 
 
 BirchPoochyenaPlacementClear::
-# 2486 "data/maps/LittlerootTown/scripts.pory"
+# 2491 "data/maps/LittlerootTown/scripts.pory"
 	clearflag moveplayerforbirchpoochyenaspawn
 	return
 
 
 BirchPoochyenaIdle::
-# 2490 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2491 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 5, Littleroot_Techguy_Talk_Movement_0
-# 2492 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 5
-# 2493 "data/maps/LittlerootTown/scripts.pory"
-	playmoncry SPECIES_POOCHYENA, CRY_MODE_NORMAL
-# 2494 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_30
 # 2495 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 5, Littleroot_Idletalk_Oldman_Movement_7
+	lock
 # 2496 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 5
+	applymovement 5, Littleroot_Techguy_Talk_Movement_0
 # 2497 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 5
+# 2498 "data/maps/LittlerootTown/scripts.pory"
+	playmoncry SPECIES_POOCHYENA, CRY_MODE_NORMAL
+# 2499 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_30
+# 2500 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 5, Littleroot_Idletalk_Oldman_Movement_7
+# 2501 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 5
+# 2502 "data/maps/LittlerootTown/scripts.pory"
 	release
 	return
 
 
 LittlerootTown_Eventscript_Oldmanasking::
-# 2500 "data/maps/LittlerootTown/scripts.pory"
+# 2505 "data/maps/LittlerootTown/scripts.pory"
 	lock
-# 2501 "data/maps/LittlerootTown/scripts.pory"
+# 2506 "data/maps/LittlerootTown/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2502 "data/maps/LittlerootTown/scripts.pory"
+# 2507 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset checkonrival, LittlerootTown_Eventscript_Oldmanasking_2
-# 2544 "data/maps/LittlerootTown/scripts.pory"
+# 2549 "data/maps/LittlerootTown/scripts.pory"
 	setflag checkonrival
 LittlerootTown_Eventscript_Oldmanasking_1:
-# 2545 "data/maps/LittlerootTown/scripts.pory"
+# 2550 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 LittlerootTown_Eventscript_Oldmanasking_2:
-# 2503 "data/maps/LittlerootTown/scripts.pory"
+# 2508 "data/maps/LittlerootTown/scripts.pory"
 	playse SE_PIN
-# 2504 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Techguy_Talk_Movement_1
-# 2505 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2506 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2507 "data/maps/LittlerootTown/scripts.pory"
-	msgbox Littleroot_Idletalk_Oldman_Text_10
 # 2509 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
+	applymovement 1, Littleroot_Techguy_Talk_Movement_1
 # 2510 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, LittlerootTown_Eventscript_Oldmanasking_Movement_0
-# 2511 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 1
-# 2512 "data/maps/LittlerootTown/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_4
-# 2513 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
-# 2514 "data/maps/LittlerootTown/scripts.pory"
 	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2515 "data/maps/LittlerootTown/scripts.pory"
-birchaskscheckonrival:
-# 2516 "data/maps/LittlerootTown/scripts.pory"
+# 2511 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
+# 2512 "data/maps/LittlerootTown/scripts.pory"
+	msgbox Littleroot_Idletalk_Oldman_Text_10
+# 2514 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
+# 2515 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, LittlerootTown_Eventscript_Oldmanasking_Movement_0
+# 2516 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement 1
 # 2517 "data/maps/LittlerootTown/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Littleroot_Idletalk_Oldman_Movement_4
+# 2518 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2519 "data/maps/LittlerootTown/scripts.pory"
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+# 2520 "data/maps/LittlerootTown/scripts.pory"
+birchaskscheckonrival:
+# 2521 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2522 "data/maps/LittlerootTown/scripts.pory"
 	goto_if_unset GOTSTARTER3, LittlerootTown_Eventscript_Oldmanasking_6
-# 2524 "data/maps/LittlerootTown/scripts.pory"
+# 2529 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LittlerootTown_Eventscript_Oldmanasking_Text_1
 LittlerootTown_Eventscript_Oldmanasking_5:
-# 2527 "data/maps/LittlerootTown/scripts.pory"
+# 2532 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
-# 2528 "data/maps/LittlerootTown/scripts.pory"
+# 2533 "data/maps/LittlerootTown/scripts.pory"
 	checkplayergender
-# 2529 "data/maps/LittlerootTown/scripts.pory"
+# 2534 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq LittlerootTown_Eventscript_Oldmanasking_10
-# 2535 "data/maps/LittlerootTown/scripts.pory"
+# 2540 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LittlerootTown_Eventscript_Oldmanasking_Text_3
 LittlerootTown_Eventscript_Oldmanasking_9:
-# 2539 "data/maps/LittlerootTown/scripts.pory"
+# 2544 "data/maps/LittlerootTown/scripts.pory"
 	closemessage
-# 2540 "data/maps/LittlerootTown/scripts.pory"
+# 2545 "data/maps/LittlerootTown/scripts.pory"
 	removefieldmugshot
-# 2541 "data/maps/LittlerootTown/scripts.pory"
+# 2546 "data/maps/LittlerootTown/scripts.pory"
 	applymovement 1, LittlerootTown_Eventscript_Oldmanasking_Movement_1
-# 2542 "data/maps/LittlerootTown/scripts.pory"
+# 2547 "data/maps/LittlerootTown/scripts.pory"
 	waitmovement
-# 2543 "data/maps/LittlerootTown/scripts.pory"
+# 2548 "data/maps/LittlerootTown/scripts.pory"
 	setflag checkonrival
 	goto LittlerootTown_Eventscript_Oldmanasking_1
 
 LittlerootTown_Eventscript_Oldmanasking_6:
-# 2519 "data/maps/LittlerootTown/scripts.pory"
+# 2524 "data/maps/LittlerootTown/scripts.pory"
 	bufferleadmonspeciesname STR_VAR_1
-# 2520 "data/maps/LittlerootTown/scripts.pory"
+# 2525 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LittlerootTown_Eventscript_Oldmanasking_Text_0
 	goto LittlerootTown_Eventscript_Oldmanasking_5
 
 LittlerootTown_Eventscript_Oldmanasking_10:
-# 2530 "data/maps/LittlerootTown/scripts.pory"
+# 2535 "data/maps/LittlerootTown/scripts.pory"
 	msgbox LittlerootTown_Eventscript_Oldmanasking_Text_2
 	goto LittlerootTown_Eventscript_Oldmanasking_9
 
 
 OldManThanks::
-# 2550 "data/maps/LittlerootTown/scripts.pory"
-	lock
-# 2551 "data/maps/LittlerootTown/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 2552 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_0
-# 2553 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
-# 2554 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
 # 2555 "data/maps/LittlerootTown/scripts.pory"
-	setobjectxy 1, 14, 16
+	lock
 # 2556 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, OldManThanks_Movement_0
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 2557 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement
+	msgbox OldManThanks_Text_0
 # 2558 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+	closemessage
 # 2559 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	removefieldmugshot
 # 2560 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
+	setobjectxy 1, 14, 16
 # 2561 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, OldManThanks_Movement_0
+# 2562 "data/maps/LittlerootTown/scripts.pory"
+	waitmovement
+# 2563 "data/maps/LittlerootTown/scripts.pory"
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
+# 2564 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ SP_NAME_BIRCH ]
+# 2565 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 2566 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq OldManThanks_2
 OldManThanks_1:
-# 2565 "data/maps/LittlerootTown/scripts.pory"
+# 2570 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq OldManThanks_5
 OldManThanks_4:
-# 2569 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
-# 2570 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ NULL ]
-# 2571 "data/maps/LittlerootTown/scripts.pory"
-	playfanfare MUS_OBTAIN_ITEM
-# 2572 "data/maps/LittlerootTown/scripts.pory"
-	setflag FLAG_SYS_B_DASH
-# 2573 "data/maps/LittlerootTown/scripts.pory"
-	checkplayergender
 # 2574 "data/maps/LittlerootTown/scripts.pory"
+	removefieldmugshot
+# 2575 "data/maps/LittlerootTown/scripts.pory"
+	setspeaker [ NULL ]
+# 2576 "data/maps/LittlerootTown/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 2577 "data/maps/LittlerootTown/scripts.pory"
+	setflag FLAG_SYS_B_DASH
+# 2578 "data/maps/LittlerootTown/scripts.pory"
+	checkplayergender
+# 2579 "data/maps/LittlerootTown/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq OldManThanks_8
-# 2582 "data/maps/LittlerootTown/scripts.pory"
+# 2587 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_5
-# 2583 "data/maps/LittlerootTown/scripts.pory"
-	waitmessage
-# 2584 "data/maps/LittlerootTown/scripts.pory"
-	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2585 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
-# 2586 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_6
-OldManThanks_7:
 # 2588 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	waitmessage
 # 2589 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_7
+	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
 # 2590 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
 # 2591 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
-# 2592 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_8
+	msgbox OldManThanks_Text_6
+OldManThanks_7:
 # 2593 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
 # 2594 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, OldManThanks_Movement_1
+	msgbox OldManThanks_Text_7
 # 2595 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_9
+	setspeaker [ SP_NAME_BIRCH ]
+# 2596 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
 # 2597 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
+	msgbox OldManThanks_Text_8
 # 2598 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
+	setspeaker [ SP_NAME_BIRCH ]
 # 2599 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, OldManThanks_Movement_2
+	applymovement 1, OldManThanks_Movement_1
 # 2600 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 1
-# 2601 "data/maps/LittlerootTown/scripts.pory"
-	removeobject 1
+	msgbox OldManThanks_Text_9
 # 2602 "data/maps/LittlerootTown/scripts.pory"
-	setobjectxy 1, 4, 17
+	removefieldmugshot
 # 2603 "data/maps/LittlerootTown/scripts.pory"
-	setvar VAR_LITTLEROOT_PHASE, 5
+	closemessage
 # 2604 "data/maps/LittlerootTown/scripts.pory"
-	setweather WEATHER_SHADE
+	applymovement 1, OldManThanks_Movement_2
 # 2605 "data/maps/LittlerootTown/scripts.pory"
-	doweather
+	waitmovement 1
+# 2606 "data/maps/LittlerootTown/scripts.pory"
+	removeobject 1
+# 2607 "data/maps/LittlerootTown/scripts.pory"
+	setobjectxy 1, 4, 17
 # 2608 "data/maps/LittlerootTown/scripts.pory"
+	setvar VAR_LITTLEROOT_PHASE, 5
+# 2609 "data/maps/LittlerootTown/scripts.pory"
+	setweather WEATHER_SHADE
+# 2610 "data/maps/LittlerootTown/scripts.pory"
+	doweather
+# 2613 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
 OldManThanks_2:
-# 2562 "data/maps/LittlerootTown/scripts.pory"
+# 2567 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_1
 	goto OldManThanks_1
 
 OldManThanks_5:
-# 2566 "data/maps/LittlerootTown/scripts.pory"
+# 2571 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_2
 	goto OldManThanks_4
 
 OldManThanks_8:
-# 2575 "data/maps/LittlerootTown/scripts.pory"
+# 2580 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_3
-# 2576 "data/maps/LittlerootTown/scripts.pory"
+# 2581 "data/maps/LittlerootTown/scripts.pory"
 	waitmessage
-# 2577 "data/maps/LittlerootTown/scripts.pory"
+# 2582 "data/maps/LittlerootTown/scripts.pory"
 	createfieldmugshot MUGSHOT_BIRCH, EMOTE_NORMAL
-# 2578 "data/maps/LittlerootTown/scripts.pory"
+# 2583 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
-# 2579 "data/maps/LittlerootTown/scripts.pory"
+# 2584 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_4
 	goto OldManThanks_7
 
 
 Respawnatplayerbed::
-# 2611 "data/maps/LittlerootTown/scripts.pory"
+# 2616 "data/maps/LittlerootTown/scripts.pory"
 	setrespawn HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F
 	end
 
 
-# 1839 "data/maps/LittlerootTown/scripts.pory"
+# 1844 "data/maps/LittlerootTown/scripts.pory"
 FatGuyExclMark_Movement_0:
-# 1839 "data/maps/LittlerootTown/scripts.pory"
+# 1844 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_up
-# 1839 "data/maps/LittlerootTown/scripts.pory"
+# 1844 "data/maps/LittlerootTown/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 1858 "data/maps/LittlerootTown/scripts.pory"
+# 1863 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Techguy_Talk_Movement_0:
-# 1858 "data/maps/LittlerootTown/scripts.pory"
+# 1863 "data/maps/LittlerootTown/scripts.pory"
 	face_player
 	step_end
 
-# 1884 "data/maps/LittlerootTown/scripts.pory"
+# 1889 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Techguy_Talk_Movement_1:
-# 1884 "data/maps/LittlerootTown/scripts.pory"
+# 1889 "data/maps/LittlerootTown/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 1950 "data/maps/LittlerootTown/scripts.pory"
+# 1955 "data/maps/LittlerootTown/scripts.pory"
 SamanthaDontgotoRivals_Movement_0:
-# 1950 "data/maps/LittlerootTown/scripts.pory"
+# 1955 "data/maps/LittlerootTown/scripts.pory"
 	face_player
-# 1950 "data/maps/LittlerootTown/scripts.pory"
+# 1955 "data/maps/LittlerootTown/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 1974 "data/maps/LittlerootTown/scripts.pory"
+# 1979 "data/maps/LittlerootTown/scripts.pory"
 SamanthaDontgotoRivals_Movement_1:
-# 1974 "data/maps/LittlerootTown/scripts.pory"
+# 1979 "data/maps/LittlerootTown/scripts.pory"
 	walk_right
 	step_end
 
-# 1975 "data/maps/LittlerootTown/scripts.pory"
+# 1980 "data/maps/LittlerootTown/scripts.pory"
 SamanthaDontgotoRivals_Movement_2:
-# 1975 "data/maps/LittlerootTown/scripts.pory"
+# 1980 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
 	step_end
 
-# 1976 "data/maps/LittlerootTown/scripts.pory"
+# 1981 "data/maps/LittlerootTown/scripts.pory"
 SamanthaDontgotoRivals_Movement_3:
-# 1976 "data/maps/LittlerootTown/scripts.pory"
+# 1981 "data/maps/LittlerootTown/scripts.pory"
 	faceplayer
 	step_end
 
-# 2209 "data/maps/LittlerootTown/scripts.pory"
+# 2214 "data/maps/LittlerootTown/scripts.pory"
 LittlerootTown_Trigger_Blocknopokesnocemetery_Movement_0:
-# 2209 "data/maps/LittlerootTown/scripts.pory"
+# 2214 "data/maps/LittlerootTown/scripts.pory"
 	walk_left
 	step_end
 
-# 2376 "data/maps/LittlerootTown/scripts.pory"
+# 2381 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_0:
-# 2376 "data/maps/LittlerootTown/scripts.pory"
+# 2381 "data/maps/LittlerootTown/scripts.pory"
 	face_right
 	step_end
 
-# 2389 "data/maps/LittlerootTown/scripts.pory"
+# 2394 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_1:
-# 2389 "data/maps/LittlerootTown/scripts.pory"
+# 2394 "data/maps/LittlerootTown/scripts.pory"
 	jump_in_place_right
 	step_end
 
-# 2391 "data/maps/LittlerootTown/scripts.pory"
+# 2396 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_2:
-# 2391 "data/maps/LittlerootTown/scripts.pory"
+# 2396 "data/maps/LittlerootTown/scripts.pory"
 	jump_in_place_down
 	step_end
 
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_3:
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 	face_up
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 	face_left
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 	face_down
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 	face_right
-# 2397 "data/maps/LittlerootTown/scripts.pory"
+# 2402 "data/maps/LittlerootTown/scripts.pory"
 	face_player
 	step_end
 
-# 2417 "data/maps/LittlerootTown/scripts.pory"
+# 2422 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_4:
-# 2417 "data/maps/LittlerootTown/scripts.pory"
+# 2422 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_right
 	step_end
 
-# 2423 "data/maps/LittlerootTown/scripts.pory"
+# 2428 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_5:
-# 2423 "data/maps/LittlerootTown/scripts.pory"
+# 2428 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2423 "data/maps/LittlerootTown/scripts.pory"
+# 2428 "data/maps/LittlerootTown/scripts.pory"
 	walk_left
-# 2423 "data/maps/LittlerootTown/scripts.pory"
+# 2428 "data/maps/LittlerootTown/scripts.pory"
 	face_right
 	step_end
 
-# 2430 "data/maps/LittlerootTown/scripts.pory"
+# 2435 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_6:
-# 2430 "data/maps/LittlerootTown/scripts.pory"
+# 2435 "data/maps/LittlerootTown/scripts.pory"
 	face_left
 	step_end
 
-# 2441 "data/maps/LittlerootTown/scripts.pory"
+# 2446 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_7:
-# 2441 "data/maps/LittlerootTown/scripts.pory"
+# 2446 "data/maps/LittlerootTown/scripts.pory"
 	face_down
 	step_end
 
-# 2443 "data/maps/LittlerootTown/scripts.pory"
+# 2448 "data/maps/LittlerootTown/scripts.pory"
 Littleroot_Idletalk_Oldman_Movement_8:
-# 2443 "data/maps/LittlerootTown/scripts.pory"
+# 2448 "data/maps/LittlerootTown/scripts.pory"
 	face_up
 	step_end
 
-# 2510 "data/maps/LittlerootTown/scripts.pory"
+# 2515 "data/maps/LittlerootTown/scripts.pory"
 LittlerootTown_Eventscript_Oldmanasking_Movement_0:
-# 2510 "data/maps/LittlerootTown/scripts.pory"
+# 2515 "data/maps/LittlerootTown/scripts.pory"
 	face_down
-# 2510 "data/maps/LittlerootTown/scripts.pory"
+# 2515 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2510 "data/maps/LittlerootTown/scripts.pory"
+# 2515 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_left
 	step_end
 
-# 2541 "data/maps/LittlerootTown/scripts.pory"
+# 2546 "data/maps/LittlerootTown/scripts.pory"
 LittlerootTown_Eventscript_Oldmanasking_Movement_1:
-# 2541 "data/maps/LittlerootTown/scripts.pory"
+# 2546 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_down
 	step_end
 
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 OldManThanks_Movement_0:
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 	walk_up
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 	walk_up
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 	walk_up
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 	walk_up
-# 2556 "data/maps/LittlerootTown/scripts.pory"
+# 2561 "data/maps/LittlerootTown/scripts.pory"
 	walk_up
 	step_end
 
-# 2594 "data/maps/LittlerootTown/scripts.pory"
+# 2599 "data/maps/LittlerootTown/scripts.pory"
 OldManThanks_Movement_1:
-# 2594 "data/maps/LittlerootTown/scripts.pory"
+# 2599 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 OldManThanks_Movement_2:
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2604 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
 	step_end
 
 RivalHouseSign_Text_0:
-# 1852 "data/maps/LittlerootTown/scripts.pory"
+# 1857 "data/maps/LittlerootTown/scripts.pory"
 	.string "{RIVAL}'s house.$"
 
 Littleroot_Techguy_Talk_Text_0:
-# 1862 "data/maps/LittlerootTown/scripts.pory"
+# 1867 "data/maps/LittlerootTown/scripts.pory"
 	.string "Hello to you two! Going for a snack? I\n"
 	.string "know I could use one.$"
 
 Littleroot_Techguy_Talk_Text_1:
-# 1869 "data/maps/LittlerootTown/scripts.pory"
+# 1874 "data/maps/LittlerootTown/scripts.pory"
 	.string "Wait, did Balsam give you that\n"
 	.string "{STR_VAR_1}!?\p"
 	.string "Last time I asked her for one, she gave\n"
 	.string "me a Digglett instead...$"
 
 Littleroot_Techguy_Talk_Text_2:
-# 1875 "data/maps/LittlerootTown/scripts.pory"
+# 1880 "data/maps/LittlerootTown/scripts.pory"
 	.string "Oh, {PLAYER}! I've heard you're going\n"
 	.string "to {COLOR GREEN}Oldale Town{COLOR DARK_GRAY}.\p"
 	.string "If you have time, would you mind getting\n"
@@ -5181,11 +5187,11 @@ Littleroot_Techguy_Talk_Text_2:
 	.string "found for the donut. Fair deal, right?$"
 
 Littleroot_Techguy_Talk_Text_3:
-# 1885 "data/maps/LittlerootTown/scripts.pory"
+# 1890 "data/maps/LittlerootTown/scripts.pory"
 	.string "W-wait a minute...!$"
 
 Littleroot_Techguy_Talk_Text_4:
-# 1896 "data/maps/LittlerootTown/scripts.pory"
+# 1901 "data/maps/LittlerootTown/scripts.pory"
 	.string "So, {PLAYER}... it's okay if you don't\n"
 	.string "have time, but...\p"
 	.string "I'd really like a taste of one of those\n"
@@ -5196,98 +5202,98 @@ Littleroot_Techguy_Talk_Text_4:
 	.string "won't mess with you!$"
 
 Littleroot_Techguy_Talk_Text_5:
-# 1905 "data/maps/LittlerootTown/scripts.pory"
+# 1910 "data/maps/LittlerootTown/scripts.pory"
 	.string "I-I can smell it from your bag - that's a\n"
 	.string "{COLOR RED}Crater Donut{COLOR DARK_GRAY}!\p"
 	.string "My mouth is already watering...$"
 
 Littleroot_Techguy_Talk_Text_6:
-# 1907 "data/maps/LittlerootTown/scripts.pory"
+# 1912 "data/maps/LittlerootTown/scripts.pory"
 	.string "Give Crater Donut$"
 
 Littleroot_Techguy_Talk_Text_7:
-# 1907 "data/maps/LittlerootTown/scripts.pory"
+# 1912 "data/maps/LittlerootTown/scripts.pory"
 	.string "Don't give Crater Donut$"
 
 Littleroot_Techguy_Talk_Text_8:
-# 1911 "data/maps/LittlerootTown/scripts.pory"
+# 1916 "data/maps/LittlerootTown/scripts.pory"
 	.string "Thank you! Well, as they say in Kalos...\n"
 	.string "bon appétit!$"
 
 Littleroot_Techguy_Talk_Text_9:
-# 1918 "data/maps/LittlerootTown/scripts.pory"
+# 1923 "data/maps/LittlerootTown/scripts.pory"
 	.string "Hmm - delicious...\p"
 	.string "O-oh, I'm sorry... Here are your\n"
 	.string "Pokéballs!$"
 
 Littleroot_Techguy_Talk_Text_10:
-# 1921 "data/maps/LittlerootTown/scripts.pory"
+# 1926 "data/maps/LittlerootTown/scripts.pory"
 	.string "I know they're a bit busted, but they\n"
 	.string "still work. Go try them out!\p"
 	.string "If you bring me another donut tomorrow,\n"
 	.string "I'll have some more Pokéballs ready.$"
 
 Littleroot_Techguy_Talk_Text_11:
-# 1928 "data/maps/LittlerootTown/scripts.pory"
+# 1933 "data/maps/LittlerootTown/scripts.pory"
 	.string "O-oh, so that one is for you? I see...$"
 
 Littleroot_Techguy_Talk_Text_12:
-# 1935 "data/maps/LittlerootTown/scripts.pory"
+# 1940 "data/maps/LittlerootTown/scripts.pory"
 	.string "I find lots of those old balls laying\n"
 	.string "around, from the time of the war.\p"
 	.string "Next time I get a craving for donuts, we\n"
 	.string "could trade again!$"
 
 Littleroot_Techguy_Talk_Text_13:
-# 1938 "data/maps/LittlerootTown/scripts.pory"
+# 1943 "data/maps/LittlerootTown/scripts.pory"
 	.string "To think that Pokémon can be altered\n"
 	.string "and made “safer” to be around humans...\p"
 	.string "Technology is amazing, but it can be\n"
 	.string "scary too.$"
 
 SamanthaDontgotoRivals_Text_0:
-# 1953 "data/maps/LittlerootTown/scripts.pory"
+# 1958 "data/maps/LittlerootTown/scripts.pory"
 	.string "O-oh, {PLAYER}... this is...\n"
 	.string "{RIVAL}'s house, right?$"
 
 SamanthaDontgotoRivals_Text_1:
-# 1958 "data/maps/LittlerootTown/scripts.pory"
+# 1963 "data/maps/LittlerootTown/scripts.pory"
 	.string "She comes to the graveyard sometimes...\p"
 	.string "I think we shouldn't intrude, she is a\n"
 	.string "bit scary...$"
 
 SamanthaDontgotoRivals_Text_2:
-# 1964 "data/maps/LittlerootTown/scripts.pory"
+# 1969 "data/maps/LittlerootTown/scripts.pory"
 	.string "He comes to the graveyard sometimes...\p"
 	.string "I think we shouldn't intrude, he is a bit\n"
 	.string "scary...$"
 
 SamanthaDontgotoRivals_Text_3:
-# 1972 "data/maps/LittlerootTown/scripts.pory"
+# 1977 "data/maps/LittlerootTown/scripts.pory"
 	.string "I-I can eat these in the mausoleum...\n"
 	.string "I-I don't want to take more of your\l"
 	.string "time...!$"
 
 SamanthaDontgotoPlayers_Text_0:
-# 1988 "data/maps/LittlerootTown/scripts.pory"
+# 1993 "data/maps/LittlerootTown/scripts.pory"
 	.string "O-oh, {PLAYER}... this is... your house,\n"
 	.string "right? Your name is on the sign...$"
 
 SamanthaDontgotoPlayers_Text_1:
-# 1991 "data/maps/LittlerootTown/scripts.pory"
+# 1996 "data/maps/LittlerootTown/scripts.pory"
 	.string "I-I appreciate it, but... I can't take\n"
 	.string "your food!\p"
 	.string "I have saved money for mine. So let's go\n"
 	.string "to {COLOR GREEN}Oldale{COLOR DARK_GRAY} to get it.$"
 
 SamanthaDontgotoPlayers_Text_2:
-# 1999 "data/maps/LittlerootTown/scripts.pory"
+# 2004 "data/maps/LittlerootTown/scripts.pory"
 	.string "W-we can go back to the Mausoleum now...\n"
 	.string "I-I don't want to take more of your\l"
 	.string "time...!$"
 
 Littleroot_Player_Mailbox_Text_0:
-# 2013 "data/maps/LittlerootTown/scripts.pory"
+# 2018 "data/maps/LittlerootTown/scripts.pory"
 	.string "There's a package inside the mailbox. A\n"
 	.string "letter is attached to it.\p"
 	.string "“For your invaluable service to the\n"
@@ -5295,193 +5301,193 @@ Littleroot_Player_Mailbox_Text_0:
 	.string "recognition, courtesy of Devon Co.”$"
 
 Littleroot_Player_Mailbox_Text_1:
-# 2023 "data/maps/LittlerootTown/scripts.pory"
+# 2028 "data/maps/LittlerootTown/scripts.pory"
 	.string "There's a pretty gift box inside the\n"
 	.string "mailbox, with a note attached... “May it\l"
 	.string "brighten your Christmas!” - Dystopian.$"
 
 Littleroot_Player_Mailbox_Text_2:
-# 2026 "data/maps/LittlerootTown/scripts.pory"
+# 2031 "data/maps/LittlerootTown/scripts.pory"
 	.string "Obtained a gift Pokémon - Snover!$"
 
 Littleroot_Player_Mailbox_Text_3:
-# 2031 "data/maps/LittlerootTown/scripts.pory"
+# 2036 "data/maps/LittlerootTown/scripts.pory"
 	.string "The mailbox is empty.$"
 
 Littleroot_PlayerHouseSign_Text_0:
-# 2045 "data/maps/LittlerootTown/scripts.pory"
+# 2050 "data/maps/LittlerootTown/scripts.pory"
 	.string "{PLAYER}'s house.$"
 
 Littleroot_LabSign_Text_0:
-# 2058 "data/maps/LittlerootTown/scripts.pory"
+# 2063 "data/maps/LittlerootTown/scripts.pory"
 	.string "Littleroot's Pokémon Lab.$"
 
 Littleroot_CemeterySign_Text_0:
-# 2064 "data/maps/LittlerootTown/scripts.pory"
+# 2069 "data/maps/LittlerootTown/scripts.pory"
 	.string "{RIGHT_ARROW} East - Littleroot Cemetery.$"
 
 Littleroot_Boxpillar_Text_0:
-# 2070 "data/maps/LittlerootTown/scripts.pory"
+# 2075 "data/maps/LittlerootTown/scripts.pory"
 	.string "The boxes are piled up in a precarious\n"
 	.string "balance.$"
 
 Littleroot_Bycicle_Text_0:
-# 2076 "data/maps/LittlerootTown/scripts.pory"
+# 2081 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's a rusty Mach bike. It has seen\n"
 	.string "better days.$"
 
 Littleroot_Car_Text_0:
-# 2084 "data/maps/LittlerootTown/scripts.pory"
+# 2089 "data/maps/LittlerootTown/scripts.pory"
 	.string "It seems like the car has not been used\n"
 	.string "in a long time.$"
 
 Littleroot_Car_Text_1:
-# 2089 "data/maps/LittlerootTown/scripts.pory"
+# 2094 "data/maps/LittlerootTown/scripts.pory"
 	.string "The car must belong to someone from\n"
 	.string "the lab. Better not scoop fuel from it...$"
 
 Littleroot_Fence_Text_0:
-# 2098 "data/maps/LittlerootTown/scripts.pory"
+# 2103 "data/maps/LittlerootTown/scripts.pory"
 	.string "An old car can be seen beyond the\n"
 	.string "fence.\p"
 	.string "There seems to be a hole under it...$"
 
 Sandbag_Text_0:
-# 2104 "data/maps/LittlerootTown/scripts.pory"
+# 2109 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's a sandbag, probably dragged from\n"
 	.string "some old trench.$"
 
 RustyFence_Text_0:
-# 2110 "data/maps/LittlerootTown/scripts.pory"
+# 2115 "data/maps/LittlerootTown/scripts.pory"
 	.string "The fence has a moderate amount of\n"
 	.string "rust on it.$"
 
 GoodFence_Text_0:
-# 2116 "data/maps/LittlerootTown/scripts.pory"
+# 2121 "data/maps/LittlerootTown/scripts.pory"
 	.string "A metallic fence in a reasonably good\n"
 	.string "condition.$"
 
 DevonTruck_Text_0:
-# 2122 "data/maps/LittlerootTown/scripts.pory"
+# 2127 "data/maps/LittlerootTown/scripts.pory"
 	.string "A truck with the Devon logo on it.$"
 
 Streetlight_Text_0:
-# 2128 "data/maps/LittlerootTown/scripts.pory"
+# 2133 "data/maps/LittlerootTown/scripts.pory"
 	.string "A regular streetlight. These are\n"
 	.string "programmed to turn on at night.$"
 
 CratePile_Text_0:
-# 2134 "data/maps/LittlerootTown/scripts.pory"
+# 2139 "data/maps/LittlerootTown/scripts.pory"
 	.string "A pile of crates, neatly stacked.$"
 
 TreeStump_Text_0:
-# 2140 "data/maps/LittlerootTown/scripts.pory"
+# 2145 "data/maps/LittlerootTown/scripts.pory"
 	.string "A tree stump. The tree must have been\n"
 	.string "cut down for wood.$"
 
 TrafficCone_Text_0:
-# 2146 "data/maps/LittlerootTown/scripts.pory"
+# 2151 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's just a traffic cone.$"
 
 Bones_Text_0:
-# 2152 "data/maps/LittlerootTown/scripts.pory"
+# 2157 "data/maps/LittlerootTown/scripts.pory"
 	.string "The remains of a Pokémon. The death\n"
 	.string "cause is not hard to guess...$"
 
 Foodtray_Text_0:
-# 2158 "data/maps/LittlerootTown/scripts.pory"
+# 2163 "data/maps/LittlerootTown/scripts.pory"
 	.string "A food tray. Let's just leave it here.$"
 
 TrafficBarrier_Text_0:
-# 2164 "data/maps/LittlerootTown/scripts.pory"
+# 2169 "data/maps/LittlerootTown/scripts.pory"
 	.string "A traffick barrier. It retracts into the\n"
 	.string "ground to allow passage.$"
 
 LabBasementVentShaft_Text_0:
-# 2172 "data/maps/LittlerootTown/scripts.pory"
+# 2177 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's a ventilation shaft. Does the lab\n"
 	.string "have a basement...?$"
 
 LabBasementVentShaft_Text_1:
-# 2175 "data/maps/LittlerootTown/scripts.pory"
+# 2180 "data/maps/LittlerootTown/scripts.pory"
 	.string "The shaft connects with the lab's\n"
 	.string "basement. You can hear the whirr of the\l"
 	.string "Unsafener...$"
 
 Littleroot_TownSign_Text_0:
-# 2182 "data/maps/LittlerootTown/scripts.pory"
+# 2187 "data/maps/LittlerootTown/scripts.pory"
 	.string "{COLOR LIGHT_GRAY}{SHADOW WHITE}Littleroot Town\p"
 	.string "A t-wn t-at -an't be sh--ed -ny -ue.'\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}The elements have faded most of the\n"
 	.string "writing.$"
 
 LittlerootTown_Trigger_Blocknopokes_Text_0:
-# 2189 "data/maps/LittlerootTown/scripts.pory"
+# 2194 "data/maps/LittlerootTown/scripts.pory"
 	.string "Professor Balsam is waiting at the lab...$"
 
 LittlerootTown_Trigger_Blockgorival_Text_0:
-# 2198 "data/maps/LittlerootTown/scripts.pory"
+# 2203 "data/maps/LittlerootTown/scripts.pory"
 	.string "Grandpa Birch asked to check on {RIVAL}...$"
 
 LittlerootTown_Trigger_NoEnterRival1_Text_0:
-# 2225 "data/maps/LittlerootTown/scripts.pory"
+# 2230 "data/maps/LittlerootTown/scripts.pory"
 	.string "Someone is yelling inside...$"
 
 LittlerootTown_Trigger_NoEnterRival1_Text_1:
-# 2231 "data/maps/LittlerootTown/scripts.pory"
+# 2236 "data/maps/LittlerootTown/scripts.pory"
 	.string "DAMN YOU, Kantonians! You will NOT take\n"
 	.string "HOENN from US!\p"
 	.string "Take this...$"
 
 LittlerootTown_Trigger_NoEnterRival1_Text_2:
-# 2239 "data/maps/LittlerootTown/scripts.pory"
+# 2244 "data/maps/LittlerootTown/scripts.pory"
 	.string "ORYAAAAAAAAHH!$"
 
 LittlerootTown_Trigger_NoEnterRival1_Text_3:
-# 2242 "data/maps/LittlerootTown/scripts.pory"
+# 2247 "data/maps/LittlerootTown/scripts.pory"
 	.string "Whatever is happening inside, it does\n"
 	.string "not look like a good time to visit...$"
 
 Littleroot_Idletalk_Oldman_Text_0:
-# 2272 "data/maps/LittlerootTown/scripts.pory"
+# 2277 "data/maps/LittlerootTown/scripts.pory"
 	.string "Hello, {PLAYER} - and hello to you too!\n"
 	.string "What's your name?$"
 
 Littleroot_Idletalk_Oldman_Text_1:
-# 2276 "data/maps/LittlerootTown/scripts.pory"
+# 2281 "data/maps/LittlerootTown/scripts.pory"
 	.string "I-I'm Samantha... nice to meet you, sir.$"
 
 Littleroot_Idletalk_Oldman_Text_2:
-# 2282 "data/maps/LittlerootTown/scripts.pory"
+# 2287 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's nice to meet you too. Thanks for\n"
 	.string "taking care of my grandson.$"
 
 Littleroot_Idletalk_Oldman_Text_3:
-# 2285 "data/maps/LittlerootTown/scripts.pory"
+# 2290 "data/maps/LittlerootTown/scripts.pory"
 	.string "O-oh, i-it's actually the... other way\n"
 	.string "a-... n-nevermind!$"
 
 Littleroot_Idletalk_Oldman_Text_4:
-# 2289 "data/maps/LittlerootTown/scripts.pory"
+# 2294 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's nice to meet you too. Thanks for\n"
 	.string "being friends with my granddaughter.$"
 
 Littleroot_Idletalk_Oldman_Text_5:
-# 2292 "data/maps/LittlerootTown/scripts.pory"
+# 2297 "data/maps/LittlerootTown/scripts.pory"
 	.string "F-friends...? W-well... o-of course!$"
 
 Littleroot_Idletalk_Oldman_Text_6:
-# 2301 "data/maps/LittlerootTown/scripts.pory"
+# 2306 "data/maps/LittlerootTown/scripts.pory"
 	.string "Why don't you come in? Balsam could use\n"
 	.string "a distraction.$"
 
 Littleroot_Idletalk_Oldman_Text_7:
-# 2304 "data/maps/LittlerootTown/scripts.pory"
+# 2309 "data/maps/LittlerootTown/scripts.pory"
 	.string "She may complain, but that's just how\n"
 	.string "she talks. Don't take it personal.$"
 
 Littleroot_Idletalk_Oldman_Text_8:
-# 2315 "data/maps/LittlerootTown/scripts.pory"
+# 2320 "data/maps/LittlerootTown/scripts.pory"
 	.string "Ah, {PLAYER}! You're finally outside!\n"
 	.string "I'm so glad to see you.\p"
 	.string "Please, go inside - Professor Balsam is\n"
@@ -5490,55 +5496,55 @@ Littleroot_Idletalk_Oldman_Text_8:
 	.string "charge of things.$"
 
 Littleroot_Idletalk_Oldman_Text_9:
-# 2320 "data/maps/LittlerootTown/scripts.pory"
+# 2325 "data/maps/LittlerootTown/scripts.pory"
 	.string "Take some shelter, {PLAYER}. Balsam\n"
 	.string "has many things to tell you about.$"
 
 Littleroot_Idletalk_Oldman_Text_10:
-# 2323 "data/maps/LittlerootTown/scripts.pory"
+# 2328 "data/maps/LittlerootTown/scripts.pory"
 	.string "Oh, {PLAYER}!$"
 
 Littleroot_Idletalk_Oldman_Text_11:
-# 2327 "data/maps/LittlerootTown/scripts.pory"
+# 2332 "data/maps/LittlerootTown/scripts.pory"
 	.string "Have you paid {RIVAL} a visit yet?\p"
 	.string "Please... it would lift a weight off my\n"
 	.string "old shoulders.$"
 
 Littleroot_Idletalk_Oldman_Text_12:
-# 2332 "data/maps/LittlerootTown/scripts.pory"
+# 2337 "data/maps/LittlerootTown/scripts.pory"
 	.string "I tried checking on her myself, but she\n"
 	.string "wouldn't open the door.\p"
 	.string "Perhaps she will “open up” to you - no\n"
 	.string "pun intended! Ho-ho-ho!$"
 
 Littleroot_Idletalk_Oldman_Text_13:
-# 2337 "data/maps/LittlerootTown/scripts.pory"
+# 2342 "data/maps/LittlerootTown/scripts.pory"
 	.string "I tried checking on him myself, but he\n"
 	.string "wouldn't open the door.\p"
 	.string "Perhaps he will “open up” to you - no\n"
 	.string "pun intended! Ho-ho-ho!$"
 
 Littleroot_Idletalk_Oldman_Text_14:
-# 2343 "data/maps/LittlerootTown/scripts.pory"
+# 2348 "data/maps/LittlerootTown/scripts.pory"
 	.string "How are the new crutches treating you,\n"
 	.string "{PLAYER}?\p"
 	.string "The war left the terrain in a bad state,\n"
 	.string "so watch your footing.$"
 
 Littleroot_Idletalk_Oldman_Text_15:
-# 2346 "data/maps/LittlerootTown/scripts.pory"
+# 2351 "data/maps/LittlerootTown/scripts.pory"
 	.string "How is the new arm sling treating you,\n"
 	.string "{PLAYER}?\p"
 	.string "The war left the terrain in a bad state,\n"
 	.string "so watch your footing.$"
 
 Littleroot_Idletalk_Oldman_Text_16:
-# 2351 "data/maps/LittlerootTown/scripts.pory"
+# 2356 "data/maps/LittlerootTown/scripts.pory"
 	.string "Oh, is that a Voltorb Shard? You should\n"
 	.string "take that to Balsam's Aide at once.$"
 
 Littleroot_Idletalk_Oldman_Text_17:
-# 2356 "data/maps/LittlerootTown/scripts.pory"
+# 2361 "data/maps/LittlerootTown/scripts.pory"
 	.string "{PLAYER}... I saw you storming off\n"
 	.string "from the lab, covered in dust.\p"
 	.string "Don't tell me - those Diggletts did a\n"
@@ -5548,7 +5554,7 @@ Littleroot_Idletalk_Oldman_Text_17:
 	.string "time!$"
 
 Littleroot_Idletalk_Oldman_Text_18:
-# 2364 "data/maps/LittlerootTown/scripts.pory"
+# 2369 "data/maps/LittlerootTown/scripts.pory"
 	.string "{PLAYER}... Balsam has told me you're\n"
 	.string "helping them with their research.\p"
 	.string "I can tell you a bit more about it, if\n"
@@ -5557,15 +5563,15 @@ Littleroot_Idletalk_Oldman_Text_18:
 	.string "story...$"
 
 Littleroot_Idletalk_Oldman_Text_19:
-# 2368 "data/maps/LittlerootTown/scripts.pory"
+# 2373 "data/maps/LittlerootTown/scripts.pory"
 	.string "Sure$"
 
 Littleroot_Idletalk_Oldman_Text_20:
-# 2368 "data/maps/LittlerootTown/scripts.pory"
+# 2373 "data/maps/LittlerootTown/scripts.pory"
 	.string "Not right now$"
 
 Littleroot_Idletalk_Oldman_Text_21:
-# 2371 "data/maps/LittlerootTown/scripts.pory"
+# 2376 "data/maps/LittlerootTown/scripts.pory"
 	.string "Ah, you've always been kind enough to\n"
 	.string "listen to your old grandpa's ramblings!\l"
 	.string "Thank you, {PLAYER}.\p"
@@ -5580,14 +5586,14 @@ Littleroot_Idletalk_Oldman_Text_21:
 	.string "such a research...$"
 
 Littleroot_Idletalk_Oldman_Text_22:
-# 2378 "data/maps/LittlerootTown/scripts.pory"
+# 2383 "data/maps/LittlerootTown/scripts.pory"
 	.string "But I'm afraid I did not. After the\n"
 	.string "losses you and I suffered...\p"
 	.string "I thought Safemon were the path to a\n"
 	.string "peaceful future.$"
 
 Littleroot_Idletalk_Oldman_Text_23:
-# 2382 "data/maps/LittlerootTown/scripts.pory"
+# 2387 "data/maps/LittlerootTown/scripts.pory"
 	.string "So I helped Devon Co. to “safen” the\n"
 	.string "first species in Hoenn.\p"
 	.string "Then, one day, I was doing some field\n"
@@ -5595,28 +5601,28 @@ Littleroot_Idletalk_Oldman_Text_23:
 	.string "before...$"
 
 Littleroot_Idletalk_Oldman_Text_24:
-# 2396 "data/maps/LittlerootTown/scripts.pory"
+# 2401 "data/maps/LittlerootTown/scripts.pory"
 	.string "When I stepped on a Poochain's tail!$"
 
 Littleroot_Idletalk_Oldman_Text_25:
-# 2399 "data/maps/LittlerootTown/scripts.pory"
+# 2404 "data/maps/LittlerootTown/scripts.pory"
 	.string "Expecting to be chased, I panicked and\n"
 	.string "began to run in circles! As usual!$"
 
 Littleroot_Idletalk_Oldman_Text_26:
-# 2402 "data/maps/LittlerootTown/scripts.pory"
+# 2407 "data/maps/LittlerootTown/scripts.pory"
 	.string "I met your father in a similar\n"
 	.string "occassion. But that's a tale for\l"
 	.string "another time.$"
 
 Littleroot_Idletalk_Oldman_Text_27:
-# 2405 "data/maps/LittlerootTown/scripts.pory"
+# 2410 "data/maps/LittlerootTown/scripts.pory"
 	.string "I met your mother in a similar\n"
 	.string "occassion. But that's a tale for\l"
 	.string "another time.$"
 
 Littleroot_Idletalk_Oldman_Text_28:
-# 2409 "data/maps/LittlerootTown/scripts.pory"
+# 2414 "data/maps/LittlerootTown/scripts.pory"
 	.string "Now, imagine my surprise, when I turned\n"
 	.string "around and saw...\p"
 	.string "That the Poochain was not chasing me in\n"
@@ -5627,15 +5633,15 @@ Littleroot_Idletalk_Oldman_Text_28:
 	.string "the lab, and cut all its restrains.$"
 
 Littleroot_Idletalk_Oldman_Text_29:
-# 2414 "data/maps/LittlerootTown/scripts.pory"
+# 2419 "data/maps/LittlerootTown/scripts.pory"
 	.string "That Poochain? Well... here it is!$"
 
 Littleroot_Idletalk_Oldman_Text_30:
-# 2434 "data/maps/LittlerootTown/scripts.pory"
+# 2439 "data/maps/LittlerootTown/scripts.pory"
 	.string "Grr!$"
 
 Littleroot_Idletalk_Oldman_Text_31:
-# 2437 "data/maps/LittlerootTown/scripts.pory"
+# 2442 "data/maps/LittlerootTown/scripts.pory"
 	.string "It's a Poochyena now. And it may be the\n"
 	.string "first “Unsafened” Pokémon!\p"
 	.string "I never thought I'd be friends with a\n"
@@ -5643,7 +5649,7 @@ Littleroot_Idletalk_Oldman_Text_31:
 	.string "Pokémon. They are full of surprises.$"
 
 Littleroot_Idletalk_Oldman_Text_32:
-# 2446 "data/maps/LittlerootTown/scripts.pory"
+# 2451 "data/maps/LittlerootTown/scripts.pory"
 	.string "After that incident, I realized Safemon\n"
 	.string "were wrong, and I began to oppose Devon\l"
 	.string "vocally.\p"
@@ -5664,11 +5670,11 @@ Littleroot_Idletalk_Oldman_Text_32:
 	.string "tons of Pokémon!$"
 
 Littleroot_Idletalk_Oldman_Text_33:
-# 2462 "data/maps/LittlerootTown/scripts.pory"
+# 2467 "data/maps/LittlerootTown/scripts.pory"
 	.string "I understand. Perhaps another time!$"
 
 Littleroot_Idletalk_Oldman_Text_34:
-# 2468 "data/maps/LittlerootTown/scripts.pory"
+# 2473 "data/maps/LittlerootTown/scripts.pory"
 	.string "I know Professor Balsam and her Aide\n"
 	.string "may seem eccentric sometimes...\p"
 	.string "But they only have the best in mind for\n"
@@ -5676,19 +5682,19 @@ Littleroot_Idletalk_Oldman_Text_34:
 	.string "I hope you continue to support them.$"
 
 LittlerootTown_Eventscript_Oldmanasking_Text_0:
-# 2520 "data/maps/LittlerootTown/scripts.pory"
+# 2525 "data/maps/LittlerootTown/scripts.pory"
 	.string "Such a cute {STR_VAR_1} you have\n"
 	.string "there!\p"
 	.string "You see, I was wondering...$"
 
 LittlerootTown_Eventscript_Oldmanasking_Text_1:
-# 2524 "data/maps/LittlerootTown/scripts.pory"
+# 2529 "data/maps/LittlerootTown/scripts.pory"
 	.string "Such a cute Pur-...\p"
 	.string "Wait, isn't that Balsam's Purachu?\p"
 	.string "Well, nevermind. I was wondering...$"
 
 LittlerootTown_Eventscript_Oldmanasking_Text_2:
-# 2530 "data/maps/LittlerootTown/scripts.pory"
+# 2535 "data/maps/LittlerootTown/scripts.pory"
 	.string "Would you mind paying {RIVAL} a\n"
 	.string "visit? You remember {RIVAL}, right?\l"
 	.string "You went to the front together.\p"
@@ -5702,7 +5708,7 @@ LittlerootTown_Eventscript_Oldmanasking_Text_2:
 	.string "Perhaps you can calm her down.$"
 
 LittlerootTown_Eventscript_Oldmanasking_Text_3:
-# 2535 "data/maps/LittlerootTown/scripts.pory"
+# 2540 "data/maps/LittlerootTown/scripts.pory"
 	.string "Would you mind paying {RIVAL} a\n"
 	.string "visit? You remember {RIVAL}, right?\l"
 	.string "You went to the front together.\p"
@@ -5716,11 +5722,11 @@ LittlerootTown_Eventscript_Oldmanasking_Text_3:
 	.string "Perhaps you can calm him down.$"
 
 OldManThanks_Text_0:
-# 2552 "data/maps/LittlerootTown/scripts.pory"
+# 2557 "data/maps/LittlerootTown/scripts.pory"
 	.string "Ah, {PLAYER}!$"
 
 OldManThanks_Text_1:
-# 2562 "data/maps/LittlerootTown/scripts.pory"
+# 2567 "data/maps/LittlerootTown/scripts.pory"
 	.string "I saw {RIVAL} storming out like a\n"
 	.string "frenzied Linoone! What got into her?\p"
 	.string "Well, at least you got her to leave the\n"
@@ -5729,7 +5735,7 @@ OldManThanks_Text_1:
 	.string "take this as a form of thanks.$"
 
 OldManThanks_Text_2:
-# 2566 "data/maps/LittlerootTown/scripts.pory"
+# 2571 "data/maps/LittlerootTown/scripts.pory"
 	.string "I saw {RIVAL} storming out like a\n"
 	.string "frenzied Linoone! What got into him?\p"
 	.string "Well, at least you got him to leave the\n"
@@ -5738,39 +5744,39 @@ OldManThanks_Text_2:
 	.string "take this as a form of thanks.$"
 
 OldManThanks_Text_3:
-# 2575 "data/maps/LittlerootTown/scripts.pory"
+# 2580 "data/maps/LittlerootTown/scripts.pory"
 	.string "Obtained the Better Crutches!$"
 
 OldManThanks_Text_4:
-# 2579 "data/maps/LittlerootTown/scripts.pory"
+# 2584 "data/maps/LittlerootTown/scripts.pory"
 	.string "These are some old crutches of mine.\p"
 	.string "I noticed yours were not in the best\n"
 	.string "shape - these should help you move\l"
 	.string "around faster.$"
 
 OldManThanks_Text_5:
-# 2582 "data/maps/LittlerootTown/scripts.pory"
+# 2587 "data/maps/LittlerootTown/scripts.pory"
 	.string "Obtained the Better Arm Sling!$"
 
 OldManThanks_Text_6:
-# 2586 "data/maps/LittlerootTown/scripts.pory"
+# 2591 "data/maps/LittlerootTown/scripts.pory"
 	.string "This is an old arm sling of mine.\p"
 	.string "I noticed yours is not in the best\n"
 	.string "shape - this one should secure your arm\l"
 	.string "better, so you can move around faster.$"
 
 OldManThanks_Text_7:
-# 2589 "data/maps/LittlerootTown/scripts.pory"
+# 2594 "data/maps/LittlerootTown/scripts.pory"
 	.string "Look at you. You have gone through so\n"
 	.string "much, but you are still standing.$"
 
 OldManThanks_Text_8:
-# 2592 "data/maps/LittlerootTown/scripts.pory"
+# 2597 "data/maps/LittlerootTown/scripts.pory"
 	.string "Your parents would be proud. You came\n"
 	.string "out tough, just like them.$"
 
 OldManThanks_Text_9:
-# 2595 "data/maps/LittlerootTown/scripts.pory"
+# 2600 "data/maps/LittlerootTown/scripts.pory"
 	.string "Well, off you go now! Please, take care\n"
 	.string "out there.\p"
 	.string "You can see Hoenn is hurt after the war\n"

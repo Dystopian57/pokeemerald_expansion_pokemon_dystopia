@@ -1819,14 +1819,19 @@ LittlerootTown_Text_BirchSomethingToShowYouAtLab:
 //}
 
 mapscripts LittlerootTown_MapScripts {
-    MAP_SCRIPT_ON_TRANSITION: NoRain}
+    MAP_SCRIPT_ON_TRANSITION: NoRain
+    MAP_SCRIPT_ON_LOAD: NoRain
+    MAP_SCRIPT_ON_RESUME: NoRain}
 	
 
 script NoRain {
 
+	setstepcallback (STEP_CB_TIMED_RIPPLE)
+
 	if (var(VAR_LITTLEROOT_PHASE) > 4)
-	{setweather (WEATHER_SHADE)
-}
+	{setweather (WEATHER_SHADE)}
+
+
 
 }
 

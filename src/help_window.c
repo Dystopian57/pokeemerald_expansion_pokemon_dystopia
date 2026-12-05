@@ -22,7 +22,7 @@ static const struct WindowTemplate sHelpWindowTemplate = {
 void ShowHelpInfoWindow(struct ScriptContext *ctx)
 {
     u16 helpTutorialId = ScriptReadHalfword(ctx);
-    PlaySE(SE_RG_HELP_OPEN);
+    PlaySE(SE_SELECT);
     u32 xOffset;
     u32 yOffset;
     yOffset = 1;
@@ -53,7 +53,7 @@ void ShowHelpInfoWindow(struct ScriptContext *ctx)
 
 void HideHelpInfoWindow(void)
 {
-    PlaySE(SE_RG_HELP_CLOSE);
+    PlaySE(SE_SELECT);
     ClearStdWindowAndFrame(helpWindowId, FALSE);
     RemoveWindow(helpWindowId);
 }

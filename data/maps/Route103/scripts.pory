@@ -237,6 +237,7 @@ script RespawnFerrymapDown {
 
 script Route103Mapscriptbundle {
 
+	setstepcallback (STEP_CB_TIMED_RIPPLE)
 	//ferrymanhandling
 		//clearflag (ferryman103down)
 		//clearflag (ferryboat103down)
@@ -271,27 +272,35 @@ if(var(VAR_ROUTE103_WEATHER) == 1 || var(VAR_ROUTE103_WEATHER) == 2 || var(VAR_R
 		setvar (VAR_ROUTE103_WEATHER, 4)
 		case 4:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 5:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 6:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 7:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 8:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 9:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		case 10:
 		setweather (WEATHER_SHADE)
+		playbgm (MUS_MT_PYRE_EXTERIOR, TRUE)
 		setvar (VAR_ROUTE103_WEATHER, 0)
 		}
 		
+		endof103rainscript:
 		}
 
  
@@ -314,6 +323,7 @@ script Route103Rain1 {
 	setvar(VAR_ROUTE103_WEATHER, 2)
 	fadeoutbgm (0)
 	playbgm (MUS_STORM, TRUE)
+	goto (endof103rainscript)
 }
 
 script Route103Rain2 {
@@ -321,6 +331,7 @@ script Route103Rain2 {
 	setvar(VAR_ROUTE103_WEATHER, 3)
 	fadeoutbgm (0)
 	playbgm (MUS_STORM, TRUE)
+	goto (endof103rainscript)
 }
 
 
@@ -329,6 +340,7 @@ script Route103EndRain {
 	setvar(VAR_ROUTE103_WEATHER, 0)
 	fadeoutbgm (0)
 	playbgm (MUS_STORM, TRUE)
+	goto (endof103rainscript)
 }
 
 
