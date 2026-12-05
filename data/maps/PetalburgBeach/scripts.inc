@@ -58,3 +58,11 @@ DayNightMusicPetalburgBeach_11:
 	goto enddaynightpetalburgbeach
 	goto DayNightMusicPetalburgBeach_10
 
+
+MiningTest::
+# 31 "data/maps/PetalburgBeach/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 32 "data/maps/PetalburgBeach/scripts.pory"
+	special StartMining
+	return
+

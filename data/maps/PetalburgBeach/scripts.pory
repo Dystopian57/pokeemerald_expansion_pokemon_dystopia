@@ -26,3 +26,8 @@ script DayNightMusicPetalburgBeach {
 
 enddaynightpetalburgbeach:
 }
+
+script MiningTest {
+	fadescreen (FADE_TO_BLACK)
+	special (StartMining)
+}
