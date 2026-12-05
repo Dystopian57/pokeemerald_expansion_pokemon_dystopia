@@ -15,6 +15,7 @@
 #include "util.h"
 #include "data.h"
 #include "item.h"
+#include "palette.h"
 #include "constants/songs.h"
 
 static void Task_DoPokeballSendOutAnim(u8 taskId);
@@ -625,7 +626,7 @@ static void Task_DoPokeballSendOutAnim(u8 taskId)
     }
 
     ballId = GetBattlerPokeballItemId(battler);
-    LoadBallGfx(ballId);
+    LoadBallGfx(ballId, TRUE);
     ballSpriteId = CreateSprite(&gBallSpriteTemplates[ballId], 32, 80, 29);
     gSprites[ballSpriteId].data[0] = 0x80;
     gSprites[ballSpriteId].data[1] = 0;
@@ -1605,7 +1606,7 @@ static void SpriteCB_HitAnimHealthoxEffect(struct Sprite *sprite)
     }
 }
 
-void LoadBallGfx(u8 ballId)
+void LoadBallGfx(u8 ballId, bool8 inBattle)
 {
     u16 var;
 
@@ -1614,6 +1615,9 @@ void LoadBallGfx(u8 ballId)
         LoadCompressedSpriteSheetUsingHeap(&gBallSpriteSheets[ballId]);
         LoadSpritePalette(&gBallSpritePalettes[ballId]);
     }
+
+        if (inBattle)
+            TimeMixBattleSpritePalette(OBJ_PLTT_ID(LoadSpritePalette(&gBallSpritePalettes[ballId])));
 
     switch (ballId)
     {
