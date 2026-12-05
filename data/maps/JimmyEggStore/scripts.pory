@@ -823,7 +823,7 @@ script JimmyMcGligarSewersIdle {
     endofjimmystoreidle:
     release
 }
-
+//test
 
 script JimmyTamarakkuIdle {
 	lock
