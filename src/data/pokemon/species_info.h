@@ -261,6 +261,8 @@ const struct SpeciesInfo gSpeciesInfo[] =
         .levelUpLearnset = sPikachuSafeLevelUpLearnset,
         .teachableLearnset = sPikachuSafeTeachableLearnset,
         .eggMoveLearnset = sPikachuSafeEggMoveLearnset,
+        .amiePetZone = PET_ZONES_PIKACHU_SAFE,
+        .amieFeedZone = FEED_ZONE_PIKACHU_SAFE,
     },
 
     [SPECIES_BULBASYNTH] =

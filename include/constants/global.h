@@ -27,6 +27,7 @@
 #include "config/item.h"
 #include "config/overworld.h"
 #include "config/pokemon.h"
+#include "config/pokemon_amie.h"
 #include "config/game_corner_expansion.h"
 #include "config/summary_screen.h"
 

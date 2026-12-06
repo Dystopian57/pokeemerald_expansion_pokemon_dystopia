@@ -50,6 +50,7 @@
 #include "constants/items.h"
 #include "difficulty.h"
 #include "follower_npc.h"
+#include "amie_refresh.h"
 
 extern const u8 EventScript_ResetAllMapFlags[];
 
