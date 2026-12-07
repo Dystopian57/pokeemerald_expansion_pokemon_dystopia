@@ -5,7 +5,7 @@
   "music": "MUS_CARRIESPLEA",
   "region_map_section": "MAPSEC_WATER_PATH",
   "requires_flash": false,
-  "weather": "WEATHER_NONE",
+  "weather": "WEATHER_SHADE",
   "map_type": "MAP_TYPE_OCEAN_ROUTE",
   "allow_cycling": false,
   "allow_escaping": false,
@@ -280,6 +280,14 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "HelpWindowTest"
+    },
+    {
+      "type": "sign",
+      "x": 12,
+      "y": 14,
+      "elevation": 0,
+      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
+      "script": "CraftTutorial_EventScript_Table"
     }
   ]
 }

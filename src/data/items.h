@@ -7979,8 +7979,8 @@ const struct Item gItemsInfo[] =
 
     [ITEM_THICK_CLUB] = //EFFECTIVELY STILL A THICK CLUB
     {
-        .name = ITEM_NAME("Metal Bat"),
-        .pluralName = ITEM_PLURAL_NAME("Metal Bats"),
+        .name = ITEM_NAME("Unused Bat"),
+        .pluralName = ITEM_PLURAL_NAME("Unused Bat"),
         .price = (I_PRICE >= GEN_7) ? 1000 : 1000,
         .holdEffect = HOLD_EFFECT_THICK_CLUB,
         .description = COMPOUND_STRING(
@@ -15563,6 +15563,25 @@ const struct Item gItemsInfo[] =
         .iconPic = gItemIcon_PokeDoll,
         .iconPalette = gItemIconPalette_PokeDoll,
     },
+
+
+    [ITEM_CRAFT_BUNDLE] =
+    {
+        .name = ITEM_NAME("Craft Bundle"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "A roll-out tool kit\n"
+            "packed full of\n"
+            "crafting supplies."),
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_CraftBundle,
+        .iconPic = gItemIcon_TMCase,
+        .iconPalette = gItemIconPalette_TMCase,
+    },
+
+
+
 };
 
 #undef ITEM_NAME

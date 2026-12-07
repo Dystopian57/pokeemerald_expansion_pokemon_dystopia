@@ -1160,7 +1160,7 @@ EventScript_VsSeekerChargingDone::
 	.include "data/text/save.inc"
 	.include "data/text/birch_speech.inc"
 	.include "data/scripts/dexnav.inc"
-
+	.include "data/scripts/craft.inc"
 	.include "data/maps/LittlerootCemetery/scripts.inc"
 
 	.include "data/maps/LittlerootLabBasement/scripts.inc"
