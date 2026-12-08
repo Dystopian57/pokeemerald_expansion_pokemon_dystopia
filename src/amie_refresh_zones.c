@@ -43,6 +43,13 @@ const struct AmieZone AmieRefreshPetZones[PET_ZONES_COUNT][NUM_AMIE_PET_AREAS] =
             .topY = 120,
             .bottomY = 145,
         },
+        {   //Pet Good
+            .type = PET_TYPE_GOOD,
+            .leftX = 81,
+            .rightX = 146,
+            .topY = 61,
+            .bottomY = 143,
+        },
     }
 
 };
