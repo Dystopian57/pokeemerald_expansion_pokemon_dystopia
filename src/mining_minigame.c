@@ -1143,28 +1143,28 @@ static const struct MiningItem sMiningItemList[] =
     },
     [MININGID_HARD_STONE] =
     {
-        .itemId = ITEM_HARD_STONE,
+        .itemId = ITEM_RELIC_STATUE,
         .tag = MINING_TAG_ITEM_HARDSTONE,
         .sheet = &sSpriteSheet_ItemHardStone,
         .paldata = sItemHardStonePal,
     },
     [MININGID_REVIVE] =
     {
-        .itemId = ITEM_REVIVE,
+        .itemId = ITEM_PARK_BALL,
         .tag = MINING_TAG_ITEM_REVIVE,
         .sheet = &sSpriteSheet_ItemRevive,
         .paldata = sItemRevivePal,
     },
     [MININGID_STAR_PIECE] =
     {
-        .itemId = ITEM_STAR_PIECE,
+        .itemId = ITEM_BLACK_SLUDGE,
         .tag = MINING_TAG_ITEM_STAR_PIECE,
         .sheet = &sSpriteSheet_ItemStarPiece,
         .paldata = sItemStarPiecePal,
     },
     [MININGID_DAMP_ROCK] =
     {
-        .itemId = ITEM_DAMP_ROCK,
+        .itemId = ITEM_TOXIC_ORB,
         .tag = MINING_TAG_ITEM_DAMP_ROCK,
         .sheet = &sSpriteSheet_ItemDampRock,
         .paldata = sItemDampRockPal,
@@ -1199,105 +1199,105 @@ static const struct MiningItem sMiningItemList[] =
     },
     [MININGID_IRON_BALL] =
     {
-        .itemId = ITEM_IRON_BALL,
+        .itemId = ITEM_RELIC_VASE,
         .tag = MINING_TAG_ITEM_IRON_BALL,
         .sheet = &sSpriteSheet_ItemIronBall,
         .paldata = sItemIronBallPal,
     },
     [MININGID_REVIVE_MAX] =
     {
-        .itemId = ITEM_MAX_REVIVE,
+        .itemId = ITEM_TEACHY_TV,
         .tag = MINING_TAG_ITEM_REVIVE_MAX,
         .sheet = &sSpriteSheet_ItemReviveMax,
         .paldata = sItemReviveMaxPal,
     },
     [MININGID_EVER_STONE] =
     {
-        .itemId = ITEM_EVERSTONE,
+        .itemId = ITEM_RELIC_BAND,
         .tag = MINING_TAG_ITEM_EVER_STONE,
         .sheet = &sSpriteSheet_ItemEverStone,
         .paldata = sItemEverStonePal,
     },
     [MININGID_HEART_SCALE] =
     {
-        .itemId = ITEM_HEART_SCALE,
+        .itemId = ITEM_RELIC_CROWN,
         .tag = MINING_TAG_ITEM_HEARTSCALE,
         .sheet = &sSpriteSheet_ItemHeartScale,
         .paldata = sItemHeartScalePal,
     },
     [MININGID_OVAL_STONE] =
     {
-        .itemId = ITEM_OVAL_STONE,
+        .itemId = ITEM_WISE_GLASSES,
         .tag = MINING_TAG_ITEM_OVAL_STONE,
         .sheet = &sSpriteSheet_ItemOvalStone,
         .paldata = sItemOvalStonePal,
     },
     [MININGID_LIGHT_CLAY] =
     {
-        .itemId = ITEM_LIGHT_CLAY,
+        .itemId = ITEM_HARD_STONE,
         .tag = MINING_TAG_ITEM_LIGHT_CLAY,
         .sheet = &sSpriteSheet_ItemLightClay,
         .paldata = sItemLightClayPal,
     },
     [MININGID_HEAT_ROCK] =
     {
-        .itemId = ITEM_HEAT_ROCK,
+        .itemId = ITEM_RELIC_COPPER,
         .tag = MINING_TAG_ITEM_HEAT_ROCK,
         .sheet = &sSpriteSheet_ItemHeatRock,
         .paldata = sItemHeatRockPal,
     },
     [MININGID_ICY_ROCK] =
     {
-        .itemId = ITEM_ICY_ROCK,
+        .itemId = ITEM_RAZOR_CLAW,
         .tag = MINING_TAG_ITEM_ICY_ROCK,
         .sheet = &sSpriteSheet_ItemIcyRock,
         .paldata = sItemIcyRockPal,
     },
     [MININGID_SMOOTH_ROCK] =
     {
-        .itemId = ITEM_SMOOTH_ROCK,
+        .itemId = ITEM_HEART_SCALE,
         .tag = MINING_TAG_ITEM_SMOOTH_ROCK,
         .sheet = &sSpriteSheet_ItemSmoothRock,
         .paldata = sItemSmoothRockPal,
     },
     [MININGID_LEAF_STONE] =
     {
-        .itemId = ITEM_LEAF_STONE,
+        .itemId = ITEM_PRETTY_FEATHER,
         .tag = MINING_TAG_ITEM_LEAF_STONE,
         .sheet = &sSpriteSheet_ItemLeafStone,
         .paldata = sItemLeafStonePal,
     },
     [MININGID_FIRE_STONE] =
     {
-        .itemId = ITEM_FIRE_STONE,
+        .itemId = ITEM_FLAME_ORB,
         .tag = MINING_TAG_ITEM_FIRE_STONE,
         .sheet = &sSpriteSheet_ItemFireStone,
         .paldata = sItemFireStonePal,
     },
     [MININGID_WATER_STONE] =
     {
-        .itemId = ITEM_WATER_STONE,
+        .itemId = ITEM_BOTTLE_CAP,
         .tag = MINING_TAG_ITEM_WATER_STONE,
         .sheet = &sSpriteSheet_ItemWaterStone,
         .paldata = sItemWaterStonePal,
     },
     [MININGID_THUNDER_STONE] =
     {
-        .itemId = ITEM_THUNDER_STONE,
+        .itemId = ITEM_FULL_INCENSE,
         .tag = MINING_TAG_ITEM_THUNDER_STONE,
         .sheet = &sSpriteSheet_ItemThunderStone,
         .paldata = sItemThunderStonePal,
     },
     [MININGID_MOON_STONE] =
     {
-        .itemId = ITEM_MOON_STONE,
+        .itemId = ITEM_SHOAL_SALT,
         .tag = MINING_TAG_ITEM_MOON_STONE,
         .sheet = &sSpriteSheet_ItemMoonStone,
         .paldata = sItemMoonStonePal,
     },
     [MININGID_SUN_STONE] =
     {
-        .itemId = ITEM_SUN_STONE,
+        .itemId = ITEM_GO_GOGGLES,
         .tag = MINING_TAG_ITEM_SUN_STONE,
         .sheet = &sSpriteSheet_ItemSunStone,
         .paldata = sItemSunStonePal,
@@ -1318,7 +1318,7 @@ static const struct MiningItem sMiningItemList[] =
     },
     [MININGID_ARMOR_FOSSIL] =
     {
-        .itemId = ITEM_ARMOR_FOSSIL,
+        .itemId = ITEM_RARE_BONE,
         .tag = MINING_TAG_ITEM_ARMOR_FOSSIL,
         .sheet = &sSpriteSheet_ItemArmorFossil,
         .paldata = sItemFossilPal,
@@ -1327,40 +1327,38 @@ static const struct MiningItem sMiningItemList[] =
 
 static const enum MiningId sItemRarityTable_Common[] =
 {
-    MININGID_HEART_SCALE,
-    MININGID_RED_SHARD,
-    MININGID_BLUE_SHARD,
-    MININGID_YELLOW_SHARD,
-    MININGID_GREEN_SHARD,
+    MININGID_HEART_SCALE, //BOTTLE CAP, ITEM_RELIC_CROWN
+    MININGID_IRON_BALL, //IRON BARREL, ITEM_RELIC_VASE
+    MININGID_HARD_STONE, //TRASH BAG, ITEM_RELIC_STATUE
+    MININGID_REVIVE_MAX, //BROKEN TV, ITEM_TEACHY_TV
+    MININGID_EVER_STONE, //PILLED FABRIC, ITEM_RELIC_BAND
+    MININGID_STAR_PIECE, //POKÉDUNG, ITEM_BLACK_SLUDGE
 };
-
 static const enum MiningId sItemRarityTable_Uncommon[] =
 {
-    MININGID_IRON_BALL,
-    MININGID_HARD_STONE,
-    MININGID_REVIVE,
-    MININGID_EVER_STONE,
+    MININGID_RED_SHARD, //COPPER SCAP
+    MININGID_BLUE_SHARD, //IRON SCRAP
+    MININGID_YELLOW_SHARD, //PLASTIC SCRAP
+    MININGID_GREEN_SHARD, //LEAD SCRAP
+    MININGID_DAMP_ROCK, //MOLDY BREAD, ITEM_TOXIC_ORB
+    MININGID_REVIVE, //POKEBALL, ITEM_PARK_BALL
+    MININGID_HEAT_ROCK, //AMMO SHELLS, ITEM_RELIC_COPPER
+    MININGID_OVAL_STONE, //CRACKED GLASSES, ITEM_WISE_GLASSES
+    MININGID_ICY_ROCK, //BROKEN BOTTLE, ITEM_RAZOR_CLAW
+    MININGID_FIRE_STONE, //LEAKY LIGHTER, ITEM_FIRE_ORB
 };
-
 static const enum MiningId sItemRarityTable_Rare[] =
-{
-    MININGID_STAR_PIECE,
-    MININGID_DAMP_ROCK,
-    MININGID_HEAT_ROCK,
-    MININGID_REVIVE_MAX,
-    MININGID_OVAL_STONE,
-    MININGID_LIGHT_CLAY,
-    MININGID_ICY_ROCK,
-    MININGID_SMOOTH_ROCK,
-    MININGID_LEAF_STONE,
-    MININGID_FIRE_STONE,
-    MININGID_WATER_STONE,
-    MININGID_THUNDER_STONE,
-    MININGID_MOON_STONE,
-    MININGID_SUN_STONE,
-    MININGID_ODD_KEY_STONE,
-    MININGID_SKULL_FOSSIL,
-    MININGID_ARMOR_FOSSIL,
+{    
+    MININGID_SKULL_FOSSIL, //Pokémon skull, ITEM_SKULL_FOSSIL
+    MININGID_ARMOR_FOSSIL, //Pokémon bone, ITEM_BONE
+    MININGID_THUNDER_STONE, //GBA, ITEM_FULL_INCENSE
+    MININGID_LEAF_STONE, //DIRTY FEATHER, ITEM_PRETTY_FEATHER
+    MININGID_SMOOTH_ROCK, //SPICY MAGAZINE, ITEM_HEART_SCALE
+    MININGID_LIGHT_CLAY, //ASPHALT CHUNK, ITEM_HARD_STONE
+    MININGID_WATER_STONE, //SERVICE MEDAL, ITEM_BOTTLE_CAP
+    MININGID_MOON_STONE, //OLD RICE, ITEM_SHOAL_SALT
+    MININGID_SUN_STONE, //HAZARD MASK, ITEM_SAFETY_GOGGLES
+    MININGID_ODD_KEY_STONE, //FEEBAS KEYCHAIN, ITEM_ODD_KEYSTONE
 };
 
 static u32 MiningUtil_GetTotalTileAmount(enum MiningId itemId)

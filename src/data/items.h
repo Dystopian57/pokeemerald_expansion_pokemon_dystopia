@@ -2929,7 +2929,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_DecidiumZ,
     },
 
-    [ITEM_SHOAL_SALT] =
+    [ITEM_SHOAL_SALT] = //wailmer rice
     {
         .name = ITEM_NAME("Shoal Salt"),
         .price = 20,
@@ -2942,7 +2942,7 @@ const struct Item gItemsInfo[] =
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .flingPower = 30,
-        .iconPic = gItemIcon_Powder,
+        .iconPic = gItemIcon_Beedrillite,
         .iconPalette = gItemIconPalette_ShoalSalt,
     },
 
@@ -3031,7 +3031,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_GreenShard,
     },
 
-    [ITEM_HEART_SCALE] =
+    [ITEM_HEART_SCALE] = //porn mag / spicy magazine
     {
         .name = ITEM_NAME("Heart Scale"),
         .price = 100,
@@ -3089,7 +3089,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Bone,
     },
 
-    [ITEM_ODD_KEYSTONE] =
+    [ITEM_ODD_KEYSTONE] = //Feebas Keychain
     {
         .name = ITEM_NAME("Odd Keystone"),
         .price = 2100,
@@ -3103,7 +3103,7 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .flingPower = 80,
         .iconPic = gItemIcon_OddKeystone,
-        .iconPalette = gItemIconPalette_OddKeystone,
+        .iconPalette = gItemIconPalette_HeartScale,
     },
 
     [ITEM_PRETTY_FEATHER] =
@@ -3124,7 +3124,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_PrettyFeather,
     },
 
-    [ITEM_RELIC_COPPER] =
+    [ITEM_RELIC_COPPER] = //BULLET CASKETS
     {
         .name = ITEM_NAME("Relic Copper"),
         .price = 0,
@@ -3141,7 +3141,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_RelicCopper,
     },
 
-    [ITEM_RELIC_SILVER] =
+    [ITEM_RELIC_SILVER] = 
     {
         .name = ITEM_NAME("Relic Silver"),
         .price = 0,
@@ -3175,9 +3175,9 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_RelicGold,
     },
 
-    [ITEM_RELIC_VASE] =
+    [ITEM_RELIC_VASE] = //Iron Barrel
     {
-        .name = ITEM_NAME("Relic Vase"),
+        .name = ITEM_NAME("Iron Barrel"),
         .price = 0,
         .description = COMPOUND_STRING(
             "A vase made long\n"
@@ -3192,7 +3192,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Relics,
     },
 
-    [ITEM_RELIC_BAND] =
+    [ITEM_RELIC_BAND] = //pilled fabric
     {
         .name = ITEM_NAME("Relic Band"),
         .price = 0,
@@ -3209,7 +3209,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Relics,
     },
 
-    [ITEM_RELIC_STATUE] =
+    [ITEM_RELIC_STATUE] = //trash bag
     {
         .name = ITEM_NAME("Relic Statue"),
         .price = 0,
@@ -3226,7 +3226,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_Relics,
     },
 
-    [ITEM_RELIC_CROWN] =
+    [ITEM_RELIC_CROWN] = //bottle cap
     {
         .name = ITEM_NAME("Relic Crown"),
         .price = 0,
@@ -3388,7 +3388,7 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_ArmorFossil,
     },
 
-    [ITEM_SKULL_FOSSIL] =
+    [ITEM_SKULL_FOSSIL] = //POKÉMON SKULL
     {
         .name = ITEM_NAME("Skull Fossil"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
@@ -9764,13 +9764,13 @@ const struct Item gItemsInfo[] =
 
     [ITEM_WISE_GLASSES] =
     {
-        .name = ITEM_NAME("Broken Glasses"),
-        .pluralName = ITEM_PLURAL_NAME("Broken Glasses"),
+        .name = ITEM_NAME("Cracked Glasses"),
+        .pluralName = ITEM_PLURAL_NAME("Cracked Glasses"),
         .price = (I_PRICE >= GEN_9) ? 1000 : ((I_PRICE >= GEN_7) ? 1000 : 1000),
         .holdEffect = HOLD_EFFECT_WISE_GLASSES,
         .holdEffectParam = 10,
         .description = COMPOUND_STRING(
-            "Broken spectacles\n"
+            "Cracked spectacles\n"
             "that up the power\n"
             "of special moves."),
         .pocket = POCKET_ITEMS,
@@ -9947,16 +9947,10 @@ const struct Item gItemsInfo[] =
 
     },
 
-    [ITEM_IRON_BALL] =
+    [ITEM_IRON_BALL] = //Bulky Backpack
     {
-        .name = ITEM_NAME("Iron Ball"),
-    #if I_PRICE >= GEN_9
-        .price = 20000,
-    #elif I_PRICE >= GEN_7
-        .price = 4000,
-    #else
-        .price = 200,
-    #endif
+        .name = ITEM_NAME("Bulky Backpack"),
+        .price = 3000,
         .holdEffect = HOLD_EFFECT_IRON_BALL,
         .description = COMPOUND_STRING(
             "Cuts Speed and\n"
@@ -10018,8 +10012,8 @@ const struct Item gItemsInfo[] =
 
     [ITEM_BLACK_SLUDGE] =
     {
-        .name = ITEM_NAME("Strange Grime"),
-        .pluralName = ITEM_PLURAL_NAME("Strange Grimes"),
+        .name = ITEM_NAME("Pokédung"),
+        .pluralName = ITEM_PLURAL_NAME("Pokédung"),
         .price = (I_PRICE >= GEN_9) ? 10000 : ((I_PRICE >= GEN_7) ? 4000 : 200),
         .holdEffect = HOLD_EFFECT_BLACK_SLUDGE,
         .description = COMPOUND_STRING(
@@ -10032,7 +10026,7 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .flingPower = 30,
         .iconPic = gItemIcon_BlackSludge,
-        .iconPalette = gItemIconPalette_BlackSludge,
+        .iconPalette = gItemIconPalette_RelicCopper,
     },
 
     [ITEM_GRIP_CLAW] =
@@ -10604,12 +10598,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_UTILITY_UMBRELLA] =
     {
-        .name = ITEM_NAME("Fiber Hood"),
-        .pluralName = ITEM_PLURAL_NAME("Fiber Hoods"),
+        .name = ITEM_NAME("Hazmat Suit"),
+        .pluralName = ITEM_PLURAL_NAME("Hazmat Suits"),
         .price = (I_PRICE >= GEN_9) ? 1000 : 1000,
         .holdEffect = HOLD_EFFECT_UTILITY_UMBRELLA,
         .description = COMPOUND_STRING(
-            "An umbrella that\n"
+            "An suit that\n"
             "protects from\n"
             "weather effects."),
         .pocket = POCKET_ITEMS,

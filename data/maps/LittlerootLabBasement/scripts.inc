@@ -5451,8 +5451,8 @@ AideeBasementIdleTalk_Text_84:
 
 AideeBasementIdleTalk_Text_85:
 # 936 "data/maps/LittlerootLabBasement/scripts.pory"
-	.string "Which you have - excellent! Now, let's\n"
-	.string "see that Shiitako!$"
+	.string "Which you have - wow... what one does\n"
+	.string "for Pokémon, hey? Let's do this!$"
 
 AideeBasementIdleTalk_Text_86:
 # 955 "data/maps/LittlerootLabBasement/scripts.pory"
