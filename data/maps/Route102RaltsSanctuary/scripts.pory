@@ -688,6 +688,13 @@ script SanctumVeriwoodo {
 }
 
 
+script WailmerPailSanctum {
+	lock
+	finditem (ITEM_WAILMER_PAIL)
+	releaseall
+}
+
+
 //if Wartz defeated, Scientist throws ball, givemon.
 
 

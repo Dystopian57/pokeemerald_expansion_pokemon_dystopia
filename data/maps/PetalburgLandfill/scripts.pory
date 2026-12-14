@@ -60,6 +60,36 @@ script PetalburgLandfillEndFog {
 }
 
 
+script ScavengingSpot {
+
+
+    if (checkitem (ITEM_GRACIDEA)  == FALSE)
+	{msgbox(format("The container wall looks damaged...")) }
+
+    if (checkitem (ITEM_GRACIDEA)  == TRUE)
+	{msgbox(format("The container wall looks damaged... it could be broken to
+	scavenge from it.
+	\pUse the Scavenging Kit?"))
+	
+		dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+		if (var(VAR_RESULT) == 0) {
+		fadescreen (FADE_TO_BLACK)
+		special (StartMining)
+		}
+
+		if (var(VAR_RESULT) == 1) {
+		goto (endofscavenging)
+		}
+
+	 }
+
+
+
+	endofscavenging:
+	release
+}
+
 script PetalburgScrapyardTruck1Pointer  {
 
 	lock

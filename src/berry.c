@@ -2215,6 +2215,11 @@ void Bag_ChooseMulch(void)
     SetMainCallback2(CB2_ChooseMulch);
 }
 
+void Bag_ChooseScrapMaterial(void)
+{
+    SetMainCallback2(CB2_ChooseScrapMaterial);
+}
+
 void ObjectEventInteractionPlantBerryTree(void)
 {
     u8 berry = ItemIdToBerryType(gSpecialVar_ItemId);
@@ -2341,6 +2346,15 @@ bool8 PlayerHasMulch(void)
     if (CheckBagHasItem(ITEM_BOOST_MULCH, 1))
         return TRUE;
     if (CheckBagHasItem(ITEM_AMAZE_MULCH, 1))
+        return TRUE;
+    return FALSE;
+}
+
+bool8 PlayerHasScrapMaterial(void)
+{
+    if (CheckBagHasItem(ITEM_RELIC_STATUE, 1))
+        return TRUE;
+    if (CheckBagHasItem(ITEM_RELIC_VASE, 1))
         return TRUE;
     return FALSE;
 }

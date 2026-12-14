@@ -1142,6 +1142,16 @@ SanctumVeriwoodo_10:
 	goto SanctumVeriwoodo_1
 
 
+WailmerPailSanctum::
+# 692 "data/maps/Route102RaltsSanctuary/scripts.pory"
+	lock
+# 693 "data/maps/Route102RaltsSanctuary/scripts.pory"
+	finditem ITEM_WAILMER_PAIL
+# 694 "data/maps/Route102RaltsSanctuary/scripts.pory"
+	releaseall
+	return
+
+
 # 35 "data/maps/Route102RaltsSanctuary/scripts.pory"
 GreenSanctumScientistWartzFind_Movement_0:
 # 35 "data/maps/Route102RaltsSanctuary/scripts.pory"

@@ -91,295 +91,629 @@ PetalburgBikeShopMapscriptBundle_22:
 	return
 
 
-PetalburgHardwareStoreCustomer::
+HardwareStoreDesynthRecipeSign::
 # 43 "data/maps/PetalburgBikeShop/scripts.pory"
-	lock
-# 44 "data/maps/PetalburgBikeShop/scripts.pory"
-	applymovement 3, PetalburgHardwareStoreCustomer_Movement_0
-# 45 "data/maps/PetalburgBikeShop/scripts.pory"
-	msgbox PetalburgHardwareStoreCustomer_Text_0
-# 48 "data/maps/PetalburgBikeShop/scripts.pory"
-	applymovement 3, PetalburgHardwareStoreCustomer_Movement_1
+	helpwindow HELP_DESYNTH_RECIPES
+	return
+
+
+GiveitemsinHardwareStore::
 # 49 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_DAMP_MULCH
+	return
+
+
+DesynthTest::
+# 54 "data/maps/PetalburgBikeShop/scripts.pory"
+	lock
+# 55 "data/maps/PetalburgBikeShop/scripts.pory"
+	specialvar VAR_RESULT, PlayerHasScrapMaterial
+# 57 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq DesynthTest_2
+DesynthTest_1:
+# 103 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_ITEM_ID, ITEM_RELIC_VASE
+	goto_if_eq DesynthTest_5
+DesynthTest_4:
+# 142 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_ITEM_ID, ITEM_TEACHY_TV
+	goto_if_eq DesynthTest_11
+DesynthTest_10:
+# 186 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_ITEM_ID, ITEM_RELIC_COPPER
+	goto_if_eq DesynthTest_19
+DesynthTest_18:
+# 225 "data/maps/PetalburgBikeShop/scripts.pory"
+	goto endofdesynth
+# 227 "data/maps/PetalburgBikeShop/scripts.pory"
+NoScrapMaterial:
+# 228 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_10
+# 229 "data/maps/PetalburgBikeShop/scripts.pory"
+endofdesynth:
+# 230 "data/maps/PetalburgBikeShop/scripts.pory"
+	release
+	end
+
+DesynthTest_2:
+# 58 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_0
+# 59 "data/maps/PetalburgBikeShop/scripts.pory"
+	fadescreenswapbuffers FADE_TO_BLACK
+# 60 "data/maps/PetalburgBikeShop/scripts.pory"
+	special Bag_ChooseScrapMaterial
+# 61 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitstate
+# 62 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_ITEM_ID, 0
+	goto_if_eq DesynthTest_8
+DesynthTest_7:
+# 66 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_ITEM_ID, ITEM_RELIC_STATUE
+	goto_if_eq DesynthTest_16
+	goto DesynthTest_1
+
+DesynthTest_5:
+# 105 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_7
+# 107 "data/maps/PetalburgBikeShop/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, DesynthTest_Text_2, DesynthTest_Text_3, DesynthTest_Text_4, DesynthTest_Text_5, DesynthTest_Text_6
+# 114 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq DesynthTest_14
+DesynthTest_13:
+# 136 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitmessage
+# 137 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitbuttonpress
+# 138 "data/maps/PetalburgBikeShop/scripts.pory"
+	removeitem VAR_ITEM_ID
+# 139 "data/maps/PetalburgBikeShop/scripts.pory"
+	goto endofdesynth
+	goto DesynthTest_4
+
+DesynthTest_8:
+# 63 "data/maps/PetalburgBikeShop/scripts.pory"
+	goto NoScrapMaterial
+	goto DesynthTest_7
+
+DesynthTest_11:
+# 144 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_8
+# 146 "data/maps/PetalburgBikeShop/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, DesynthTest_Text_2, DesynthTest_Text_3, DesynthTest_Text_4, DesynthTest_Text_5, DesynthTest_Text_6
+# 153 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq DesynthTest_22
+DesynthTest_21:
+# 180 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitmessage
+# 181 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitbuttonpress
+# 182 "data/maps/PetalburgBikeShop/scripts.pory"
+	removeitem VAR_ITEM_ID
+# 183 "data/maps/PetalburgBikeShop/scripts.pory"
+	goto endofdesynth
+	goto DesynthTest_10
+
+DesynthTest_14:
+# 115 "data/maps/PetalburgBikeShop/scripts.pory"
+	closemessage
+# 116 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_UNLOCK
+# 117 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 118 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 119 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_UNLOCK
+# 120 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 121 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 123 "data/maps/PetalburgBikeShop/scripts.pory"
+	random 2
+# 124 "data/maps/PetalburgBikeShop/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 125 "data/maps/PetalburgBikeShop/scripts.pory"
+	switch VAR_RESULT
+# 127 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 0, DesynthTest_25
+# 129 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 1, DesynthTest_26
+# 131 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 2, DesynthTest_27
+	goto DesynthTest_13
+
+DesynthTest_16:
+# 67 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_1
+# 69 "data/maps/PetalburgBikeShop/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, DesynthTest_Text_2, DesynthTest_Text_3, DesynthTest_Text_4, DesynthTest_Text_5, DesynthTest_Text_6
+# 76 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq DesynthTest_29
+DesynthTest_28:
+# 97 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitmessage
+# 98 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitbuttonpress
+# 99 "data/maps/PetalburgBikeShop/scripts.pory"
+	removeitem VAR_ITEM_ID
+	goto DesynthTest_1
+
+DesynthTest_19:
+# 188 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox DesynthTest_Text_9
+# 190 "data/maps/PetalburgBikeShop/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, DesynthTest_Text_2, DesynthTest_Text_3, DesynthTest_Text_4, DesynthTest_Text_5, DesynthTest_Text_6
+# 197 "data/maps/PetalburgBikeShop/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq DesynthTest_32
+DesynthTest_31:
+# 219 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitmessage
+# 220 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitbuttonpress
+# 221 "data/maps/PetalburgBikeShop/scripts.pory"
+	removeitem VAR_ITEM_ID
+# 222 "data/maps/PetalburgBikeShop/scripts.pory"
+	goto endofdesynth
+	goto DesynthTest_18
+
+DesynthTest_22:
+# 154 "data/maps/PetalburgBikeShop/scripts.pory"
+	closemessage
+# 155 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_ICE_BREAK
+# 156 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 157 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 158 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_M_BRICK_BREAK
+# 159 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 160 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 164 "data/maps/PetalburgBikeShop/scripts.pory"
+	random 2
+# 165 "data/maps/PetalburgBikeShop/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 166 "data/maps/PetalburgBikeShop/scripts.pory"
+	switch VAR_RESULT
+# 168 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 0, DesynthTest_36
+# 170 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 1, DesynthTest_37
+# 172 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 2, DesynthTest_38
+DesynthTest_34:
+# 176 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_GREEN_SHARD, 2
+# 177 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_YELLOW_SHARD, 1
+	goto DesynthTest_21
+
+DesynthTest_25:
+# 128 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_BLUE_SHARD, 3
+	goto DesynthTest_13
+
+DesynthTest_26:
+# 130 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_BLUE_SHARD, 4
+	goto DesynthTest_13
+
+DesynthTest_27:
+# 132 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_BLUE_SHARD, 5
+	goto DesynthTest_13
+
+DesynthTest_29:
+# 77 "data/maps/PetalburgBikeShop/scripts.pory"
+	closemessage
+# 78 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_M_SCRATCH
+# 79 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 80 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 81 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_M_SCRATCH
+# 82 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 83 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 85 "data/maps/PetalburgBikeShop/scripts.pory"
+	random 2
+# 86 "data/maps/PetalburgBikeShop/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 87 "data/maps/PetalburgBikeShop/scripts.pory"
+	switch VAR_RESULT
+# 89 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 0, DesynthTest_40
+# 91 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 1, DesynthTest_41
+# 93 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 2, DesynthTest_42
+	goto DesynthTest_28
+
+DesynthTest_32:
+# 198 "data/maps/PetalburgBikeShop/scripts.pory"
+	closemessage
+# 199 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_UNLOCK
+# 200 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 201 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 202 "data/maps/PetalburgBikeShop/scripts.pory"
+	playse SE_UNLOCK
+# 203 "data/maps/PetalburgBikeShop/scripts.pory"
+	call ScrapShake
+# 204 "data/maps/PetalburgBikeShop/scripts.pory"
+	waitse
+# 206 "data/maps/PetalburgBikeShop/scripts.pory"
+	random 1
+# 207 "data/maps/PetalburgBikeShop/scripts.pory"
+	copyvar VAR_TEMP_1, VAR_RESULT
+# 208 "data/maps/PetalburgBikeShop/scripts.pory"
+	switch VAR_RESULT
+# 210 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 0, DesynthTest_45
+# 212 "data/maps/PetalburgBikeShop/scripts.pory"
+	case 1, DesynthTest_46
+DesynthTest_43:
+# 216 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_RED_SHARD, 1
+	goto DesynthTest_31
+
+DesynthTest_36:
+# 169 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_RED_SHARD, 3
+	goto DesynthTest_34
+
+DesynthTest_37:
+# 171 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_RED_SHARD, 4
+	goto DesynthTest_34
+
+DesynthTest_38:
+# 173 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_RED_SHARD, 5
+	goto DesynthTest_34
+
+DesynthTest_40:
+# 90 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_YELLOW_SHARD, 3
+	goto DesynthTest_28
+
+DesynthTest_41:
+# 92 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_YELLOW_SHARD, 4
+	goto DesynthTest_28
+
+DesynthTest_42:
+# 94 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_YELLOW_SHARD, 5
+	goto DesynthTest_28
+
+DesynthTest_45:
+# 211 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_GREEN_SHARD, 2
+	goto DesynthTest_43
+
+DesynthTest_46:
+# 213 "data/maps/PetalburgBikeShop/scripts.pory"
+	giveitem ITEM_GREEN_SHARD, 3
+	goto DesynthTest_43
+
+
+ScrapShake::
+# 236 "data/maps/PetalburgBikeShop/scripts.pory"
+	setvar VAR_0x8004, 2
+# 237 "data/maps/PetalburgBikeShop/scripts.pory"
+	setvar VAR_0x8005, 6
+# 238 "data/maps/PetalburgBikeShop/scripts.pory"
+	setvar VAR_0x8006, 4
+# 239 "data/maps/PetalburgBikeShop/scripts.pory"
+	setvar VAR_0x8007, 4
+# 240 "data/maps/PetalburgBikeShop/scripts.pory"
+	special ShakeCamera
+	return
+
+
+PetalburgHardwareStoreCustomer::
+# 244 "data/maps/PetalburgBikeShop/scripts.pory"
+	lock
+# 245 "data/maps/PetalburgBikeShop/scripts.pory"
+	applymovement 3, PetalburgHardwareStoreCustomer_Movement_0
+# 246 "data/maps/PetalburgBikeShop/scripts.pory"
+	msgbox PetalburgHardwareStoreCustomer_Text_0
+# 249 "data/maps/PetalburgBikeShop/scripts.pory"
+	applymovement 3, PetalburgHardwareStoreCustomer_Movement_1
+# 250 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitmovement 3
-# 50 "data/maps/PetalburgBikeShop/scripts.pory"
+# 251 "data/maps/PetalburgBikeShop/scripts.pory"
 	releaseall
 	return
 
 
 PetalburgHardwareStoreGasCylinder::
-# 54 "data/maps/PetalburgBikeShop/scripts.pory"
+# 255 "data/maps/PetalburgBikeShop/scripts.pory"
 	lock
-# 55 "data/maps/PetalburgBikeShop/scripts.pory"
+# 256 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreGasCylinder_Text_0
-# 56 "data/maps/PetalburgBikeShop/scripts.pory"
+# 257 "data/maps/PetalburgBikeShop/scripts.pory"
 	releaseall
 	return
 
 
 PetalburgHardwareSidneyCar::
-# 60 "data/maps/PetalburgBikeShop/scripts.pory"
+# 261 "data/maps/PetalburgBikeShop/scripts.pory"
 	lock
-# 61 "data/maps/PetalburgBikeShop/scripts.pory"
+# 262 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareSidneyCar_Text_0
-# 62 "data/maps/PetalburgBikeShop/scripts.pory"
+# 263 "data/maps/PetalburgBikeShop/scripts.pory"
 	releaseall
 	return
 
 
 PetalburgHardwareSidneyCarMechanic::
-# 66 "data/maps/PetalburgBikeShop/scripts.pory"
+# 267 "data/maps/PetalburgBikeShop/scripts.pory"
 	lock
-# 67 "data/maps/PetalburgBikeShop/scripts.pory"
+# 268 "data/maps/PetalburgBikeShop/scripts.pory"
 	applymovement 2, PetalburgHardwareStoreCustomer_Movement_0
-# 68 "data/maps/PetalburgBikeShop/scripts.pory"
+# 269 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareSidneyCarMechanic_Text_0
-# 70 "data/maps/PetalburgBikeShop/scripts.pory"
+# 271 "data/maps/PetalburgBikeShop/scripts.pory"
 	applymovement 2, PetalburgHardwareStoreCustomer_Movement_1
-# 71 "data/maps/PetalburgBikeShop/scripts.pory"
+# 272 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitmovement 2
-# 72 "data/maps/PetalburgBikeShop/scripts.pory"
+# 273 "data/maps/PetalburgBikeShop/scripts.pory"
 	releaseall
 	return
 
 
 PetalburgHardwareStoreClerk::
-# 76 "data/maps/PetalburgBikeShop/scripts.pory"
+# 277 "data/maps/PetalburgBikeShop/scripts.pory"
 	lock
-# 77 "data/maps/PetalburgBikeShop/scripts.pory"
+# 278 "data/maps/PetalburgBikeShop/scripts.pory"
 	applymovement 1, PetalburgHardwareStoreCustomer_Movement_0
-# 79 "data/maps/PetalburgBikeShop/scripts.pory"
+# 280 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_set hardwarestoregaveintro, PetalburgHardwareStoreClerk_2
-# 84 "data/maps/PetalburgBikeShop/scripts.pory"
+# 285 "data/maps/PetalburgBikeShop/scripts.pory"
 	setflag hardwarestoregaveintro
-# 85 "data/maps/PetalburgBikeShop/scripts.pory"
+# 286 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_unset foughtwarehousescavenger2, PetalburgHardwareStoreClerk_10
 PetalburgHardwareStoreClerk_8:
-# 92 "data/maps/PetalburgBikeShop/scripts.pory"
+# 293 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_set foughtwarehousescavenger2, PetalburgHardwareStoreClerk_18
 PetalburgHardwareStoreClerk_16:
-# 102 "data/maps/PetalburgBikeShop/scripts.pory"
+# 303 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_set foughtwarehousescavenger2, PetalburgHardwareStoreClerk_25
 PetalburgHardwareStoreClerk_1:
-# 119 "data/maps/PetalburgBikeShop/scripts.pory"
+# 320 "data/maps/PetalburgBikeShop/scripts.pory"
 hardwarestoreclerknormalintro:
-# 120 "data/maps/PetalburgBikeShop/scripts.pory"
+# 321 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_5
-# 121 "data/maps/PetalburgBikeShop/scripts.pory"
+# 322 "data/maps/PetalburgBikeShop/scripts.pory"
 hardwarestoreclerkoffer:
-# 123 "data/maps/PetalburgBikeShop/scripts.pory"
+# 324 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 0
 	goto_if_eq PetalburgHardwareStoreClerk_6
 PetalburgHardwareStoreClerk_5:
-# 126 "data/maps/PetalburgBikeShop/scripts.pory"
+# 327 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 1
 	goto_if_eq PetalburgHardwareStoreClerk_14
 PetalburgHardwareStoreClerk_13:
-# 129 "data/maps/PetalburgBikeShop/scripts.pory"
+# 330 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 2
 	goto_if_eq PetalburgHardwareStoreClerk_22
 PetalburgHardwareStoreClerk_21:
-# 132 "data/maps/PetalburgBikeShop/scripts.pory"
+# 333 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 3
 	goto_if_eq PetalburgHardwareStoreClerk_29
 PetalburgHardwareStoreClerk_28:
-# 135 "data/maps/PetalburgBikeShop/scripts.pory"
+# 336 "data/maps/PetalburgBikeShop/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHardwareStoreClerk_Text_10, PetalburgHardwareStoreClerk_Text_11, PetalburgHardwareStoreClerk_Text_12, PetalburgHardwareStoreClerk_Text_13
-# 136 "data/maps/PetalburgBikeShop/scripts.pory"
+# 337 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHardwareStoreClerk_35
 PetalburgHardwareStoreClerk_34:
-# 140 "data/maps/PetalburgBikeShop/scripts.pory"
+# 341 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHardwareStoreClerk_41
 PetalburgHardwareStoreClerk_40:
-# 144 "data/maps/PetalburgBikeShop/scripts.pory"
+# 345 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq PetalburgHardwareStoreClerk_44
 PetalburgHardwareStoreClerk_43:
-# 318 "data/maps/PetalburgBikeShop/scripts.pory"
+# 519 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq PetalburgHardwareStoreClerk_47
 PetalburgHardwareStoreClerk_46:
-# 323 "data/maps/PetalburgBikeShop/scripts.pory"
+# 524 "data/maps/PetalburgBikeShop/scripts.pory"
 endofhardwarestoreclerk:
-# 325 "data/maps/PetalburgBikeShop/scripts.pory"
+# 526 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_37
-# 326 "data/maps/PetalburgBikeShop/scripts.pory"
+# 527 "data/maps/PetalburgBikeShop/scripts.pory"
 releaseendofhardwarestoreclerk:
-# 328 "data/maps/PetalburgBikeShop/scripts.pory"
+# 529 "data/maps/PetalburgBikeShop/scripts.pory"
 	applymovement 1, PetalburgHardwareStoreClerk_Movement_0
-# 329 "data/maps/PetalburgBikeShop/scripts.pory"
+# 530 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitmovement 1
-# 331 "data/maps/PetalburgBikeShop/scripts.pory"
+# 532 "data/maps/PetalburgBikeShop/scripts.pory"
 	release
 	return
 
 PetalburgHardwareStoreClerk_2:
-# 81 "data/maps/PetalburgBikeShop/scripts.pory"
+# 282 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto hardwarestoreclerknormalintro
 	goto PetalburgHardwareStoreClerk_1
 
 PetalburgHardwareStoreClerk_6:
-# 124 "data/maps/PetalburgBikeShop/scripts.pory"
+# 325 "data/maps/PetalburgBikeShop/scripts.pory"
 	bufferstring STR_VAR_1, PetalburgHardwareStoreClerk_Text_6
 	goto PetalburgHardwareStoreClerk_5
 
 PetalburgHardwareStoreClerk_9:
-# 87 "data/maps/PetalburgBikeShop/scripts.pory"
+# 288 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_0
-# 88 "data/maps/PetalburgBikeShop/scripts.pory"
+# 289 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto hardwarestoreclerkoffer
 	goto PetalburgHardwareStoreClerk_8
 
 PetalburgHardwareStoreClerk_10:
-# 85 "data/maps/PetalburgBikeShop/scripts.pory"
+# 286 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_unset scavengergivesobjectspotter, PetalburgHardwareStoreClerk_9
 	goto PetalburgHardwareStoreClerk_8
 
 PetalburgHardwareStoreClerk_14:
-# 127 "data/maps/PetalburgBikeShop/scripts.pory"
+# 328 "data/maps/PetalburgBikeShop/scripts.pory"
 	bufferstring STR_VAR_1, PetalburgHardwareStoreClerk_Text_7
 	goto PetalburgHardwareStoreClerk_13
 
 PetalburgHardwareStoreClerk_17:
-# 95 "data/maps/PetalburgBikeShop/scripts.pory"
+# 296 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_1
-# 98 "data/maps/PetalburgBikeShop/scripts.pory"
+# 299 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto hardwarestoreclerkoffer
 	goto PetalburgHardwareStoreClerk_16
 
 PetalburgHardwareStoreClerk_18:
-# 92 "data/maps/PetalburgBikeShop/scripts.pory"
+# 293 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_unset scavengergivesobjectspotter, PetalburgHardwareStoreClerk_17
 	goto PetalburgHardwareStoreClerk_16
 
 PetalburgHardwareStoreClerk_22:
-# 130 "data/maps/PetalburgBikeShop/scripts.pory"
+# 331 "data/maps/PetalburgBikeShop/scripts.pory"
 	bufferstring STR_VAR_1, PetalburgHardwareStoreClerk_Text_8
 	goto PetalburgHardwareStoreClerk_21
 
 PetalburgHardwareStoreClerk_24:
-# 104 "data/maps/PetalburgBikeShop/scripts.pory"
+# 305 "data/maps/PetalburgBikeShop/scripts.pory"
 	checkplayergender
-# 105 "data/maps/PetalburgBikeShop/scripts.pory"
+# 306 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PetalburgHardwareStoreClerk_32
 PetalburgHardwareStoreClerk_31:
-# 109 "data/maps/PetalburgBikeShop/scripts.pory"
+# 310 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, FEMALE
 	goto_if_eq PetalburgHardwareStoreClerk_38
 PetalburgHardwareStoreClerk_37:
-# 113 "data/maps/PetalburgBikeShop/scripts.pory"
+# 314 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_4
-# 115 "data/maps/PetalburgBikeShop/scripts.pory"
+# 316 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto hardwarestoreclerkoffer
 	goto PetalburgHardwareStoreClerk_1
 
 PetalburgHardwareStoreClerk_25:
-# 102 "data/maps/PetalburgBikeShop/scripts.pory"
+# 303 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto_if_set scavengergivesobjectspotter, PetalburgHardwareStoreClerk_24
 	goto PetalburgHardwareStoreClerk_1
 
 PetalburgHardwareStoreClerk_29:
-# 133 "data/maps/PetalburgBikeShop/scripts.pory"
+# 334 "data/maps/PetalburgBikeShop/scripts.pory"
 	bufferstring STR_VAR_1, PetalburgHardwareStoreClerk_Text_9
 	goto PetalburgHardwareStoreClerk_28
 
 PetalburgHardwareStoreClerk_32:
-# 106 "data/maps/PetalburgBikeShop/scripts.pory"
+# 307 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_2
 	goto PetalburgHardwareStoreClerk_31
 
 PetalburgHardwareStoreClerk_35:
-# 137 "data/maps/PetalburgBikeShop/scripts.pory"
+# 338 "data/maps/PetalburgBikeShop/scripts.pory"
 	pokemart PetalburgHardwareStoreItemOffer
 	goto PetalburgHardwareStoreClerk_34
 
 PetalburgHardwareStoreClerk_38:
-# 110 "data/maps/PetalburgBikeShop/scripts.pory"
+# 311 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_3
 	goto PetalburgHardwareStoreClerk_37
 
 PetalburgHardwareStoreClerk_41:
-# 141 "data/maps/PetalburgBikeShop/scripts.pory"
+# 342 "data/maps/PetalburgBikeShop/scripts.pory"
 	pokemart PetalburgHardwareStoreFurnitureOffer
 	goto PetalburgHardwareStoreClerk_40
 
 PetalburgHardwareStoreClerk_44:
-# 146 "data/maps/PetalburgBikeShop/scripts.pory"
+# 347 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 0
 	goto_if_eq PetalburgHardwareStoreClerk_50
 PetalburgHardwareStoreClerk_49:
-# 228 "data/maps/PetalburgBikeShop/scripts.pory"
+# 429 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 1
 	goto_if_eq PetalburgHardwareStoreClerk_53
 PetalburgHardwareStoreClerk_52:
-# 276 "data/maps/PetalburgBikeShop/scripts.pory"
+# 477 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_BIKEQUEST, 2
 	goto_if_eq PetalburgHardwareStoreClerk_58
 	goto PetalburgHardwareStoreClerk_43
 
 PetalburgHardwareStoreClerk_47:
-# 319 "data/maps/PetalburgBikeShop/scripts.pory"
+# 520 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto endofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_46
 
 PetalburgHardwareStoreClerk_50:
-# 148 "data/maps/PetalburgBikeShop/scripts.pory"
+# 349 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_14
-# 151 "data/maps/PetalburgBikeShop/scripts.pory"
+# 352 "data/maps/PetalburgBikeShop/scripts.pory"
 	showmoneybox 18, 0
-# 152 "data/maps/PetalburgBikeShop/scripts.pory"
+# 353 "data/maps/PetalburgBikeShop/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHardwareStoreClerk_Text_15, PetalburgHardwareStoreClerk_Text_16, PetalburgHardwareStoreClerk_Text_17
-# 154 "data/maps/PetalburgBikeShop/scripts.pory"
+# 355 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHardwareStoreClerk_56
 PetalburgHardwareStoreClerk_55:
-# 181 "data/maps/PetalburgBikeShop/scripts.pory"
+# 382 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PetalburgHardwareStoreClerk_64
 PetalburgHardwareStoreClerk_63:
-# 188 "data/maps/PetalburgBikeShop/scripts.pory"
+# 389 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq PetalburgHardwareStoreClerk_75
 	goto PetalburgHardwareStoreClerk_49
 
 PetalburgHardwareStoreClerk_53:
-# 230 "data/maps/PetalburgBikeShop/scripts.pory"
+# 431 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_27
-# 231 "data/maps/PetalburgBikeShop/scripts.pory"
+# 432 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 0
 	goto_if_eq PetalburgHardwareStoreClerk_61
 PetalburgHardwareStoreClerk_60:
-# 239 "data/maps/PetalburgBikeShop/scripts.pory"
+# 440 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 1
 	goto_if_eq PetalburgHardwareStoreClerk_73
 PetalburgHardwareStoreClerk_72:
-# 247 "data/maps/PetalburgBikeShop/scripts.pory"
+# 448 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 2
 	goto_if_eq PetalburgHardwareStoreClerk_83
 PetalburgHardwareStoreClerk_82:
-# 252 "data/maps/PetalburgBikeShop/scripts.pory"
+# 453 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 3
 	goto_if_eq PetalburgHardwareStoreClerk_89
 PetalburgHardwareStoreClerk_88:
-# 259 "data/maps/PetalburgBikeShop/scripts.pory"
+# 460 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 4
 	goto_if_eq PetalburgHardwareStoreClerk_94
 PetalburgHardwareStoreClerk_93:
-# 273 "data/maps/PetalburgBikeShop/scripts.pory"
+# 474 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto endofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_52
 
 PetalburgHardwareStoreClerk_56:
-# 155 "data/maps/PetalburgBikeShop/scripts.pory"
+# 356 "data/maps/PetalburgBikeShop/scripts.pory"
 	checkmoney 500000
-# 156 "data/maps/PetalburgBikeShop/scripts.pory"
+# 357 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq PetalburgHardwareStoreClerk_67
 PetalburgHardwareStoreClerk_66:
-# 173 "data/maps/PetalburgBikeShop/scripts.pory"
+# 374 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq PetalburgHardwareStoreClerk_77
 	goto PetalburgHardwareStoreClerk_55
@@ -395,243 +729,287 @@ PetalburgHardwareStoreClerk_69:
 	compare VAR_RESULT, TRUE
 	goto_if_eq PetalburgHardwareStoreClerk_80
 PetalburgHardwareStoreClerk_79:
-# 313 "data/maps/PetalburgBikeShop/scripts.pory"
+# 514 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto releaseendofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_43
 
 PetalburgHardwareStoreClerk_61:
-# 233 "data/maps/PetalburgBikeShop/scripts.pory"
+# 434 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_28
 	goto PetalburgHardwareStoreClerk_60
 
 PetalburgHardwareStoreClerk_64:
-# 183 "data/maps/PetalburgBikeShop/scripts.pory"
+# 384 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_21
-# 184 "data/maps/PetalburgBikeShop/scripts.pory"
+# 385 "data/maps/PetalburgBikeShop/scripts.pory"
 	hidemoneybox
-# 185 "data/maps/PetalburgBikeShop/scripts.pory"
+# 386 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto releaseendofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_63
 
 PetalburgHardwareStoreClerk_67:
-# 157 "data/maps/PetalburgBikeShop/scripts.pory"
+# 358 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_18
-# 158 "data/maps/PetalburgBikeShop/scripts.pory"
+# 359 "data/maps/PetalburgBikeShop/scripts.pory"
 	removemoney 500000
-# 159 "data/maps/PetalburgBikeShop/scripts.pory"
+# 360 "data/maps/PetalburgBikeShop/scripts.pory"
 	updatemoneybox
-# 160 "data/maps/PetalburgBikeShop/scripts.pory"
+# 361 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_SHOP
-# 161 "data/maps/PetalburgBikeShop/scripts.pory"
+# 362 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 162 "data/maps/PetalburgBikeShop/scripts.pory"
+# 363 "data/maps/PetalburgBikeShop/scripts.pory"
 	hidemoneybox
-# 163 "data/maps/PetalburgBikeShop/scripts.pory"
+# 364 "data/maps/PetalburgBikeShop/scripts.pory"
 	setvar VAR_BIKEQUEST, 2
-# 164 "data/maps/PetalburgBikeShop/scripts.pory"
+# 365 "data/maps/PetalburgBikeShop/scripts.pory"
 	giveitem ITEM_ACRO_BIKE
-# 165 "data/maps/PetalburgBikeShop/scripts.pory"
+# 366 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_19
-# 170 "data/maps/PetalburgBikeShop/scripts.pory"
+# 371 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto releaseendofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_66
 
 PetalburgHardwareStoreClerk_70:
-# 280 "data/maps/PetalburgBikeShop/scripts.pory"
+# 481 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_33
-# 282 "data/maps/PetalburgBikeShop/scripts.pory"
+# 483 "data/maps/PetalburgBikeShop/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 283 "data/maps/PetalburgBikeShop/scripts.pory"
+# 484 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_ELEVATOR
-# 284 "data/maps/PetalburgBikeShop/scripts.pory"
+# 485 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 285 "data/maps/PetalburgBikeShop/scripts.pory"
+# 486 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_FU_ZAKU
-# 286 "data/maps/PetalburgBikeShop/scripts.pory"
+# 487 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 287 "data/maps/PetalburgBikeShop/scripts.pory"
+# 488 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_FU_ZAKU
-# 288 "data/maps/PetalburgBikeShop/scripts.pory"
+# 489 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 289 "data/maps/PetalburgBikeShop/scripts.pory"
+# 490 "data/maps/PetalburgBikeShop/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 290 "data/maps/PetalburgBikeShop/scripts.pory"
+# 491 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_34
-# 291 "data/maps/PetalburgBikeShop/scripts.pory"
+# 492 "data/maps/PetalburgBikeShop/scripts.pory"
 	removeitem ITEM_ACRO_BIKE
-# 292 "data/maps/PetalburgBikeShop/scripts.pory"
+# 493 "data/maps/PetalburgBikeShop/scripts.pory"
 	giveitem ITEM_MACH_BIKE
-# 293 "data/maps/PetalburgBikeShop/scripts.pory"
+# 494 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_35
 	goto PetalburgHardwareStoreClerk_69
 
 PetalburgHardwareStoreClerk_73:
-# 241 "data/maps/PetalburgBikeShop/scripts.pory"
+# 442 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_29
 	goto PetalburgHardwareStoreClerk_72
 
 PetalburgHardwareStoreClerk_75:
-# 190 "data/maps/PetalburgBikeShop/scripts.pory"
+# 391 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_22
-# 192 "data/maps/PetalburgBikeShop/scripts.pory"
+# 393 "data/maps/PetalburgBikeShop/scripts.pory"
 	hidemoneybox
-# 193 "data/maps/PetalburgBikeShop/scripts.pory"
+# 394 "data/maps/PetalburgBikeShop/scripts.pory"
 hardwareclerkoffersbikedeal:
-# 194 "data/maps/PetalburgBikeShop/scripts.pory"
+# 395 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_23
-# 197 "data/maps/PetalburgBikeShop/scripts.pory"
+# 398 "data/maps/PetalburgBikeShop/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, PetalburgHardwareStoreClerk_Text_24, PetalburgHardwareStoreClerk_Text_16
-# 199 "data/maps/PetalburgBikeShop/scripts.pory"
+# 400 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHardwareStoreClerk_86
 PetalburgHardwareStoreClerk_85:
-# 219 "data/maps/PetalburgBikeShop/scripts.pory"
+# 420 "data/maps/PetalburgBikeShop/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHardwareStoreClerk_91
 	goto PetalburgHardwareStoreClerk_49
 
 PetalburgHardwareStoreClerk_77:
-# 174 "data/maps/PetalburgBikeShop/scripts.pory"
+# 375 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_20
-# 175 "data/maps/PetalburgBikeShop/scripts.pory"
+# 376 "data/maps/PetalburgBikeShop/scripts.pory"
 	hidemoneybox
-# 176 "data/maps/PetalburgBikeShop/scripts.pory"
+# 377 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto hardwareclerkoffersbikedeal
 	goto PetalburgHardwareStoreClerk_55
 
 PetalburgHardwareStoreClerk_80:
-# 298 "data/maps/PetalburgBikeShop/scripts.pory"
+# 499 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_36
-# 300 "data/maps/PetalburgBikeShop/scripts.pory"
+# 501 "data/maps/PetalburgBikeShop/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 301 "data/maps/PetalburgBikeShop/scripts.pory"
+# 502 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_ELEVATOR
-# 302 "data/maps/PetalburgBikeShop/scripts.pory"
+# 503 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 303 "data/maps/PetalburgBikeShop/scripts.pory"
+# 504 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_FU_ZAKU
-# 304 "data/maps/PetalburgBikeShop/scripts.pory"
+# 505 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 305 "data/maps/PetalburgBikeShop/scripts.pory"
+# 506 "data/maps/PetalburgBikeShop/scripts.pory"
 	playse SE_FU_ZAKU
-# 306 "data/maps/PetalburgBikeShop/scripts.pory"
+# 507 "data/maps/PetalburgBikeShop/scripts.pory"
 	waitse
-# 307 "data/maps/PetalburgBikeShop/scripts.pory"
+# 508 "data/maps/PetalburgBikeShop/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 308 "data/maps/PetalburgBikeShop/scripts.pory"
+# 509 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_34
-# 309 "data/maps/PetalburgBikeShop/scripts.pory"
+# 510 "data/maps/PetalburgBikeShop/scripts.pory"
 	removeitem ITEM_MACH_BIKE
-# 310 "data/maps/PetalburgBikeShop/scripts.pory"
+# 511 "data/maps/PetalburgBikeShop/scripts.pory"
 	giveitem ITEM_ACRO_BIKE
-# 311 "data/maps/PetalburgBikeShop/scripts.pory"
+# 512 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_35
 	goto PetalburgHardwareStoreClerk_79
 
 PetalburgHardwareStoreClerk_83:
-# 249 "data/maps/PetalburgBikeShop/scripts.pory"
+# 450 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_30
 	goto PetalburgHardwareStoreClerk_82
 
 PetalburgHardwareStoreClerk_86:
-# 200 "data/maps/PetalburgBikeShop/scripts.pory"
+# 401 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_25
-# 207 "data/maps/PetalburgBikeShop/scripts.pory"
+# 408 "data/maps/PetalburgBikeShop/scripts.pory"
 	giveitem ITEM_SCIZORITE
-# 209 "data/maps/PetalburgBikeShop/scripts.pory"
+# 410 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_26
-# 214 "data/maps/PetalburgBikeShop/scripts.pory"
+# 415 "data/maps/PetalburgBikeShop/scripts.pory"
 	setvar VAR_BIKEQUEST, 1
-# 215 "data/maps/PetalburgBikeShop/scripts.pory"
+# 416 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto releaseendofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_85
 
 PetalburgHardwareStoreClerk_89:
-# 254 "data/maps/PetalburgBikeShop/scripts.pory"
+# 455 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_31
 	goto PetalburgHardwareStoreClerk_88
 
 PetalburgHardwareStoreClerk_91:
-# 220 "data/maps/PetalburgBikeShop/scripts.pory"
+# 421 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_21
-# 221 "data/maps/PetalburgBikeShop/scripts.pory"
+# 422 "data/maps/PetalburgBikeShop/scripts.pory"
 	goto releaseendofhardwarestoreclerk
 	goto PetalburgHardwareStoreClerk_49
 
 PetalburgHardwareStoreClerk_94:
-# 261 "data/maps/PetalburgBikeShop/scripts.pory"
+# 462 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_32
-# 264 "data/maps/PetalburgBikeShop/scripts.pory"
+# 465 "data/maps/PetalburgBikeShop/scripts.pory"
 	setvar VAR_BIKEQUEST, 2
-# 265 "data/maps/PetalburgBikeShop/scripts.pory"
+# 466 "data/maps/PetalburgBikeShop/scripts.pory"
 	giveitem ITEM_ACRO_BIKE
-# 266 "data/maps/PetalburgBikeShop/scripts.pory"
+# 467 "data/maps/PetalburgBikeShop/scripts.pory"
 	msgbox PetalburgHardwareStoreClerk_Text_19
 	goto PetalburgHardwareStoreClerk_93
 
 
 	.align 2
-# 336 "data/maps/PetalburgBikeShop/scripts.pory"
+# 537 "data/maps/PetalburgBikeShop/scripts.pory"
 PetalburgHardwareStoreItemOffer:
-# 337 "data/maps/PetalburgBikeShop/scripts.pory"
+# 538 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_CHARCOAL
-# 338 "data/maps/PetalburgBikeShop/scripts.pory"
+# 539 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_HEAT_ROCK
-# 339 "data/maps/PetalburgBikeShop/scripts.pory"
+# 540 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_MAGNET
-# 340 "data/maps/PetalburgBikeShop/scripts.pory"
+# 541 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_METAL_COAT
-# 341 "data/maps/PetalburgBikeShop/scripts.pory"
+# 542 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_MYSTIC_WATER
-# 342 "data/maps/PetalburgBikeShop/scripts.pory"
+# 543 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_ROCKY_HELMET
-# 343 "data/maps/PetalburgBikeShop/scripts.pory"
+# 544 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_SHELL_BELL
-# 344 "data/maps/PetalburgBikeShop/scripts.pory"
+# 545 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_FULL_HEAL
-# 345 "data/maps/PetalburgBikeShop/scripts.pory"
+# 546 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte ITEM_DOWSING_MACHINE
 	.2byte ITEM_NONE
 
 	.align 2
-# 347 "data/maps/PetalburgBikeShop/scripts.pory"
+# 548 "data/maps/PetalburgBikeShop/scripts.pory"
 PetalburgHardwareStoreFurnitureOffer:
-# 348 "data/maps/PetalburgBikeShop/scripts.pory"
+# 549 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_TIRE
-# 349 "data/maps/PetalburgBikeShop/scripts.pory"
+# 550 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_TV
-# 350 "data/maps/PetalburgBikeShop/scripts.pory"
+# 551 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_CUTE_POSTER
-# 351 "data/maps/PetalburgBikeShop/scripts.pory"
+# 552 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_FREEZER
-# 352 "data/maps/PetalburgBikeShop/scripts.pory"
+# 553 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_FENCE_WIDTH
-# 353 "data/maps/PetalburgBikeShop/scripts.pory"
+# 554 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_HEAVY_DESK
-# 354 "data/maps/PetalburgBikeShop/scripts.pory"
+# 555 "data/maps/PetalburgBikeShop/scripts.pory"
 	.2byte DECOR_SOLID_BOARD
 	.2byte ITEM_NONE
 
-# 44 "data/maps/PetalburgBikeShop/scripts.pory"
+# 245 "data/maps/PetalburgBikeShop/scripts.pory"
 PetalburgHardwareStoreCustomer_Movement_0:
-# 44 "data/maps/PetalburgBikeShop/scripts.pory"
+# 245 "data/maps/PetalburgBikeShop/scripts.pory"
 	face_player
 	step_end
 
-# 48 "data/maps/PetalburgBikeShop/scripts.pory"
+# 249 "data/maps/PetalburgBikeShop/scripts.pory"
 PetalburgHardwareStoreCustomer_Movement_1:
-# 48 "data/maps/PetalburgBikeShop/scripts.pory"
+# 249 "data/maps/PetalburgBikeShop/scripts.pory"
 	face_up
 	step_end
 
-# 328 "data/maps/PetalburgBikeShop/scripts.pory"
+# 529 "data/maps/PetalburgBikeShop/scripts.pory"
 PetalburgHardwareStoreClerk_Movement_0:
-# 328 "data/maps/PetalburgBikeShop/scripts.pory"
+# 529 "data/maps/PetalburgBikeShop/scripts.pory"
 	face_down
 	step_end
 
+DesynthTest_Text_0:
+# 58 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "Select Scrap Material.$"
+
+DesynthTest_Text_1:
+# 67 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "How many Trash Bags to scrap?$"
+
+DesynthTest_Text_2:
+# 70 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "1$"
+
+DesynthTest_Text_3:
+# 71 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "2$"
+
+DesynthTest_Text_4:
+# 72 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "3$"
+
+DesynthTest_Text_5:
+# 73 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "4$"
+
+DesynthTest_Text_6:
+# 74 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "5$"
+
+DesynthTest_Text_7:
+# 105 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "How many Iron Barrels to scrap?$"
+
+DesynthTest_Text_8:
+# 144 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "How many Broken TVs to scrap?$"
+
+DesynthTest_Text_9:
+# 188 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "How many Ammo Shells to scrap?$"
+
+DesynthTest_Text_10:
+# 228 "data/maps/PetalburgBikeShop/scripts.pory"
+	.string "There is nothing to scrap in the bag.$"
+
 PetalburgHardwareStoreCustomer_Text_0:
-# 45 "data/maps/PetalburgBikeShop/scripts.pory"
+# 246 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "During the war, there used to be\n"
 	.string "Grenade Balls that dealt damage to\l"
 	.string "Pokémon, but Devon has removed all of\l"
@@ -641,28 +1019,28 @@ PetalburgHardwareStoreCustomer_Text_0:
 	.string "Rebel standards.$"
 
 PetalburgHardwareStoreGasCylinder_Text_0:
-# 55 "data/maps/PetalburgBikeShop/scripts.pory"
+# 256 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "It's a gas cylinder. The label reads\n"
 	.string "“Pacifidlog Oil Rig”.$"
 
 PetalburgHardwareSidneyCar_Text_0:
-# 61 "data/maps/PetalburgBikeShop/scripts.pory"
+# 262 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "It's a sparkly, brand-new sports car.$"
 
 PetalburgHardwareSidneyCarMechanic_Text_0:
-# 68 "data/maps/PetalburgBikeShop/scripts.pory"
+# 269 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Sometimes I wonder why Sidney keeps a\n"
 	.string "car he never uses.\p"
 	.string "Some say it's to give this store some\n"
 	.string "work, but I don't think he's that nice.$"
 
 PetalburgHardwareStoreClerk_Text_0:
-# 87 "data/maps/PetalburgBikeShop/scripts.pory"
+# 288 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Welcome to Petalburg's Hardware Store!\n"
 	.string "First time, right? What will it be?$"
 
 PetalburgHardwareStoreClerk_Text_1:
-# 95 "data/maps/PetalburgBikeShop/scripts.pory"
+# 296 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Well well... if it isn't the twerp who\n"
 	.string "tried to get our loot at Oldale\l"
 	.string "Warehouse.\p"
@@ -671,17 +1049,17 @@ PetalburgHardwareStoreClerk_Text_1:
 	.string "So... can I interest you in anything?$"
 
 PetalburgHardwareStoreClerk_Text_2:
-# 106 "data/maps/PetalburgBikeShop/scripts.pory"
+# 307 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Oh hey, you're that guy from Oldale\n"
 	.string "Warehouse!$"
 
 PetalburgHardwareStoreClerk_Text_3:
-# 110 "data/maps/PetalburgBikeShop/scripts.pory"
+# 311 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Oh hey, you're that gal from Oldale\n"
 	.string "Warehouse!$"
 
 PetalburgHardwareStoreClerk_Text_4:
-# 113 "data/maps/PetalburgBikeShop/scripts.pory"
+# 314 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "How is that Object Spotter treating\n"
 	.string "you - getting good mileage out of it?\p"
 	.string "If you're interested in more\n"
@@ -689,44 +1067,44 @@ PetalburgHardwareStoreClerk_Text_4:
 	.string "right place!$"
 
 PetalburgHardwareStoreClerk_Text_5:
-# 120 "data/maps/PetalburgBikeShop/scripts.pory"
+# 321 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Welcome to Petalburg's Hardware Store!\n"
 	.string "What will it be?$"
 
 PetalburgHardwareStoreClerk_Text_6:
-# 124 "data/maps/PetalburgBikeShop/scripts.pory"
+# 325 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "About bikes...$"
 
 PetalburgHardwareStoreClerk_Text_7:
-# 127 "data/maps/PetalburgBikeShop/scripts.pory"
+# 328 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "About the fuel$"
 
 PetalburgHardwareStoreClerk_Text_8:
-# 130 "data/maps/PetalburgBikeShop/scripts.pory"
+# 331 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "I got the fuel$"
 
 PetalburgHardwareStoreClerk_Text_9:
-# 133 "data/maps/PetalburgBikeShop/scripts.pory"
+# 334 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Switch engine$"
 
 PetalburgHardwareStoreClerk_Text_10:
-# 135 "data/maps/PetalburgBikeShop/scripts.pory"
+# 336 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Buy items$"
 
 PetalburgHardwareStoreClerk_Text_11:
-# 135 "data/maps/PetalburgBikeShop/scripts.pory"
+# 336 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Buy furniture$"
 
 PetalburgHardwareStoreClerk_Text_12:
-# 135 "data/maps/PetalburgBikeShop/scripts.pory"
+# 336 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "{STR_VAR_1}$"
 
 PetalburgHardwareStoreClerk_Text_13:
-# 135 "data/maps/PetalburgBikeShop/scripts.pory"
+# 336 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Leave$"
 
 PetalburgHardwareStoreClerk_Text_14:
-# 148 "data/maps/PetalburgBikeShop/scripts.pory"
+# 349 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Ah, interested in the big toys, aren't\n"
 	.string "you? Well, you're in luck!\p"
 	.string "We have exactly one Motorbike left in\n"
@@ -736,24 +1114,24 @@ PetalburgHardwareStoreClerk_Text_14:
 	.string "selling it for the low price of 500.000¥!$"
 
 PetalburgHardwareStoreClerk_Text_15:
-# 152 "data/maps/PetalburgBikeShop/scripts.pory"
+# 353 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "I'll buy$"
 
 PetalburgHardwareStoreClerk_Text_16:
-# 152 "data/maps/PetalburgBikeShop/scripts.pory"
+# 353 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "No thanks$"
 
 PetalburgHardwareStoreClerk_Text_17:
-# 152 "data/maps/PetalburgBikeShop/scripts.pory"
+# 353 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "That's too expensive!$"
 
 PetalburgHardwareStoreClerk_Text_18:
-# 157 "data/maps/PetalburgBikeShop/scripts.pory"
+# 358 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Woah, I didn't expect you to have that\n"
 	.string "much cash! Well, here you go!$"
 
 PetalburgHardwareStoreClerk_Text_19:
-# 165 "data/maps/PetalburgBikeShop/scripts.pory"
+# 366 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Oh, I almost forgot - you can fit two\n"
 	.string "different kinds of engines on this\l"
 	.string "beauty!\p"
@@ -766,17 +1144,17 @@ PetalburgHardwareStoreClerk_Text_19:
 	.string "responsibly!$"
 
 PetalburgHardwareStoreClerk_Text_20:
-# 174 "data/maps/PetalburgBikeShop/scripts.pory"
+# 375 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Oops... seems you don't have enough on\n"
 	.string "you. And we don't do instalments, sorry!$"
 
 PetalburgHardwareStoreClerk_Text_21:
-# 183 "data/maps/PetalburgBikeShop/scripts.pory"
+# 384 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Too bad. Come back if you change your\n"
 	.string "mind.$"
 
 PetalburgHardwareStoreClerk_Text_22:
-# 190 "data/maps/PetalburgBikeShop/scripts.pory"
+# 391 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Too expensive? Buddy, they sell regular\n"
 	.string "bikes in Kanto for like, a million\l"
 	.string "pokeyen!\p"
@@ -784,18 +1162,18 @@ PetalburgHardwareStoreClerk_Text_22:
 	.string "that price!$"
 
 PetalburgHardwareStoreClerk_Text_23:
-# 194 "data/maps/PetalburgBikeShop/scripts.pory"
+# 395 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Hey, I get it. It's hard to get cash here\n"
 	.string "in the Rebel Zone.\p"
 	.string "Which is why we're offering another deal\n"
 	.string "for this motorbike. Interested?$"
 
 PetalburgHardwareStoreClerk_Text_24:
-# 197 "data/maps/PetalburgBikeShop/scripts.pory"
+# 398 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Sure$"
 
 PetalburgHardwareStoreClerk_Text_25:
-# 200 "data/maps/PetalburgBikeShop/scripts.pory"
+# 401 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Great - well, it's very simple. We're the\n"
 	.string "only supplier of fuel in the Rebel\l"
 	.string "Zone... and we're running out of it!\p"
@@ -808,7 +1186,7 @@ PetalburgHardwareStoreClerk_Text_25:
 	.string "this!$"
 
 PetalburgHardwareStoreClerk_Text_26:
-# 209 "data/maps/PetalburgBikeShop/scripts.pory"
+# 410 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "That's a Fuel Scooper. With it, you can\n"
 	.string "extract fuel from all sorts of vehicles.\p"
 	.string "Now, unless the vehicle is abandoned, it\n"
@@ -821,12 +1199,12 @@ PetalburgHardwareStoreClerk_Text_26:
 	.string "tank attached to the scooper is full!$"
 
 PetalburgHardwareStoreClerk_Text_27:
-# 230 "data/maps/PetalburgBikeShop/scripts.pory"
+# 431 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "How's the fuel scooping going? Let me\n"
 	.string "see the scooper's tank...$"
 
 PetalburgHardwareStoreClerk_Text_28:
-# 233 "data/maps/PetalburgBikeShop/scripts.pory"
+# 434 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Why, you still haven't scooped\n"
 	.string "anything! Bah!\p"
 	.string "You better get it moving, or I'll give\n"
@@ -838,7 +1216,7 @@ PetalburgHardwareStoreClerk_Text_28:
 	.string "simple.$"
 
 PetalburgHardwareStoreClerk_Text_29:
-# 241 "data/maps/PetalburgBikeShop/scripts.pory"
+# 442 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Hmm, you haven't scooped much. You'd\n"
 	.string "need four times this amount before it's\l"
 	.string "a fair deal for the bike.\p"
@@ -847,19 +1225,19 @@ PetalburgHardwareStoreClerk_Text_29:
 	.string "some fuel left in their tanks.$"
 
 PetalburgHardwareStoreClerk_Text_30:
-# 249 "data/maps/PetalburgBikeShop/scripts.pory"
+# 450 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Hey, not bad - it's about half full. Keep\n"
 	.string "at it!$"
 
 PetalburgHardwareStoreClerk_Text_31:
-# 254 "data/maps/PetalburgBikeShop/scripts.pory"
+# 455 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Well, you're almost there - it's about\n"
 	.string "three quarters full!\p"
 	.string "I think one more scoop ought to do it.\n"
 	.string "I'll have that solar bike ready for you!$"
 
 PetalburgHardwareStoreClerk_Text_32:
-# 261 "data/maps/PetalburgBikeShop/scripts.pory"
+# 462 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Wow, look at that - you did it! That's a\n"
 	.string "good full tank!\p"
 	.string "If we ever need an extra hand in the\n"
@@ -868,27 +1246,27 @@ PetalburgHardwareStoreClerk_Text_32:
 	.string "this is for you!$"
 
 PetalburgHardwareStoreClerk_Text_33:
-# 280 "data/maps/PetalburgBikeShop/scripts.pory"
+# 481 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Sure! You have the Cross Motor on your\n"
 	.string "Solar Bike, don't you?\p"
 	.string "Let me swap that with the Race Motor.\n"
 	.string "I'll be a moment!$"
 
 PetalburgHardwareStoreClerk_Text_34:
-# 290 "data/maps/PetalburgBikeShop/scripts.pory"
+# 491 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Alright, here you go!$"
 
 PetalburgHardwareStoreClerk_Text_35:
-# 293 "data/maps/PetalburgBikeShop/scripts.pory"
+# 494 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Drive safely now!$"
 
 PetalburgHardwareStoreClerk_Text_36:
-# 298 "data/maps/PetalburgBikeShop/scripts.pory"
+# 499 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Sure! You have the Race Motor on your\n"
 	.string "Solar Bike, don't you?\p"
 	.string "Let me swap that with the Cross Motor.\n"
 	.string "I'll be a moment!$"
 
 PetalburgHardwareStoreClerk_Text_37:
-# 325 "data/maps/PetalburgBikeShop/scripts.pory"
+# 526 "data/maps/PetalburgBikeShop/scripts.pory"
 	.string "Alright. Come back soon!$"

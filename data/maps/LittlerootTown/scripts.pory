@@ -2590,6 +2590,7 @@ script OldManThanks {
 		setspeaker ([SP_NAME_BIRCH])
 		msgbox (format("This is an old arm sling of mine.\p I noticed yours is not in the best shape - this one
 		should secure your arm better, so you can move around faster."))}
+
 		setspeaker ([SP_NAME_BIRCH])
 		msgbox (format("Look at you. You have gone through so much, but you are still standing."))
 		setspeaker ([SP_NAME_BIRCH])

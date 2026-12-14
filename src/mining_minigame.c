@@ -1297,7 +1297,7 @@ static const struct MiningItem sMiningItemList[] =
     },
     [MININGID_SUN_STONE] =
     {
-        .itemId = ITEM_GO_GOGGLES,
+        .itemId = ITEM_SAFETY_GOGGLES,
         .tag = MINING_TAG_ITEM_SUN_STONE,
         .sheet = &sSpriteSheet_ItemSunStone,
         .paldata = sItemSunStonePal,

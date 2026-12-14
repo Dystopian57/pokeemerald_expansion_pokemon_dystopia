@@ -220,6 +220,7 @@ static void CancelToss(u8);
 static void ConfirmSell(u8);
 static void CancelSell(u8);
 static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId);
+static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId);
 
 static const u8 sText_Var1CantBeHeldHere[] = _("The {STR_VAR_1} can't be held\nhere.");
 static const u8 sText_DepositHowManyVar1[] = _("Deposit how many\n{STR_VAR_1}?");
@@ -389,6 +390,7 @@ static const TaskFunc sContextMenuFuncs[] = {
     [ITEMMENULOCATION_WALLY] =                  NULL,
     [ITEMMENULOCATION_PCBOX] =                  Task_ItemContext_GiveToPC,
     [ITEMMENULOCATION_BERRY_TREE_MULCH] =       Task_FadeAndCloseBagMenuIfMulch,
+    [ITEMMENULOCATION_SCRAP_MATERIAL] =       Task_FadeAndCloseBagMenuIfScrapMaterial,
     [ITEMMENULOCATION_CRAFTING] =               Task_ItemContext_Craft,
 };
 
@@ -642,6 +644,11 @@ void CB2_ChooseMulch(void)
     GoToBagMenu(ITEMMENULOCATION_BERRY_TREE_MULCH, POCKET_ITEMS, CB2_ReturnToFieldContinueScript);
 }
 
+void CB2_ChooseScrapMaterial(void)
+{
+    GoToBagMenu(ITEMMENULOCATION_SCRAP_MATERIAL, POCKET_ITEMS, CB2_ReturnToFieldContinueScript);
+}
+
 // Choosing berry for Berry Blender or Berry Crush
 void ChooseBerryForMachine(MainCallback exitCallback)
 {
@@ -695,6 +702,7 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
             gBagPosition.pocket = pocket;
         if (gBagPosition.location == ITEMMENULOCATION_BERRY_TREE ||
             gBagPosition.location == ITEMMENULOCATION_BERRY_BLENDER_CRUSH ||
+            gBagPosition.location == ITEMMENULOCATION_SCRAP_MATERIAL ||
             gBagPosition.location == ITEMMENULOCATION_BERRY_TREE_MULCH)
             gBagMenu->pocketSwitchDisabled = TRUE;
         gBagMenu->newScreenCallback = NULL;
@@ -1160,6 +1168,57 @@ static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId)
         Task_FadeAndCloseBagMenu(taskId);
         return;
     }
+    DisplayDadsAdviceCannotUseItemMessage(taskId, FALSE);
+}
+
+static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
+{
+    if (gSpecialVar_ItemId == ITEM_RELIC_STATUE)
+    {
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_RELIC_VASE)
+    {
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_RELIC_BAND)
+    {
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_TEACHY_TV)
+    {
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_RELIC_COPPER)
+    {
+        RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    
     DisplayDadsAdviceCannotUseItemMessage(taskId, FALSE);
 }
 
@@ -1705,6 +1764,7 @@ static void OpenContextMenu(u8 taskId)
     case ITEMMENULOCATION_BERRY_TREE:
     case ITEMMENULOCATION_ITEMPC:
     case ITEMMENULOCATION_BERRY_TREE_MULCH:
+    case ITEMMENULOCATION_SCRAP_MATERIAL:
     case ITEMMENULOCATION_CRAFTING:
     default:
         if (MenuHelpers_IsLinkActive() == TRUE || InUnionRoom() == TRUE)

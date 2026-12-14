@@ -202,12 +202,10 @@ SecretBase_EventScript_SkittyTV::
 	end
 
 SecretBase_Text_SmallIndentInWall::
-	.string "There seems to be a hollow cavity\n"
-	.string "here...$"
+	.string "There seems to be a cavity behind...$"
 
 SecretBase_Text_IndentUseSecretPower::
-	.string "There seems to be a hollow cavity\n"
-	.string "here...\p"
+	.string "There seems to be a cavity behind...\p"
 	.string "Use SECRET POWER?$"
 
 SecretBase_Text_DiscoveredSmallCavern::

@@ -19,15 +19,14 @@ struct CraftRecipeList
 
 static const struct CraftRecipeList gCraftRecipes[ITEMS_COUNT] =
 {
-    [ITEM_ANTIDOTE] =
+    [ITEM_SUPER_POTION] =
     {
         .recipes = (const struct CraftRecipe[])
         {
             {
                 .pattern =
                 {
-                    { ITEM_POTION },
-                    { ITEM_PECHA_BERRY },
+                    { ITEM_RELIC_BAND }
                 },
                 .resultQuantity = 3,
                 .unlockFlag = 0,
@@ -43,7 +42,7 @@ static const struct CraftRecipeList gCraftRecipes[ITEMS_COUNT] =
                 .pattern =
                 {
                     { ITEM_ORAN_BERRY, },
-                    { ITEM_FRESH_WATER, },
+                    { ITEM_BERRY_JUICE, },
                 },
                 .resultQuantity = 1,
                 .unlockFlag = 0,
@@ -51,27 +50,46 @@ static const struct CraftRecipeList gCraftRecipes[ITEMS_COUNT] =
         },
         .count = 1,
     },
-    [ITEM_SUPER_POTION] =
+    [ITEM_GREAT_BALL] =
     {
         .recipes = (const struct CraftRecipe[])
         {
             {
                 .pattern =
                 {
-                    { ITEM_POTION, ITEM_POTION, ITEM_POTION },
+                    { ITEM_YELLOW_SHARD, ITEM_RED_SHARD, ITEM_BLUE_SHARD },
                 },
-                .resultQuantity = 2,
-                .unlockFlag = FLAG_ITEM_ROUTE_102_POTION,
+                .resultQuantity = 1,
+                .unlockFlag = 0,
+                //.unlockFlag = FLAG_ITEM_ROUTE_102_POTION,
             },
             {
                 .pattern =
                 {
-                    { ITEM_ORAN_BERRY, ITEM_ORAN_BERRY },
-                    { ITEM_FRESH_WATER },
+                    { ITEM_POKE_BALL },
+                    { ITEM_YELLOW_SHARD },
                 },
-                .resultQuantity = 2,
+                .resultQuantity = 1,
                 .unlockFlag = 0,
             },
+        },
+        .count = 2,
+    },
+
+    [ITEM_HEAL_POWDER] =
+    {
+        .recipes = (const struct CraftRecipe[])
+        {
+            {
+                .pattern =
+                {
+                    { ITEM_CHESTO_BERRY, ITEM_FRESH_WATER },
+                },
+                .resultQuantity = 3,
+                .unlockFlag = 0,
+                //.unlockFlag = FLAG_ITEM_ROUTE_102_POTION,
+            },
+
         },
         .count = 2,
     },

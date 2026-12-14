@@ -1289,7 +1289,7 @@
 #define FLAG_ITEM_102SHED                                           0x4BD // Unused Flag
 #define FLAG_ITEM_102SHED1STAID                                           0x4BE // Unused Flag
 #define FLAG_ITEM_SHARPYROOM                                           0x4BF // Unused Flag
-#define FLAG_UNUSED_0x4C0                                           0x4C0 // Unused Flag
+#define FLAG_ITEM_SANCTUM                                           0x4C0 // Unused Flag
 #define FLAG_UNUSED_0x4C1                                           0x4C1 // Unused Flag
 #define FLAG_UNUSED_0x4C2                                           0x4C2 // Unused Flag
 #define FLAG_UNUSED_0x4C3                                           0x4C3 // Unused Flag

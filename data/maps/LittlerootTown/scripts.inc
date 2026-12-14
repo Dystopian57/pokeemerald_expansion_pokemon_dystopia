@@ -4918,41 +4918,41 @@ OldManThanks_4:
 # 2591 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_6
 OldManThanks_7:
-# 2593 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
 # 2594 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_7
+	setspeaker [ SP_NAME_BIRCH ]
 # 2595 "data/maps/LittlerootTown/scripts.pory"
-	setspeaker [ SP_NAME_BIRCH ]
+	msgbox OldManThanks_Text_7
 # 2596 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
-# 2597 "data/maps/LittlerootTown/scripts.pory"
-	msgbox OldManThanks_Text_8
-# 2598 "data/maps/LittlerootTown/scripts.pory"
 	setspeaker [ SP_NAME_BIRCH ]
+# 2597 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, Littleroot_Idletalk_Oldman_Movement_4
+# 2598 "data/maps/LittlerootTown/scripts.pory"
+	msgbox OldManThanks_Text_8
 # 2599 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, OldManThanks_Movement_1
+	setspeaker [ SP_NAME_BIRCH ]
 # 2600 "data/maps/LittlerootTown/scripts.pory"
+	applymovement 1, OldManThanks_Movement_1
+# 2601 "data/maps/LittlerootTown/scripts.pory"
 	msgbox OldManThanks_Text_9
-# 2602 "data/maps/LittlerootTown/scripts.pory"
-	removefieldmugshot
 # 2603 "data/maps/LittlerootTown/scripts.pory"
-	closemessage
+	removefieldmugshot
 # 2604 "data/maps/LittlerootTown/scripts.pory"
-	applymovement 1, OldManThanks_Movement_2
+	closemessage
 # 2605 "data/maps/LittlerootTown/scripts.pory"
-	waitmovement 1
+	applymovement 1, OldManThanks_Movement_2
 # 2606 "data/maps/LittlerootTown/scripts.pory"
-	removeobject 1
+	waitmovement 1
 # 2607 "data/maps/LittlerootTown/scripts.pory"
-	setobjectxy 1, 4, 17
+	removeobject 1
 # 2608 "data/maps/LittlerootTown/scripts.pory"
-	setvar VAR_LITTLEROOT_PHASE, 5
+	setobjectxy 1, 4, 17
 # 2609 "data/maps/LittlerootTown/scripts.pory"
-	setweather WEATHER_SHADE
+	setvar VAR_LITTLEROOT_PHASE, 5
 # 2610 "data/maps/LittlerootTown/scripts.pory"
+	setweather WEATHER_SHADE
+# 2611 "data/maps/LittlerootTown/scripts.pory"
 	doweather
-# 2613 "data/maps/LittlerootTown/scripts.pory"
+# 2614 "data/maps/LittlerootTown/scripts.pory"
 	releaseall
 	return
 
@@ -4981,7 +4981,7 @@ OldManThanks_8:
 
 
 Respawnatplayerbed::
-# 2616 "data/maps/LittlerootTown/scripts.pory"
+# 2617 "data/maps/LittlerootTown/scripts.pory"
 	setrespawn HEAL_LOCATION_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F
 	end
 
@@ -5134,27 +5134,27 @@ OldManThanks_Movement_0:
 	walk_up
 	step_end
 
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2600 "data/maps/LittlerootTown/scripts.pory"
 OldManThanks_Movement_1:
-# 2599 "data/maps/LittlerootTown/scripts.pory"
+# 2600 "data/maps/LittlerootTown/scripts.pory"
 	walk_in_place_up
 	step_end
 
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 OldManThanks_Movement_2:
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
-# 2604 "data/maps/LittlerootTown/scripts.pory"
+# 2605 "data/maps/LittlerootTown/scripts.pory"
 	walk_down
 	step_end
 
@@ -5766,17 +5766,17 @@ OldManThanks_Text_6:
 	.string "better, so you can move around faster.$"
 
 OldManThanks_Text_7:
-# 2594 "data/maps/LittlerootTown/scripts.pory"
+# 2595 "data/maps/LittlerootTown/scripts.pory"
 	.string "Look at you. You have gone through so\n"
 	.string "much, but you are still standing.$"
 
 OldManThanks_Text_8:
-# 2597 "data/maps/LittlerootTown/scripts.pory"
+# 2598 "data/maps/LittlerootTown/scripts.pory"
 	.string "Your parents would be proud. You came\n"
 	.string "out tough, just like them.$"
 
 OldManThanks_Text_9:
-# 2600 "data/maps/LittlerootTown/scripts.pory"
+# 2601 "data/maps/LittlerootTown/scripts.pory"
 	.string "Well, off you go now! Please, take care\n"
 	.string "out there.\p"
 	.string "You can see Hoenn is hurt after the war\n"

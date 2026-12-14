@@ -187,6 +187,7 @@ const u8 *const gBagMenu_ReturnToStrings[] =
     [ITEMMENULOCATION_WALLY]               = gText_TheBattle,
     [ITEMMENULOCATION_PCBOX]               = gText_ThePC,
     [ITEMMENULOCATION_BERRY_TREE_MULCH]    = gText_TheField,
+    [ITEMMENULOCATION_SCRAP_MATERIAL]    = gText_TheField,
     [ITEMMENULOCATION_CRAFTING]            = gText_TheCraftingTable,
 };
 

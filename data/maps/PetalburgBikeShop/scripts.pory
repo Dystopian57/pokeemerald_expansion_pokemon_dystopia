@@ -39,6 +39,207 @@ enddaynighthardwareworkshop:
 
 }
 
+script HardwareStoreDesynthRecipeSign {
+	helpwindow (HELP_DESYNTH_RECIPES)
+	
+}
+
+
+script GiveitemsinHardwareStore {
+    giveitem (ITEM_DAMP_MULCH)
+}
+
+
+script DesynthTest {
+    lock
+	specialvar (VAR_RESULT, PlayerHasScrapMaterial)
+
+    if(var(VAR_RESULT) == TRUE){ 
+        msgbox(format("Select Scrap Material."))
+        fadescreenswapbuffers (FADE_TO_BLACK)
+        special (Bag_ChooseScrapMaterial)
+        waitstate
+            if(var(VAR_ITEM_ID) == 0){
+            goto (NoScrapMaterial)
+            }
+
+            if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
+            msgbox(format("How many Trash Bags to scrap?"))
+
+                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",         
+                )
+                if (var(VAR_RESULT) == 0) {
+                closemessage
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+
+                random (2)
+                copyvar (VAR_TEMP_1, VAR_RESULT)
+                switch (var(VAR_RESULT))
+                {
+                case 0: 
+                giveitem (ITEM_YELLOW_SHARD, 3)
+                case 1: 
+                giveitem (ITEM_YELLOW_SHARD, 4)
+                case 2: 
+                giveitem (ITEM_YELLOW_SHARD, 5)
+                }
+                }     
+            waitmessage
+            waitbuttonpress
+            removeitem (VAR_ITEM_ID)       
+            }          
+            }
+
+            if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
+
+            msgbox(format("How many Iron Barrels to scrap?"))
+
+                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",         
+                )
+                if (var(VAR_RESULT) == 0) {
+                closemessage
+                playse (SE_UNLOCK)
+                call (ScrapShake)
+                waitse
+                playse (SE_UNLOCK)
+                call (ScrapShake)
+                waitse
+
+                random (2)
+                copyvar (VAR_TEMP_1, VAR_RESULT)
+                switch (var(VAR_RESULT))
+                {
+                case 0: 
+                giveitem (ITEM_BLUE_SHARD, 3)
+                case 1: 
+                giveitem (ITEM_BLUE_SHARD, 4)
+                case 2: 
+                giveitem (ITEM_BLUE_SHARD, 5)
+                }
+
+                }     
+            waitmessage
+            waitbuttonpress
+            removeitem (VAR_ITEM_ID)  
+            goto (endofdesynth)     
+            }
+
+            if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){
+
+            msgbox(format("How many Broken TVs to scrap?"))
+
+                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",         
+                )
+                if (var(VAR_RESULT) == 0) {
+                closemessage
+                playse (SE_ICE_BREAK)
+                call (ScrapShake)
+                waitse
+                playse (SE_M_BRICK_BREAK)
+                call (ScrapShake)
+                waitse
+
+
+
+                random (2)
+                copyvar (VAR_TEMP_1, VAR_RESULT)
+                switch (var(VAR_RESULT))
+                {
+                case 0: 
+                giveitem (ITEM_RED_SHARD, 3)
+                case 1: 
+                giveitem (ITEM_RED_SHARD, 4)
+                case 2: 
+                giveitem (ITEM_RED_SHARD, 5)
+                }
+
+                giveitem (ITEM_GREEN_SHARD, 2)  
+                giveitem (ITEM_YELLOW_SHARD, 1)  
+
+                }     
+            waitmessage
+            waitbuttonpress
+            removeitem (VAR_ITEM_ID)  
+            goto (endofdesynth)     
+            }
+
+            if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+
+            msgbox(format("How many Ammo Shells to scrap?"))
+
+                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",         
+                )
+                if (var(VAR_RESULT) == 0) {
+                closemessage
+                playse (SE_UNLOCK)
+                call (ScrapShake)
+                waitse
+                playse (SE_UNLOCK)
+                call (ScrapShake)
+                waitse
+
+                random (1)
+                copyvar (VAR_TEMP_1, VAR_RESULT)
+                switch (var(VAR_RESULT))
+                {
+                case 0: 
+                giveitem (ITEM_GREEN_SHARD, 2)
+                case 1: 
+                giveitem (ITEM_GREEN_SHARD, 3)
+                }
+
+                giveitem (ITEM_RED_SHARD, 1)  
+
+                }     
+            waitmessage
+            waitbuttonpress
+            removeitem (VAR_ITEM_ID)    
+            goto (endofdesynth)   
+            }
+        
+        goto (endofdesynth)
+    
+    NoScrapMaterial:
+        msgbox(format("There is nothing to scrap in the bag."))
+    endofdesynth:
+    release
+	end
+}
+
+
+script ScrapShake {
+        setvar(VAR_0x8004, 2)  //@ vertical pan
+        setvar(VAR_0x8005, 6)  //@ horizontal pan
+        setvar(VAR_0x8006, 4)  //@ num shakes
+        setvar(VAR_0x8007, 4)  //@ shake delay
+        special(ShakeCamera)
+}
+
 script PetalburgHardwareStoreCustomer {
     lock
     applymovement (3, moves(face_player))

@@ -2931,12 +2931,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_SHOAL_SALT] = //wailmer rice
     {
-        .name = ITEM_NAME("Shoal Salt"),
+        .name = ITEM_NAME("Old Rice"),
         .price = 20,
         .description = COMPOUND_STRING(
-            "Salt obtained from\n"
-            "deep inside the\n"
-            "Shoal Cave."),
+            "Rice that's about to\n"
+            "expire. Can still\n"
+            "be used to cook."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3074,12 +3074,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RARE_BONE] =
     {
-        .name = ITEM_NAME("Rare Bone"),
-        .pluralName = ITEM_PLURAL_NAME("Rare Bones"),
+        .name = ITEM_NAME("Pokémon Bone"),
+        .pluralName = ITEM_PLURAL_NAME("Pokémon Bones"),
         .price = 1000,
         .description = COMPOUND_STRING(
-            "A rare bone.\n"
-            "Can be sold."),
+            "Osseous remains\n"
+            "of a fallen Pokémon.\n"),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3091,12 +3091,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_ODD_KEYSTONE] = //Feebas Keychain
     {
-        .name = ITEM_NAME("Odd Keystone"),
+        .name = ITEM_NAME("Feebas Keychain"),
         .price = 2100,
         .description = COMPOUND_STRING(
-            "Voices can be heard\n"
-            "from this odd stone\n"
-            "occasionally."),
+            "An unpopular trinket.\n"
+            "Can be sold for a\n"
+            "small amount."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -3126,12 +3126,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RELIC_COPPER] = //BULLET CASKETS
     {
-        .name = ITEM_NAME("Relic Copper"),
-        .price = 0,
+        .name = ITEM_NAME("Ammo Shells"),
+        .price = 500,
         .description = COMPOUND_STRING(
-            "A copper coin used\n"
-            "long ago. It sells\n"
-            "at a high price."),
+            "A grim reminder of\n"
+            "the war. Useful for\n"
+            "scrap."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3180,9 +3180,9 @@ const struct Item gItemsInfo[] =
         .name = ITEM_NAME("Iron Barrel"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A vase made long\n"
-            "ago. It sells at\n"
-            "a high price."),
+            "An used industrial\n"
+            "barrel. Useful for\n"
+            "scrap."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3194,12 +3194,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RELIC_BAND] = //pilled fabric
     {
-        .name = ITEM_NAME("Relic Band"),
+        .name = ITEM_NAME("Pilled Fabric"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An old bracelet.\n"
-            "It sells at a\n"
-            "high price."),
+            "Has balls of fuzz\n"
+            "all over it. Useful\n"
+            "for scrap."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3214,9 +3214,9 @@ const struct Item gItemsInfo[] =
         .name = ITEM_NAME("Relic Statue"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An old statue.\n"
-            "It sells at a\n"
-            "high price."),
+            "Miscellaneous waste\n"
+            "enveloped in plastic.\n"
+            "Useful for scrap."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3228,12 +3228,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RELIC_CROWN] = //bottle cap
     {
-        .name = ITEM_NAME("Relic Crown"),
+        .name = ITEM_NAME("Bottle Cap"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "An old crown.\n"
-            "It sells at a\n"
-            "high price."),
+            "It has lots all its\n"
+            "shine. Not many collect\n"
+            "them anymore."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_RELIC,
         .type = ITEM_USE_BAG_MENU,
@@ -3390,12 +3390,11 @@ const struct Item gItemsInfo[] =
 
     [ITEM_SKULL_FOSSIL] = //POKÉMON SKULL
     {
-        .name = ITEM_NAME("Skull Fossil"),
+        .name = ITEM_NAME("Pokémon Skull"),
         .price = (I_PRICE >= GEN_7) ? 7000: 1000,
         .description = COMPOUND_STRING(
-            "A piece of a\n"
-            "prehistoric Poké-\n"
-            "mon's collar."),
+            "The craneum of a\n"
+            "deceased Pokémon."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_FOSSIL,
         .type = ITEM_USE_BAG_MENU,
@@ -13349,19 +13348,20 @@ const struct Item gItemsInfo[] =
 
     [ITEM_GRACIDEA] =
     {
-        .name = ITEM_NAME("Gracidea"),
+        .name = ITEM_NAME("Scavenger Kit"),
         .price = 0,
-        .importance = 1,
         .description = COMPOUND_STRING(
-            "Bouquets made with\n"
-            "it are offered as a\n"
-            "token of gratitude."),
+            "A set of tools with\n"
+            "which to scavenge from\n"
+            "waste containers."),
+        .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
-        .type = ITEM_USE_PARTY_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_FormChange,
+        .type = ITEM_USE_FIELD,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .iconPic = gItemIcon_Gracidea,
         .iconPalette = gItemIconPalette_Gracidea,
     },
+
 
     [ITEM_REVEAL_GLASS] =
     {
@@ -13865,16 +13865,16 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_FameChecker,
     },
 
-    [ITEM_TEACHY_TV] =
+    [ITEM_TEACHY_TV] = //broken TV
     {
-        .name = ITEM_NAME("Teachy TV"),
+        .name = ITEM_NAME("Broken TV"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A TV set tuned to\n"
-            "an advice program\n"
-            "for Trainers."),
+            "An old TV beyond\n"
+            "repair. Useful for\n"
+            "scrap."),
         .importance = 1,
-        .pocket = POCKET_KEY_ITEMS,
+        .pocket = POCKET_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .iconPic = gItemIcon_TeachyTV,

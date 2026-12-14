@@ -3,7 +3,7 @@
 // Remember to modify include/constants/help_window.h to include identifiers so they can be used in event scripts.
 const struct HelpWindow gHelpWindowInfo[] =
 {
-    [HELP_START_MENU] =
+    [HELP_DESYNTH_RECIPES] =
     {
         .header = COMPOUND_STRING("Information: Pokédex"),
         .desc = COMPOUND_STRING("To access the Pokédex, press {START_BUTTON}\n"
