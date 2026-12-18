@@ -2120,3 +2120,54 @@ script OldWallyClinicRandomPokePatientSpawn {
             setflag (dailypokepatientatwallysclinic)
             }
 }
+
+
+script WallysClinicBedTime {
+	lockall
+    msgbox("Rest for a bit?", MSGBOX_YESNO)
+	if (var(VAR_RESULT) == YES) {
+	fadescreen (FADE_TO_BLACK)
+	msgbox (format("Set the wristwatch's alarm to which time?"))
+	special (StartWallClock)
+	waitstate
+	fadescreen (FADE_TO_BLACK)
+	playse (MUS_HEAL)
+	waitse
+
+        //random (4)
+        //copyvar (VAR_TEMP_1, VAR_RESULT)
+		//switch (var(VAR_RESULT))
+		//{case 0: setvar(VAR_ROUTE103_WEATHER, 3)
+		//case 1: setvar(VAR_ROUTE102_WEATHER, 3)
+		//case 2: setvar(VAR_GREATCRATER_WEATHER, 3)
+		//case 3: setvar(VAR_PETALBURGLANDFILL_WEATHER, 3)
+		//}
+
+
+		
+	playse (SE_SUCCESS)
+	waitse
+	playse (SE_SUCCESS)
+	waitse
+	playse (SE_SUCCESS)
+	waitse
+
+
+	if (flag(FLAG_SYS_POKEMON_GET) && (var(VAR_FLASHBACK_DREAM) == 0))
+	{	setvar (VAR_FLASHBACK_WAKEUPLOCATION, 4) //1 wakes up in room, 2 means wake up at Oldale, 3 in Petalburg Inn,
+		//4 in Wally's Clinic
+		fadeoutbgm (1)
+		setflag (FLAG_DOING_PLAYER_SWITCH)
+		special (SwitchCharacters)
+		clearflag (FLAG_SYS_B_DASH)
+		clearflag (FLAG_SYS_POKEDEX_GET)
+		warpsilent (MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 0)
+		}
+
+	fadescreen (FADE_FROM_BLACK)
+	special(HealPlayerParty)
+	msgbox (format("{PLAYER} wakes up."))
+	
+}
+	releaseall		
+}

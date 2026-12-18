@@ -4595,6 +4595,12 @@ script RebelHarborLoungeClerk {
 		release	
 		}
 
+
+script RebelHarbourLoungeMenu {
+	helpwindow (HELP_REBELLOUNGEMENU)
+}
+
+
 ////////////////
 
 		script trashscript {

@@ -84,11 +84,34 @@ script ScavengingSpot {
 
 	 }
 
-
-
 	endofscavenging:
 	release
 }
+
+
+script DelibinOwner {
+	lock
+
+	msgbox(format("Yaddah yaddah."))
+	
+	//Delibin Spots, runs to player.
+	//Snatches.
+	//Trainer turns around: “Hm? Delibin, what are you doing?”
+	//Delibin turns and jumps: “D-deli…”
+	//Delibin runs and Scavenger approaches: “Delibin, come back here!”
+	//“Damn it… I’m so sorry. My Delibin is really addicted to recycling stuff.
+	//… even stuff that does not belong to it.
+	//Don’t worry, I’m pretty sure it won’t leave the scrapyard.
+	//Let’s split up and find it, and get back your things!
+
+	//Then rewards scavenger kit. “You can sell stuff you find here, but it’s way more profitable to recycle them and give them new life. If you want to do that, they got a Crafting Table over at Petalburg Hardware Store where you can do just that, if you’re handy. And I daresay you are!
+
+	//REMEMBER: “Someone’s trash is someone else’s treasure”.
+
+	release
+
+}
+
 
 script PetalburgScrapyardTruck1Pointer  {
 

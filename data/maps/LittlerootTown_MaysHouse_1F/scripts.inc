@@ -1662,7 +1662,7 @@ Won_or_Caught_10:
 # 805 "data/maps/LittlerootTown_MaysHouse_1F/scripts.pory"
 	setflag RIVAL_LEAVES_HOME
 # 806 "data/maps/LittlerootTown_MaysHouse_1F/scripts.pory"
-	setflag DOLL_BATTLE
+	setflag TEMPORARYSPAWN
 # 807 "data/maps/LittlerootTown_MaysHouse_1F/scripts.pory"
 	setvar VAR_LITTLEROOT_PHASE, 4
 # 809 "data/maps/LittlerootTown_MaysHouse_1F/scripts.pory"

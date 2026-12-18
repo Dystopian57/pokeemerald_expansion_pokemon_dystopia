@@ -399,6 +399,7 @@ gSpecials::
 	def_special Script_DoesFavorLadyLikeItem
 	def_special IsFavorLadyThresholdMet
 	def_special FavorLadyGetPrize
+	def_special SwitchCharacters
 	def_special SetFavorLadyState_Complete
 	def_special GetQuizLadyState
 	def_special GetQuizAuthor

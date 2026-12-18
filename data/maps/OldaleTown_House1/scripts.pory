@@ -12,7 +12,7 @@ script OldaleHouse1Vase {
 	lock
 	if (!flag (FLAG_ITEM_OLDALEHOUSE1VASE))
 	{msgbox (format("There's something at the bottom of the vase..."))
-	giveitem (ITEM_RED_SHARD)
+	giveitem (ITEM_YELLOW_SHARD)
 	setflag (FLAG_ITEM_OLDALEHOUSE1VASE)}
 	else
 	{msgbox (format("The vase is empty."))}

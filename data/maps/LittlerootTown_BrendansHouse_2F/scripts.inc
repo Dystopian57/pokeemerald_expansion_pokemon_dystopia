@@ -766,416 +766,426 @@ DoAndroidsDreamofMareep::
 
 PlayerRoomWardrobe::
 # 438 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	lockall
-# 439 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	msgbox PlayerRoomWardrobe_Text_0
+	lock
 # 440 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	msgbox PlayerRoomWardrobe_Text_0
+# 441 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	setflag FLAG_DOING_PLAYER_SWITCH
+# 442 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	special SwitchCharacters
+# 444 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	warpsilent MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 2
+# 447 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 
 KantonianWarHistoryVol1PlayerHouse::
-# 444 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 451 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lock
-# 445 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 452 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox KantonianWarHistoryVol1PlayerHouse_Text_0
-# 447 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 454 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, KantonianWarHistoryVol1PlayerHouse_Text_1, KantonianWarHistoryVol1PlayerHouse_Text_2
-# 449 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 456 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq KantonianWarHistoryVol1PlayerHouse_2
 KantonianWarHistoryVol1PlayerHouse_1:
-# 460 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 467 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq KantonianWarHistoryVol1PlayerHouse_5
 KantonianWarHistoryVol1PlayerHouse_4:
-# 463 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 470 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 endkantonianwar1:
-# 464 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 471 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 KantonianWarHistoryVol1PlayerHouse_2:
-# 450 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 457 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	showmonpic SPECIES_PIKACHU_HOENN, 10, 3
-# 451 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	msgbox KantonianWarHistoryVol1PlayerHouse_Text_3
-# 454 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	hidemonpic
-# 455 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	showmonpic SPECIES_PIKACHU_KALOS, 10, 3
-# 456 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	msgbox KantonianWarHistoryVol1PlayerHouse_Text_4
 # 458 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	msgbox KantonianWarHistoryVol1PlayerHouse_Text_3
+# 461 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	hidemonpic
-# 459 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 462 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	showmonpic SPECIES_PIKACHU_KALOS, 10, 3
+# 463 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	msgbox KantonianWarHistoryVol1PlayerHouse_Text_4
+# 465 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	hidemonpic
+# 466 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto endkantonianwar1
 	goto KantonianWarHistoryVol1PlayerHouse_1
 
 KantonianWarHistoryVol1PlayerHouse_5:
-# 461 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 468 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto endkantonianwar1
 	goto KantonianWarHistoryVol1PlayerHouse_4
 
 
 PlayerBedSimple::
-# 468 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 475 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 469 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 476 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerBedSimple_Text_0, MSGBOX_YESNO
-# 470 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 477 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq PlayerBedSimple_2
 PlayerBedSimple_1:
-# 476 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 483 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerBedSimple_2:
-# 471 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 478 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	fadescreen FADE_TO_BLACK
-# 472 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 479 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	playse MUS_HEAL
-# 473 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 480 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerBedSimple_Text_1
-# 474 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 481 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	special HealPlayerParty
-# 475 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 482 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	fadescreen FADE_FROM_BLACK
 	goto PlayerBedSimple_1
 
 
 PlayerHouseBedTime::
-# 480 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 487 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 481 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 488 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerBedSimple_Text_0, MSGBOX_YESNO
-# 482 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 489 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq PlayerHouseBedTime_2
 PlayerHouseBedTime_1:
-# 519 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 531 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerHouseBedTime_2:
-# 483 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	fadescreen FADE_TO_BLACK
-# 484 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	msgbox PlayerHouseBedTime_Text_0
-# 485 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	special StartWallClock
-# 486 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	waitstate
-# 487 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	fadescreen FADE_TO_BLACK
-# 488 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	playse MUS_HEAL
-# 489 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	waitse
 # 490 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	random 4
+	fadescreen FADE_TO_BLACK
 # 491 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	copyvar VAR_TEMP_1, VAR_RESULT
-# 502 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	playse SE_SUCCESS
-# 503 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	msgbox PlayerHouseBedTime_Text_0
+# 492 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	special StartWallClock
+# 493 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	waitstate
+# 494 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 495 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	playse MUS_HEAL
+# 496 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	waitse
-# 504 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	playse SE_SUCCESS
-# 505 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	waitse
-# 506 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	playse SE_SUCCESS
 # 507 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	playse SE_SUCCESS
+# 508 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	waitse
 # 509 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	playse SE_SUCCESS
+# 510 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	waitse
+# 511 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	playse SE_SUCCESS
+# 512 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	waitse
+# 515 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto_if_set FLAG_SYS_POKEMON_GET, PlayerHouseBedTime_6
 PlayerHouseBedTime_4:
-# 514 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 526 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	fadescreen FADE_FROM_BLACK
-# 515 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 527 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	special HealPlayerParty
-# 516 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 528 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerHouseBedTime_Text_1
 	goto PlayerHouseBedTime_1
 
 PlayerHouseBedTime_5:
-# 510 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 516 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	setvar VAR_FLASHBACK_WAKEUPLOCATION, 1
-# 511 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 518 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	fadeoutbgm 1
-# 512 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	warpsilent MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 1
+# 519 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	setflag FLAG_DOING_PLAYER_SWITCH
+# 520 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	special SwitchCharacters
+# 521 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	clearflag FLAG_SYS_B_DASH
+# 522 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	clearflag FLAG_SYS_POKEDEX_GET
+# 523 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	warpsilent MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 0
 	goto PlayerHouseBedTime_4
 
 PlayerHouseBedTime_6:
-# 509 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 515 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_FLASHBACK_DREAM, 0
 	goto_if_eq PlayerHouseBedTime_5
 	goto PlayerHouseBedTime_4
 
 
 PlayerRoomDadPrize::
-# 523 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 535 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 524 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 536 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	checkplayergender
-# 525 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 537 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PlayerRoomDadPrize_2
-# 528 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 540 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDadPrize_Text_1
 PlayerRoomDadPrize_1:
-# 530 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 542 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomDadPrize_2:
-# 526 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 538 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDadPrize_Text_0
 	goto PlayerRoomDadPrize_1
 
 
 PlayerRoomBox::
-# 534 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 546 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 536 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 548 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto_if_unset FLAG_ITEM_BEDROOM_RIFLE, PlayerRoomBox_2
-# 555 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 567 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomBox_Text_2
 PlayerRoomBox_1:
-# 557 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 569 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 endplayerroomboxscript:
-# 558 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 570 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomBox_2:
-# 538 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 550 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomBox_Text_0
-# 539 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 551 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomBox_Text_1
-# 540 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 552 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, KantonianWarHistoryVol1PlayerHouse_Text_1, KantonianWarHistoryVol1PlayerHouse_Text_2
-# 541 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 553 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PlayerRoomBox_6
 PlayerRoomBox_5:
-# 550 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 562 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PlayerRoomBox_8
 	goto PlayerRoomBox_1
 
 PlayerRoomBox_6:
-# 542 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 554 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	playse SE_SWITCH
-# 543 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 555 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	waitse
-# 544 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 556 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	playse SE_CLICK
-# 545 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 557 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	waitse
-# 546 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 558 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	giveitem ITEM_CATCHING_CHARM
-# 547 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 559 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	setflag FLAG_ITEM_BEDROOM_RIFLE
 	goto PlayerRoomBox_5
 
 PlayerRoomBox_8:
-# 551 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 563 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto endplayerroomboxscript
 	goto PlayerRoomBox_1
 
 
 PlayerRoomTrashCan::
-# 564 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 576 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 565 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 577 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto_if_unset FLAG_ITEM_BEDROOM_TRASHCAN, PlayerRoomTrashCan_2
-# 570 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 582 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomTrashCan_Text_1
 PlayerRoomTrashCan_1:
-# 571 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 583 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomTrashCan_2:
-# 566 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 578 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomTrashCan_Text_0
-# 567 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 579 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	giveitem ITEM_FOCUS_BAND
-# 568 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 580 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	setflag FLAG_ITEM_BEDROOM_TRASHCAN
 	goto PlayerRoomTrashCan_1
 
 
 PlayerRoomWarmBedding::
-# 575 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 587 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 576 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 588 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto_if_unset FLAG_ITEM_WARM_BEDDING, PlayerRoomWarmBedding_2
-# 582 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 594 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomWarmBedding_Text_1
 PlayerRoomWarmBedding_1:
-# 583 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 595 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomWarmBedding_2:
-# 577 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 589 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomWarmBedding_Text_0
-# 578 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 590 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	removeobject 14
-# 579 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 591 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	giveitem ITEM_SCROLL_OF_DARKNESS
-# 580 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 592 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	setflag FLAG_ITEM_WARM_BEDDING
 	goto PlayerRoomWarmBedding_1
 
 
 PlayerRoomTextbooks::
-# 590 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 602 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 591 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 603 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomTextbooks_Text_0
-# 592 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 604 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 
 PlayerRoomDiary::
-# 596 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 608 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 597 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 609 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 opendiary:
-# 598 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 610 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDiary_Text_0
-# 599 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, PlayerRoomDiary_Text_1, PlayerRoomDiary_Text_2, PlayerRoomDiary_Text_3, PlayerRoomDiary_Text_4
-# 600 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 612 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PlayerRoomDiary_2
 PlayerRoomDiary_1:
-# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 623 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PlayerRoomDiary_5
 PlayerRoomDiary_4:
-# 618 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 630 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq PlayerRoomDiary_8
 PlayerRoomDiary_7:
-# 626 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 638 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq PlayerRoomDiary_11
 PlayerRoomDiary_10:
-# 628 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 640 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomDiary_2:
-# 601 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 613 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	showmonpic SPECIES_ALCREMIE, 10, 3
-# 602 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 614 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDiary_Text_5
-# 608 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 620 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	hidemonpic
-# 609 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 621 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto opendiary
 	goto PlayerRoomDiary_1
 
 PlayerRoomDiary_5:
-# 612 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 624 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDiary_Text_6
-# 617 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 629 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto opendiary
 	goto PlayerRoomDiary_4
 
 PlayerRoomDiary_8:
-# 619 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 631 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomDiary_Text_7
-# 624 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto opendiary
 	goto PlayerRoomDiary_7
 
 PlayerRoomDiary_11:
-# 627 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 639 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	goto PlayerRoomDiary_10
 
 
 PlayerRoomMail::
-# 632 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 644 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	lockall
-# 633 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 645 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_0
-# 634 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 646 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 backtomail:
-# 635 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 647 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_1
-# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 648 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, PlayerRoomMail_Text_2, PlayerRoomMail_Text_3, PlayerRoomMail_Text_4, PlayerRoomMail_Text_5
-# 637 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 649 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PlayerRoomMail_2
 PlayerRoomMail_1:
-# 644 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 656 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq PlayerRoomMail_5
 PlayerRoomMail_4:
-# 665 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 677 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq PlayerRoomMail_8
 PlayerRoomMail_7:
-# 674 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 686 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq PlayerRoomMail_15
 PlayerRoomMail_14:
-# 676 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 688 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	return
 
 PlayerRoomMail_2:
-# 638 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 650 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_6
-# 642 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 654 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto backtomail
 	goto PlayerRoomMail_1
 
 PlayerRoomMail_5:
-# 645 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 657 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	checkplayergender
-# 646 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 658 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	compare VAR_RESULT, MALE
 	goto_if_eq PlayerRoomMail_11
-# 656 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 668 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_8
 PlayerRoomMail_10:
-# 664 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 676 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto backtomail
 	goto PlayerRoomMail_4
 
 PlayerRoomMail_8:
-# 666 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 678 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_9
-# 672 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 684 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	goto backtomail
 	goto PlayerRoomMail_7
 
 PlayerRoomMail_11:
-# 647 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 659 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	msgbox PlayerRoomMail_Text_7
 	goto PlayerRoomMail_10
 
 PlayerRoomMail_15:
-# 675 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 687 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	releaseall
 	goto PlayerRoomMail_14
 
 
-# 679 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 691 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 cantleavebedroom:
-# 680 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 692 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	walk_down
 	step_end
 
@@ -1249,26 +1259,25 @@ DoAndroidsDreamofMareep_Text_0:
 	.string "time.$"
 
 PlayerRoomWardrobe_Text_0:
-# 439 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
-	.string "The wardrobe is full of dirty, smelly\n"
-	.string "clothes.$"
+# 440 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+	.string "Changing outfits.$"
 
 KantonianWarHistoryVol1PlayerHouse_Text_0:
-# 445 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 452 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "A book's cover reads “History of the\n"
 	.string "Kantonian War, Volume 1”.\p"
 	.string "Read it?$"
 
 KantonianWarHistoryVol1PlayerHouse_Text_1:
-# 447 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 454 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Yes$"
 
 KantonianWarHistoryVol1PlayerHouse_Text_2:
-# 447 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 454 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "No$"
 
 KantonianWarHistoryVol1PlayerHouse_Text_3:
-# 451 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 458 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "February, 1996. Team Rocket, a criminal\n"
 	.string "organization with a strong presence in\l"
 	.string "the Kanto region, invades the\l"
@@ -1276,96 +1285,96 @@ KantonianWarHistoryVol1PlayerHouse_Text_3:
 	.string "technological company in Saffron City.$"
 
 KantonianWarHistoryVol1PlayerHouse_Text_4:
-# 456 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 463 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "They defeat all opposition, and the\n"
 	.string "leader of Team Rocket, Giovanni,\l"
 	.string "assumes control of the company.$"
 
 PlayerBedSimple_Text_0:
-# 469 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 476 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Rest for a bit?$"
 
 PlayerBedSimple_Text_1:
-# 473 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 480 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "You rest for a while.$"
 
 PlayerHouseBedTime_Text_0:
-# 484 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 491 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Set the wristwatch's alarm to which\n"
 	.string "time?$"
 
 PlayerHouseBedTime_Text_1:
-# 516 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 528 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "{PLAYER} wakes up.$"
 
 PlayerRoomDadPrize_Text_0:
-# 526 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 538 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "It's dad's Battle Frontier trophy.\p"
 	.string "It's quite dusty and has lost most of\n"
 	.string "its sheen.$"
 
 PlayerRoomDadPrize_Text_1:
-# 528 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 540 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "It's mom's Battle Frontier trophy.\p"
 	.string "It's quite dusty and has lost most of\n"
 	.string "its sheen.$"
 
 PlayerRoomBox_Text_0:
-# 538 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 550 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "A Pokéball Rifle is dissasembled inside\n"
 	.string "the box.$"
 
 PlayerRoomBox_Text_1:
-# 539 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 551 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Assemble it?$"
 
 PlayerRoomBox_Text_2:
-# 555 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 567 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "The box is empty.$"
 
 PlayerRoomTrashCan_Text_0:
-# 566 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 578 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "There's something in the trash can...$"
 
 PlayerRoomTrashCan_Text_1:
-# 570 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 582 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "The trash can is empty.$"
 
 PlayerRoomWarmBedding_Text_0:
-# 577 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 589 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "It's an extra set of bedding for the\n"
 	.string "winter.$"
 
 PlayerRoomWarmBedding_Text_1:
-# 582 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 594 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "There's nothing here.$"
 
 PlayerRoomTextbooks_Text_0:
-# 591 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 603 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "A pile of textbooks lies beside the bed.$"
 
 PlayerRoomDiary_Text_0:
-# 598 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 610 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "A diary is open on top of the desk.$"
 
 PlayerRoomDiary_Text_1:
-# 599 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Oldest entry$"
 
 PlayerRoomDiary_Text_2:
-# 599 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Old entry$"
 
 PlayerRoomDiary_Text_3:
-# 599 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Newest entry$"
 
 PlayerRoomDiary_Text_4:
-# 599 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 611 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Don't read$"
 
 PlayerRoomDiary_Text_5:
-# 602 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 614 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Today dad and mom gave me the best\n"
 	.string "birthday gift ever - my first Pokémon!\p"
 	.string "Mommy said it's a Mankey, a Fighting\n"
@@ -1381,7 +1390,7 @@ PlayerRoomDiary_Text_5:
 	.string "I think everyone was sad today.$"
 
 PlayerRoomDiary_Text_6:
-# 612 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 624 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Today, Mankey and I are being drafted\n"
 	.string "into the Hoenn army.\p"
 	.string "After our training, we will be sent to\n"
@@ -1395,7 +1404,7 @@ PlayerRoomDiary_Text_6:
 	.string "even my feelings.$"
 
 PlayerRoomDiary_Text_7:
-# 619 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 631 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Grandfather was right all along. I am\n"
 	.string "spineless. Useless.\p"
 	.string "There is nothing of him or of my parents\n"
@@ -1412,33 +1421,33 @@ PlayerRoomDiary_Text_7:
 	.string "end.$"
 
 PlayerRoomMail_Text_0:
-# 633 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 645 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "A laptop is on the floor, with Devon Mail\n"
 	.string "open.$"
 
 PlayerRoomMail_Text_1:
-# 635 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 647 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "There's three mails in the inbox, from\n"
 	.string "three different senders.$"
 
 PlayerRoomMail_Text_2:
-# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 648 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Devon Co. Deliveries$"
 
 PlayerRoomMail_Text_3:
-# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 648 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Petalburg Gym$"
 
 PlayerRoomMail_Text_4:
-# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 648 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Oldale DLC$"
 
 PlayerRoomMail_Text_5:
-# 636 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 648 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "Ignore laptop$"
 
 PlayerRoomMail_Text_6:
-# 638 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 650 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "From: Devon Corporation Deliveries.\n"
 	.string "Subject: Mail has been delivered.\p"
 	.string "After failing to deliver your package\n"
@@ -1451,7 +1460,7 @@ PlayerRoomMail_Text_6:
 	.string "Devon Corporation$"
 
 PlayerRoomMail_Text_7:
-# 647 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 659 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "From: Petalburg Gym.\n"
 	.string "Subject: How's it going, {PLAYER}?\p"
 	.string "Hey lad. How is your leg? Does it still\n"
@@ -1470,7 +1479,7 @@ PlayerRoomMail_Text_7:
 	.string "Norman.$"
 
 PlayerRoomMail_Text_8:
-# 656 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 668 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "From: Petalburg Gym.\n"
 	.string "Subject: How's it going, {PLAYER}?\p"
 	.string "Hey lass. How is your arm? Does it still\n"
@@ -1489,7 +1498,7 @@ PlayerRoomMail_Text_8:
 	.string "Norman.$"
 
 PlayerRoomMail_Text_9:
-# 666 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
+# 678 "data/maps/LittlerootTown_BrendansHouse_2F/scripts.pory"
 	.string "From: Oldale Devon Learning Center.\n"
 	.string "Subject: You are not alone.\p"
 	.string "Did you live through traumatic\n"

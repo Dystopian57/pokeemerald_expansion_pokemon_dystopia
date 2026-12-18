@@ -46,7 +46,7 @@
 #define GOTSTARTER1         0x20 // Obtained first starter
 #define GOTSTARTER2         0x21 // Obtained second starter
 #define GOTSTARTER3         0x22 // Obtained third starter
-#define DOLL_BATTLE         0x23 // For the Doll battle in May's house
+#define TEMPORARYSPAWN         0x23 // For the Doll battle in May's house
 #define RIVAL_LEAVES_HOME   0x24 // CAN SHOWXYOBJECTAT
 #define InsistonPika1       0x25 // Unused Flag
 #define InsistonPika2       0x26 // Unused Flag
@@ -746,10 +746,10 @@
 #define completedwallyparttimequest  0x2A5 // Unused Flag
 #define secondwallypatientcured  0x2A6 // Unused Flag
 #define thirdwallypatientcured  0x2A7 // Unused Flag
-#define FLAG_UNUSED_0x2A8  0x2A8 // Unused Flag
-#define FLAG_UNUSED_0x2A9  0x2A9 // Unused Flag
-#define FLAG_UNUSED_0x2AA  0x2AA // Unused Flag
-#define FLAG_UNUSED_0x2AB  0x2AB // Unused Flag
+#define FLAG_DOING_PLAYER_SWITCH  0x2A8 // Unused Flag
+#define dexnavsearch  0x2A9 // Unused Flag
+#define dexnavget  0x2AA // Unused Flag
+#define dexnavhiddenmondetector  0x2AB // Unused Flag
 #define FLAG_UNUSED_0x2AC  0x2AC // Unused Flag
 #define FLAG_UNUSED_0x2AD  0x2AD // Unused Flag
 #define FLAG_UNUSED_0x2AE  0x2AE // Unused Flag
@@ -1372,7 +1372,7 @@
 #define FLAG_SYS_POKEMON_GET                         (SYSTEM_FLAGS + 0x0) // FLAG_0x860
 #define FLAG_SYS_POKEDEX_GET                         (SYSTEM_FLAGS + 0x1)
 #define FLAG_SYS_POKENAV_GET                         (SYSTEM_FLAGS + 0x2)
-#define FLAG_UNUSED_0x863                            (SYSTEM_FLAGS + 0x3) // Unused Flag
+#define pokemonamieunlock                            (SYSTEM_FLAGS + 0x3) // Unused Flag
 #define FLAG_SYS_GAME_CLEAR                          (SYSTEM_FLAGS + 0x4)
 #define FLAG_SYS_CHAT_USED                           (SYSTEM_FLAGS + 0x5)
 #define FLAG_UNLOCKED_TRENDY_SAYINGS                 (SYSTEM_FLAGS + 0x6)

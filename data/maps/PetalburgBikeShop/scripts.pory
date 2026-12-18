@@ -5,6 +5,9 @@ mapscripts PetalburgBikeShop_MapScripts {
 	}
 	
 
+
+
+
 script PetalburgBikeShopMapscriptBundle {
 	gettimeofday
 		if (var(VAR_0x8000) == TIME_MORNING)
@@ -40,7 +43,7 @@ enddaynighthardwareworkshop:
 }
 
 script HardwareStoreDesynthRecipeSign {
-	helpwindow (HELP_DESYNTH_RECIPES)
+	helpwindow (HELP_SCRAP_RECIPES)
 	
 }
 
@@ -50,12 +53,38 @@ script GiveitemsinHardwareStore {
 }
 
 
-script DesynthTest {
+script HardwareStoreCraftingTable {
+    lock
+
+    msgbox(format("It's a Crafting Table... what to do?"))
+
+            dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
+            "Craft something",
+            "Scrap items",
+            "Nothing",        
+            )
+            if (var(VAR_RESULT) == 0) {
+            goto (Craft_EventScript_OpenCraftMenu)
+            }
+
+            if (var(VAR_RESULT) == 1) {
+            goto (Craft_Scrap)
+            }
+
+            if (var(VAR_RESULT) == 2) {
+            release
+            }
+
+    release
+}
+
+
+script Craft_Scrap {
     lock
 	specialvar (VAR_RESULT, PlayerHasScrapMaterial)
 
     if(var(VAR_RESULT) == TRUE){ 
-        msgbox(format("Select Scrap Material."))
+        msgbox(format("Select the item to Scrap."))
         fadescreenswapbuffers (FADE_TO_BLACK)
         special (Bag_ChooseScrapMaterial)
         waitstate
@@ -227,6 +256,7 @@ script DesynthTest {
     NoScrapMaterial:
         msgbox(format("There is nothing to scrap in the bag."))
     endofdesynth:
+    closemessage
     release
 	end
 }

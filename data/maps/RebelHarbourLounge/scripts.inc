@@ -6195,35 +6195,41 @@ PetalburgHarbourKitchenHelperCleaning_5:
 	goto PetalburgHarbourKitchenHelperCleaning_4
 
 
+RebelHarbourLoungeMenu::
+# 4600 "data/maps/RebelHarbourLounge/scripts.pory"
+	helpwindow HELP_REBELLOUNGEMENU
+	return
+
+
 trashscript::
-# 4601 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4607 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox trashscript_Text_0
-# 4605 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4611 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 6
 	goto_if_lt trashscript_2
 trashscript_1:
-# 4607 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4613 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_PETALBURG_PHASE, 6
 	goto_if_eq trashscript_4
 	return
 
 trashscript_2:
-# 4606 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4612 "data/maps/RebelHarbourLounge/scripts.pory"
 	bufferstring STR_VAR_1, trashscript_Text_1
 	goto trashscript_1
 
 trashscript_4:
-# 4608 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
 	bufferstring STR_VAR_1, trashscript_Text_2
 	return
 
 
 PetalburgHarbourMenuList::
-# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4620 "data/maps/RebelHarbourLounge/scripts.pory"
 	msgbox PetalburgHarbourMenuList_Text_0
-# 4616 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4622 "data/maps/RebelHarbourLounge/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, RebelHarborLoungeClerk_Text_40, RebelHarborLoungeClerk_Text_21, RebelHarborLoungeClerk_Text_22, RebelHarborLoungeClerk_Text_23, RebelHarborLoungeClerk_Text_24, RebelHarborLoungeClerk_Text_25, RebelHarborLoungeClerk_Text_26, RebelHarborLoungeClerk_Text_27, RebelHarborLoungeClerk_Text_28, RebelHarborLoungeClerk_Text_29, RebelHarborLoungeClerk_Text_30, RebelHarborLoungeClerk_Text_31, RebelHarborLoungeClerk_Text_32, RebelHarborLoungeClerk_Text_33, RebelHarborLoungeClerk_Text_34, RebelHarborLoungeClerk_Text_35, RebelHarborLoungeClerk_Text_36, RebelHarborLoungeClerk_Text_37
-# 4636 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4642 "data/maps/RebelHarbourLounge/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq PetalburgHarbourMenuList_1
 	return
@@ -7839,7 +7845,7 @@ PetalburgHarbourKitchenHelperCleaning_Text_0:
 	.string "people work? Get out of my space.$"
 
 trashscript_Text_0:
-# 4601 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4607 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Some people left without paying today.\n"
 	.string "And it's not coming out of my pocket.\p"
 	.string "It's coming out of yours. (2000 is top\n"
@@ -7847,13 +7853,13 @@ trashscript_Text_0:
 	.string "table.)$"
 
 trashscript_Text_1:
-# 4606 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4612 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "???$"
 
 trashscript_Text_2:
-# 4608 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "Rebento$"
 
 PetalburgHarbourMenuList_Text_0:
-# 4614 "data/maps/RebelHarbourLounge/scripts.pory"
+# 4620 "data/maps/RebelHarbourLounge/scripts.pory"
 	.string "A long menu list is written on the board.$"

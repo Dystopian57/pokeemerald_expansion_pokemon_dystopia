@@ -2491,7 +2491,7 @@ script AideeBasementIdleTalk {
 										createfieldmugshot (MUGSHOT_AIDEE , EMOTE_POKEBALL)
 										setspeaker ([SP_NAME_AIDEE])
 										msgbox (format("Mimiyurui, huh? Well, to unsafen this one we need 
-										a {COLOR RED}INSERT ITEM{COLOR DARK_GRAY}..."))
+										a {COLOR RED}Purachu Doll{COLOR DARK_GRAY}..."))
 										
 										
 										if (checkdecor (DECOR_PURACHU_DOLL)  == TRUE)
@@ -2585,6 +2585,68 @@ script AideeBasementIdleTalk {
 
 	finishunsafentutorial:
 	finishsafemontradescript:
+
+		GetGameStat(GAME_STAT_RODE_CABLE_CAR)
+		copyvar(VAR_0x8000, VAR_RESULT)
+		if (var(VAR_RESULT) == 5 && !flag (dexnavget))
+		{
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_HAPPY)
+			msgbox (format("Oh, {PLAYER} - this marks the FIFTH Safemon you have brought to Unsafen!"))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_NORMAL)
+			msgbox (format("It's a modest milestone, but your help is lifting some field work
+			off my busy schedule."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_TALK)
+			msgbox (format("Not like I'm idling during my newly found free time - quite the contrary..."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_HAPPY)
+			msgbox (format("And to prove it... here it comes! Initiating... forceful Devondex Update!"))
+			removefieldmugshot
+			setspeaker (NULL)
+			closemessage
+			playse (SE_DEX_SEARCH)
+			waitse
+			playfanfare (MUS_OBTAIN_ITEM)
+			msgbox (format("{COLOR GREEN}The Devondex begins to rumble -
+			the option {COLOR BLUE}“Dexnav”{COLOR GREEN} appears on the screen!"))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_HAPPY)
+			msgbox (format("I've just installed the {COLOR BLUE}Dexnav{COLOR DARK_GRAY} function
+			on your Devondex, {PLAYER}!"))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_TALK)
+			msgbox (format("It will allow you to scan both Pokémon and Safemon you have registered in the
+			Devondex, and point you in their direction."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_NORMAL)
+			msgbox (format("Unlike the Pokémon that just assault you however, these ones are likely to be
+			more skittish..."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_TALK)
+			msgbox (format("Which means you should be careful when approaching them."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_HAPPY)
+			msgbox (format("Birch told me you're a gamer, right? Well, imagine yourself pressing, I don't
+			know, “B” on your controller, and walking reeeal slowly towards them."))
+
+			setspeaker ([SP_NAME_AIDEE])
+			createfieldmugshot (MUGSHOT_AIDEE , EMOTE_NORMAL)
+			msgbox (format("I hope this makes it more efficient to help us with our research. And more fun too!"))
+
+			setflag (dexnavget)
+		}
+
 	applymovement (1, moves(face_down))
 	removefieldmugshot
 	releaseall

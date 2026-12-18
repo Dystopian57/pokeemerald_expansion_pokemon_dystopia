@@ -3353,6 +3353,81 @@ OldWallyClinicRandomPokePatientSpawn_9:
 	goto OldWallyClinicRandomPokePatientSpawn_3
 
 
+WallysClinicBedTime::
+# 2126 "data/maps/PetalburgBeachClinic/scripts.pory"
+	lockall
+# 2127 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallysClinicBedTime_Text_0, MSGBOX_YESNO
+# 2128 "data/maps/PetalburgBeachClinic/scripts.pory"
+	compare VAR_RESULT, YES
+	goto_if_eq WallysClinicBedTime_2
+WallysClinicBedTime_1:
+# 2172 "data/maps/PetalburgBeachClinic/scripts.pory"
+	releaseall
+	return
+
+WallysClinicBedTime_2:
+# 2129 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 2130 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallysClinicBedTime_Text_1
+# 2131 "data/maps/PetalburgBeachClinic/scripts.pory"
+	special StartWallClock
+# 2132 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitstate
+# 2133 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreen FADE_TO_BLACK
+# 2134 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse MUS_HEAL
+# 2135 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 2148 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_SUCCESS
+# 2149 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 2150 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_SUCCESS
+# 2151 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 2152 "data/maps/PetalburgBeachClinic/scripts.pory"
+	playse SE_SUCCESS
+# 2153 "data/maps/PetalburgBeachClinic/scripts.pory"
+	waitse
+# 2156 "data/maps/PetalburgBeachClinic/scripts.pory"
+	goto_if_set FLAG_SYS_POKEMON_GET, WallysClinicBedTime_6
+WallysClinicBedTime_4:
+# 2167 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadescreen FADE_FROM_BLACK
+# 2168 "data/maps/PetalburgBeachClinic/scripts.pory"
+	special HealPlayerParty
+# 2169 "data/maps/PetalburgBeachClinic/scripts.pory"
+	msgbox WallysClinicBedTime_Text_2
+	goto WallysClinicBedTime_1
+
+WallysClinicBedTime_5:
+# 2157 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setvar VAR_FLASHBACK_WAKEUPLOCATION, 4
+# 2159 "data/maps/PetalburgBeachClinic/scripts.pory"
+	fadeoutbgm 1
+# 2160 "data/maps/PetalburgBeachClinic/scripts.pory"
+	setflag FLAG_DOING_PLAYER_SWITCH
+# 2161 "data/maps/PetalburgBeachClinic/scripts.pory"
+	special SwitchCharacters
+# 2162 "data/maps/PetalburgBeachClinic/scripts.pory"
+	clearflag FLAG_SYS_B_DASH
+# 2163 "data/maps/PetalburgBeachClinic/scripts.pory"
+	clearflag FLAG_SYS_POKEDEX_GET
+# 2164 "data/maps/PetalburgBeachClinic/scripts.pory"
+	warpsilent MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 0
+	goto WallysClinicBedTime_4
+
+WallysClinicBedTime_6:
+# 2156 "data/maps/PetalburgBeachClinic/scripts.pory"
+	compare VAR_FLASHBACK_DREAM, 0
+	goto_if_eq WallysClinicBedTime_5
+	goto WallysClinicBedTime_4
+
+
 # 138 "data/maps/PetalburgBeachClinic/scripts.pory"
 WallyPartTimeDaily_Movement_0:
 # 138 "data/maps/PetalburgBeachClinic/scripts.pory"
@@ -4799,3 +4874,16 @@ WallysClinicPatientF_Text_0:
 	.string "also people.\p"
 	.string "But I wonder... who takes care of him\n"
 	.string "when he's sick?$"
+
+WallysClinicBedTime_Text_0:
+# 2127 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Rest for a bit?$"
+
+WallysClinicBedTime_Text_1:
+# 2130 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "Set the wristwatch's alarm to which\n"
+	.string "time?$"
+
+WallysClinicBedTime_Text_2:
+# 2169 "data/maps/PetalburgBeachClinic/scripts.pory"
+	.string "{PLAYER} wakes up.$"

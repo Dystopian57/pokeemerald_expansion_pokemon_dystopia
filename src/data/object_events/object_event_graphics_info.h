@@ -1579,7 +1579,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_punkm = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebeladminf = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_4,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -1598,7 +1598,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebeladminf = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebeladminm = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_4,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -1617,7 +1617,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebeladminm = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelgruntf = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_3,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -1636,7 +1636,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelgruntf = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelgruntm = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_3,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -2186,7 +2186,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelgruntmbat = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelgruntfsign = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_3,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -2245,7 +2245,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_smallninkaburi = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_rebelflag = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_4,
+    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -6266,7 +6266,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_UnionRoomAttendant
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Red = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
+    .paletteTag = OBJ_EVENT_PAL_TAG_MAY,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,
@@ -6285,7 +6285,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Red = {
 
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Leaf = {
     .tileTag = TAG_NONE,
-    .paletteTag = OBJ_EVENT_PAL_TAG_RED_LEAF,
+    .paletteTag = OBJ_EVENT_PAL_TAG_MAY,
     .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
     .size = 256,
     .width = 16,

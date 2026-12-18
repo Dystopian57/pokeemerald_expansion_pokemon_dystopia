@@ -507,7 +507,7 @@ OldaleVendingMachine_18:
 
 OldaleVendingMachine_11:
 # 368 "data/maps/OldaleTown/scripts.pory"
-	checkmoney 200
+	checkmoney 400
 # 369 "data/maps/OldaleTown/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq OldaleVendingMachine_25
@@ -600,7 +600,7 @@ OldaleVendingMachine_22:
 
 OldaleVendingMachine_25:
 # 370 "data/maps/OldaleTown/scripts.pory"
-	removemoney 200
+	removemoney 400
 # 371 "data/maps/OldaleTown/scripts.pory"
 	updatemoneybox
 # 372 "data/maps/OldaleTown/scripts.pory"
@@ -624,9 +624,9 @@ gotlavacookie:
 # 384 "data/maps/OldaleTown/scripts.pory"
 	hidemoneybox
 # 385 "data/maps/OldaleTown/scripts.pory"
-	giveitem ITEM_HEAL_POWDER
+	giveitem ITEM_LAVA_COOKIE
 # 387 "data/maps/OldaleTown/scripts.pory"
-	random 20
+	random 10
 # 388 "data/maps/OldaleTown/scripts.pory"
 	goto_if_ne VAR_RESULT, 0, endvendingmachine
 # 389 "data/maps/OldaleTown/scripts.pory"
@@ -1751,7 +1751,7 @@ OldaleDevonGrunts_37:
 # 1074 "data/maps/OldaleTown/scripts.pory"
 	applymovement 15, OldaleDevonGrunts_Movement_3
 # 1075 "data/maps/OldaleTown/scripts.pory"
-	clearflag DOLL_BATTLE
+	clearflag TEMPORARYSPAWN
 # 1076 "data/maps/OldaleTown/scripts.pory"
 	addobject 36
 # 1077 "data/maps/OldaleTown/scripts.pory"
@@ -1905,7 +1905,7 @@ OldaleDevonGrunts_55:
 # 1165 "data/maps/OldaleTown/scripts.pory"
 	waitmovement 36
 # 1166 "data/maps/OldaleTown/scripts.pory"
-	setflag DOLL_BATTLE
+	setflag TEMPORARYSPAWN
 # 1167 "data/maps/OldaleTown/scripts.pory"
 	removeobject 36
 # 1168 "data/maps/OldaleTown/scripts.pory"
@@ -4602,7 +4602,7 @@ OldaleVendingMachine_Text_2:
 
 OldaleVendingMachine_Text_3:
 # 256 "data/maps/OldaleTown/scripts.pory"
-	.string "Lava Cookie - 200¥$"
+	.string "Lava Cookie - 400¥$"
 
 OldaleVendingMachine_Text_4:
 # 256 "data/maps/OldaleTown/scripts.pory"

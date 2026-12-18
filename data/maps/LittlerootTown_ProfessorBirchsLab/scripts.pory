@@ -1460,7 +1460,8 @@ else
 	removefieldmugshot
 	createfieldmugshot (MUGSHOT_BALSAM , EMOTE_HAPPY)
 	msgbox (format("It's a group session, by the way - try to make some friends!"))
-	goto (finishbalsamidletalk)}
+	}
+	goto (finishbalsamidletalk)
 
 	//if(var(VAR_LITTLEROOT_PHASE) == 4)
 	//{msgbox (format("Hm? Birch asked you to check on {RIVAL}?"))

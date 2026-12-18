@@ -60,6 +60,7 @@ script InnNPCStopsPlayerfromInn {
 					clearflag (seenweatheratinnvisit)
 					clearflag (claimedinnfreedrink)
 					clearflag (watcheddevoninnshow)
+					//setflag (FLAG_TEMP_HIDE_FOLLOWER)
 					//setobjectxyperm (3, 0, 0)
 					//setmetatile (3, 1, METATILE_General_Door_PokeCenter, FALSE)
 					goto (enddevoninnscript2)}

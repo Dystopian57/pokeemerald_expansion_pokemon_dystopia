@@ -1228,15 +1228,29 @@ script RiverFerryBoat {
 	releaseall
 	}
 
-script RiverFerryManNotThatEntry {
+script RiverFerryManNotThatEntryNorth {
+	lockall
+	setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
+	applymovement (37, moves(face_player))
+	applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_in_place_down * 1))
+	msgbox(format("Not so fast, young one...! If you want to board, do it after me."))
+	closemessage
+	applymovement (37, moves(face_left))
+	applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_left * 1))
+	waitmovement (OBJ_EVENT_ID_PLAYER)
+	releaseall
+	}
+
+script RiverFerryManNotThatEntrySouth {
 	lockall
 	setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
 	applymovement (34, moves(face_player))
 	applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_in_place_down * 1))
 	msgbox(format("Not so fast, young one...! If you want to board, do it after me."))
 	closemessage
+	applymovement (34, moves(face_left))
 	applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_left * 1))
-	waitmovement
+	waitmovement (OBJ_EVENT_ID_PLAYER)
 	releaseall
 	}
 

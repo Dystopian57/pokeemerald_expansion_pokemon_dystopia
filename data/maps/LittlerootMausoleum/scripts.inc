@@ -392,7 +392,7 @@ LittlerootMausoleum_HexGirl_16:
 # 175 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_9
 # 177 "data/maps/LittlerootMausoleum/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, LittlerootMausoleum_HexGirl_Text_10, LittlerootMausoleum_HexGirl_Text_11
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, LittlerootMausoleum_HexGirl_Text_10, LittlerootMausoleum_HexGirl_Text_11
 # 179 "data/maps/LittlerootMausoleum/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq LittlerootMausoleum_HexGirl_30
@@ -824,169 +824,365 @@ MausoleumHealingSigil::
 	return
 
 
-MausoleumTombstone::
+MausoleumBoneSign::
 # 468 "data/maps/LittlerootMausoleum/scripts.pory"
 	lockall
 # 469 "data/maps/LittlerootMausoleum/scripts.pory"
-	msgbox MausoleumTombstone_Text_0
+	msgbox MausoleumBoneSign_Text_0
 # 470 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
-MausoleumIncense::
+MausoleumBoneBox::
 # 474 "data/maps/LittlerootMausoleum/scripts.pory"
-	lockall
-# 475 "data/maps/LittlerootMausoleum/scripts.pory"
-	msgbox MausoleumIncense_Text_0
+	lock
 # 476 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_0
+	checkitem ITEM_RARE_BONE
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq MausoleumBoneBox_2
+	checkitem ITEM_SKULL_FOSSIL
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq MausoleumBoneBox_2
+MausoleumBoneBox_1:
+# 571 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_11
+# 572 "data/maps/LittlerootMausoleum/scripts.pory"
+	goto boneofferingchoice
+# 574 "data/maps/LittlerootMausoleum/scripts.pory"
+endofmausoleumboneoffering:
+# 575 "data/maps/LittlerootMausoleum/scripts.pory"
+	release
+	return
+
+MausoleumBoneBox_2:
+# 479 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_1
+# 480 "data/maps/LittlerootMausoleum/scripts.pory"
+boneofferingchoice:
+# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, MausoleumBoneBox_Text_2, MausoleumBoneBox_Text_3, MausoleumBoneBox_Text_4
+# 483 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, 2
+	goto_if_eq MausoleumBoneBox_7
+MausoleumBoneBox_6:
+# 486 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq MausoleumBoneBox_10
+MausoleumBoneBox_9:
+# 528 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq MausoleumBoneBox_12
+	goto MausoleumBoneBox_1
+
+MausoleumBoneBox_7:
+# 484 "data/maps/LittlerootMausoleum/scripts.pory"
+	goto endofmausoleumboneoffering
+	goto MausoleumBoneBox_6
+
+MausoleumBoneBox_10:
+	checkitem ITEM_RARE_BONE
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq MausoleumBoneBox_15
+MausoleumBoneBox_14:
+	checkitem ITEM_RARE_BONE
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq MausoleumBoneBox_20
+	goto MausoleumBoneBox_9
+
+MausoleumBoneBox_12:
+	checkitem ITEM_SKULL_FOSSIL
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq MausoleumBoneBox_18
+MausoleumBoneBox_17:
+	checkitem ITEM_SKULL_FOSSIL
+# 0 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq MausoleumBoneBox_22
+	goto MausoleumBoneBox_1
+
+MausoleumBoneBox_15:
+# 490 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_5
+# 491 "data/maps/LittlerootMausoleum/scripts.pory"
+	goto endofmausoleumboneoffering
+	goto MausoleumBoneBox_14
+
+MausoleumBoneBox_18:
+# 532 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_9
+# 533 "data/maps/LittlerootMausoleum/scripts.pory"
+	goto endofmausoleumboneoffering
+	goto MausoleumBoneBox_17
+
+MausoleumBoneBox_20:
+# 497 "data/maps/LittlerootMausoleum/scripts.pory"
+	closemessage
+# 498 "data/maps/LittlerootMausoleum/scripts.pory"
+	playse SE_SWITCH
+# 499 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitse
+# 501 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_6
+# 502 "data/maps/LittlerootMausoleum/scripts.pory"
+	closemessage
+# 504 "data/maps/LittlerootMausoleum/scripts.pory"
+	addvar VAR_BONEOFFERING, + 1
+# 505 "data/maps/LittlerootMausoleum/scripts.pory"
+	removeitem ITEM_RARE_BONE, 1
+# 507 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_BONEOFFERING, 3
+	goto_if_eq MausoleumBoneBox_24
+	goto MausoleumBoneBox_9
+
+MausoleumBoneBox_22:
+# 538 "data/maps/LittlerootMausoleum/scripts.pory"
+	closemessage
+# 539 "data/maps/LittlerootMausoleum/scripts.pory"
+	playse SE_SWITCH
+# 540 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitse
+# 542 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_10
+# 543 "data/maps/LittlerootMausoleum/scripts.pory"
+	closemessage
+# 545 "data/maps/LittlerootMausoleum/scripts.pory"
+	addvar VAR_BONEOFFERING, + 1
+# 546 "data/maps/LittlerootMausoleum/scripts.pory"
+	removeitem ITEM_SKULL_FOSSIL, 1
+# 548 "data/maps/LittlerootMausoleum/scripts.pory"
+	compare VAR_BONEOFFERING, 3
+	goto_if_eq MausoleumBoneBox_26
+	goto MausoleumBoneBox_1
+
+MausoleumBoneBox_24:
+# 508 "data/maps/LittlerootMausoleum/scripts.pory"
+	clearflag TEMPORARYSPAWN
+# 509 "data/maps/LittlerootMausoleum/scripts.pory"
+	addobject 10
+# 510 "data/maps/LittlerootMausoleum/scripts.pory"
+	playse SE_M_CONFUSE_RAY
+# 511 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitse
+# 513 "data/maps/LittlerootMausoleum/scripts.pory"
+	playmoncry SPECIES_DUSKULL, CRY_MODE_NORMAL
+# 515 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_7
+# 516 "data/maps/LittlerootMausoleum/scripts.pory"
+	applymovement 10, MausoleumBoneBox_Movement_0
+# 517 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitmovement 10
+# 518 "data/maps/LittlerootMausoleum/scripts.pory"
+	setflag TEMPORARYSPAWN
+# 519 "data/maps/LittlerootMausoleum/scripts.pory"
+	removeobject 10
+# 520 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_8
+# 522 "data/maps/LittlerootMausoleum/scripts.pory"
+	giveitem ITEM_LAX_INCENSE
+# 524 "data/maps/LittlerootMausoleum/scripts.pory"
+	release
+	goto MausoleumBoneBox_9
+
+MausoleumBoneBox_26:
+# 549 "data/maps/LittlerootMausoleum/scripts.pory"
+	clearflag TEMPORARYSPAWN
+# 550 "data/maps/LittlerootMausoleum/scripts.pory"
+	addobject 10
+# 551 "data/maps/LittlerootMausoleum/scripts.pory"
+	playse SE_M_CONFUSE_RAY
+# 552 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitse
+# 554 "data/maps/LittlerootMausoleum/scripts.pory"
+	playmoncry SPECIES_DUSKULL, CRY_MODE_NORMAL
+# 556 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_7
+# 557 "data/maps/LittlerootMausoleum/scripts.pory"
+	applymovement 10, MausoleumBoneBox_Movement_0
+# 558 "data/maps/LittlerootMausoleum/scripts.pory"
+	waitmovement 10
+# 559 "data/maps/LittlerootMausoleum/scripts.pory"
+	setflag TEMPORARYSPAWN
+# 560 "data/maps/LittlerootMausoleum/scripts.pory"
+	removeobject 10
+# 561 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumBoneBox_Text_8
+# 563 "data/maps/LittlerootMausoleum/scripts.pory"
+	giveitem ITEM_LAX_INCENSE
+# 565 "data/maps/LittlerootMausoleum/scripts.pory"
+	release
+	goto MausoleumBoneBox_1
+
+
+MausoleumTombstone::
+# 579 "data/maps/LittlerootMausoleum/scripts.pory"
+	lockall
+# 580 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumTombstone_Text_0
+# 581 "data/maps/LittlerootMausoleum/scripts.pory"
+	releaseall
+	return
+
+
+MausoleumIncense::
+# 585 "data/maps/LittlerootMausoleum/scripts.pory"
+	lockall
+# 586 "data/maps/LittlerootMausoleum/scripts.pory"
+	msgbox MausoleumIncense_Text_0
+# 587 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
 MausoleumBouquet::
-# 480 "data/maps/LittlerootMausoleum/scripts.pory"
+# 591 "data/maps/LittlerootMausoleum/scripts.pory"
 	lockall
-# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+# 592 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox MausoleumBouquet_Text_0
-# 482 "data/maps/LittlerootMausoleum/scripts.pory"
+# 593 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
 MausoleumBlanket::
-# 486 "data/maps/LittlerootMausoleum/scripts.pory"
+# 597 "data/maps/LittlerootMausoleum/scripts.pory"
 	lockall
-# 487 "data/maps/LittlerootMausoleum/scripts.pory"
+# 598 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox MausoleumBlanket_Text_0
-# 488 "data/maps/LittlerootMausoleum/scripts.pory"
+# 599 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
 MausoleumSigns::
-# 492 "data/maps/LittlerootMausoleum/scripts.pory"
+# 603 "data/maps/LittlerootMausoleum/scripts.pory"
 	lockall
-# 493 "data/maps/LittlerootMausoleum/scripts.pory"
+# 604 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox MausoleumSigns_Text_0
-# 494 "data/maps/LittlerootMausoleum/scripts.pory"
+# 605 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
 MausoleumNogoDownstairs::
-# 498 "data/maps/LittlerootMausoleum/scripts.pory"
+# 609 "data/maps/LittlerootMausoleum/scripts.pory"
 	lockall
-# 499 "data/maps/LittlerootMausoleum/scripts.pory"
+# 610 "data/maps/LittlerootMausoleum/scripts.pory"
 	fadeoutbgm 2
-# 500 "data/maps/LittlerootMausoleum/scripts.pory"
+# 611 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox MausoleumNogoDownstairs_Text_0
-# 501 "data/maps/LittlerootMausoleum/scripts.pory"
+# 612 "data/maps/LittlerootMausoleum/scripts.pory"
 	closemessage
-# 502 "data/maps/LittlerootMausoleum/scripts.pory"
+# 613 "data/maps/LittlerootMausoleum/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, MausoleumNogoDownstairs_Movement_0
-# 503 "data/maps/LittlerootMausoleum/scripts.pory"
+# 614 "data/maps/LittlerootMausoleum/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 504 "data/maps/LittlerootMausoleum/scripts.pory"
+# 615 "data/maps/LittlerootMausoleum/scripts.pory"
 	fadeinbgm 2
-# 505 "data/maps/LittlerootMausoleum/scripts.pory"
+# 616 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 
 MausoleumFinishedSnackQuest::
-# 512 "data/maps/LittlerootMausoleum/scripts.pory"
+# 623 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set Samanthagotsnacks, MausoleumFinishedSnackQuest_1
-# 559 "data/maps/LittlerootMausoleum/scripts.pory"
+# 670 "data/maps/LittlerootMausoleum/scripts.pory"
 	release
 	return
 
 MausoleumFinishedSnackQuest_1:
-# 514 "data/maps/LittlerootMausoleum/scripts.pory"
+# 625 "data/maps/LittlerootMausoleum/scripts.pory"
 	lock
-# 515 "data/maps/LittlerootMausoleum/scripts.pory"
+# 626 "data/maps/LittlerootMausoleum/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, LittlerootMausoleum_Shuppet_Movement_1
-# 516 "data/maps/LittlerootMausoleum/scripts.pory"
+# 627 "data/maps/LittlerootMausoleum/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, MausoleumMourningLady_Movement_1
-# 517 "data/maps/LittlerootMausoleum/scripts.pory"
+# 628 "data/maps/LittlerootMausoleum/scripts.pory"
 	waitmovement OBJ_EVENT_ID_NPC_FOLLOWER
-# 518 "data/maps/LittlerootMausoleum/scripts.pory"
+# 629 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 519 "data/maps/LittlerootMausoleum/scripts.pory"
+# 630 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_30
-# 521 "data/maps/LittlerootMausoleum/scripts.pory"
+# 632 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaBirchInteraction, MausoleumFinishedSnackQuest_5
 MausoleumFinishedSnackQuest_4:
-# 527 "data/maps/LittlerootMausoleum/scripts.pory"
+# 638 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaBalsamInteraction, MausoleumFinishedSnackQuest_8
 MausoleumFinishedSnackQuest_7:
-# 533 "data/maps/LittlerootMausoleum/scripts.pory"
+# 644 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaJoelInteraction, MausoleumFinishedSnackQuest_11
 MausoleumFinishedSnackQuest_10:
-# 537 "data/maps/LittlerootMausoleum/scripts.pory"
+# 648 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 538 "data/maps/LittlerootMausoleum/scripts.pory"
+# 649 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_35
-# 539 "data/maps/LittlerootMausoleum/scripts.pory"
+# 650 "data/maps/LittlerootMausoleum/scripts.pory"
 	giveitem ITEM_SPELL_TAG
-# 541 "data/maps/LittlerootMausoleum/scripts.pory"
+# 652 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaBirchInteraction, MausoleumFinishedSnackQuest_16
 MausoleumFinishedSnackQuest_13:
-# 547 "data/maps/LittlerootMausoleum/scripts.pory"
+# 658 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 548 "data/maps/LittlerootMausoleum/scripts.pory"
+# 659 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_37
-# 550 "data/maps/LittlerootMausoleum/scripts.pory"
+# 661 "data/maps/LittlerootMausoleum/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 551 "data/maps/LittlerootMausoleum/scripts.pory"
+# 662 "data/maps/LittlerootMausoleum/scripts.pory"
 	destroyfollowernpc
-# 552 "data/maps/LittlerootMausoleum/scripts.pory"
+# 663 "data/maps/LittlerootMausoleum/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 553 "data/maps/LittlerootMausoleum/scripts.pory"
+# 664 "data/maps/LittlerootMausoleum/scripts.pory"
 	setvar VAR_MAUSOLEUM_HEXGIRL, 4
-# 554 "data/maps/LittlerootMausoleum/scripts.pory"
+# 665 "data/maps/LittlerootMausoleum/scripts.pory"
 	clearflag Samanthaleavesmausoleum
-# 556 "data/maps/LittlerootMausoleum/scripts.pory"
+# 667 "data/maps/LittlerootMausoleum/scripts.pory"
 	releaseall
 	return
 
 MausoleumFinishedSnackQuest_5:
-# 522 "data/maps/LittlerootMausoleum/scripts.pory"
+# 633 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 523 "data/maps/LittlerootMausoleum/scripts.pory"
+# 634 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_31
 	goto MausoleumFinishedSnackQuest_4
 
 MausoleumFinishedSnackQuest_8:
-# 528 "data/maps/LittlerootMausoleum/scripts.pory"
+# 639 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 529 "data/maps/LittlerootMausoleum/scripts.pory"
+# 640 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_32
 	goto MausoleumFinishedSnackQuest_7
 
 MausoleumFinishedSnackQuest_11:
-# 534 "data/maps/LittlerootMausoleum/scripts.pory"
+# 645 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 535 "data/maps/LittlerootMausoleum/scripts.pory"
+# 646 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_33
 	goto MausoleumFinishedSnackQuest_10
 
 MausoleumFinishedSnackQuest_14:
-# 543 "data/maps/LittlerootMausoleum/scripts.pory"
+# 654 "data/maps/LittlerootMausoleum/scripts.pory"
 	setspeaker [ SP_NAME_SAMANTHA ]
-# 544 "data/maps/LittlerootMausoleum/scripts.pory"
+# 655 "data/maps/LittlerootMausoleum/scripts.pory"
 	msgbox LittlerootMausoleum_HexGirl_Text_36
-# 545 "data/maps/LittlerootMausoleum/scripts.pory"
+# 656 "data/maps/LittlerootMausoleum/scripts.pory"
 	giveitem ITEM_DESTINY_KNOT
 	goto MausoleumFinishedSnackQuest_13
 
 MausoleumFinishedSnackQuest_15:
-# 541 "data/maps/LittlerootMausoleum/scripts.pory"
+# 652 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaJoelInteraction, MausoleumFinishedSnackQuest_14
 	goto MausoleumFinishedSnackQuest_13
 
 MausoleumFinishedSnackQuest_16:
-# 541 "data/maps/LittlerootMausoleum/scripts.pory"
+# 652 "data/maps/LittlerootMausoleum/scripts.pory"
 	goto_if_set SamanthaBalsamInteraction, MausoleumFinishedSnackQuest_15
 	goto MausoleumFinishedSnackQuest_13
 
@@ -1023,9 +1219,15 @@ LittlerootMausoleum_Shuppet_Movement_2:
 	face_down
 	step_end
 
-# 502 "data/maps/LittlerootMausoleum/scripts.pory"
+# 516 "data/maps/LittlerootMausoleum/scripts.pory"
+MausoleumBoneBox_Movement_0:
+# 516 "data/maps/LittlerootMausoleum/scripts.pory"
+	walk_down_affine
+	step_end
+
+# 613 "data/maps/LittlerootMausoleum/scripts.pory"
 MausoleumNogoDownstairs_Movement_0:
-# 502 "data/maps/LittlerootMausoleum/scripts.pory"
+# 613 "data/maps/LittlerootMausoleum/scripts.pory"
 	walk_slow_down
 	step_end
 
@@ -1410,32 +1612,91 @@ LittlerootMausoleum_ShuppetPost1stquest_Text_3:
 # 439 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "The Shuppet nods with a clever smile.$"
 
-MausoleumTombstone_Text_0:
+MausoleumBoneSign_Text_0:
 # 469 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "If you find any Pokémon bones on your\n"
+	.string "travels, lay them here to rest.$"
+
+MausoleumBoneBox_Text_0:
+# 476 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "There are a few bones in the vase.$"
+
+MausoleumBoneBox_Text_1:
+# 479 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Leave a Pokémon Bone or a Pokémon\n"
+	.string "Skull?$"
+
+MausoleumBoneBox_Text_2:
+# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Leave a bone$"
+
+MausoleumBoneBox_Text_3:
+# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Leave a skull$"
+
+MausoleumBoneBox_Text_4:
+# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Leave nothing$"
+
+MausoleumBoneBox_Text_5:
+# 490 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "{PLAYER} doesn't have any bone in the\n"
+	.string "Bag...$"
+
+MausoleumBoneBox_Text_6:
+# 501 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "{PLAYER} respectfully places a bone\n"
+	.string "in the vase.$"
+
+MausoleumBoneBox_Text_7:
+# 515 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Duuu...$"
+
+MausoleumBoneBox_Text_8:
+# 520 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "The Duskull goes throw {PLAYER}. The\n"
+	.string "Bag is somewhat heavier now...$"
+
+MausoleumBoneBox_Text_9:
+# 532 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "{PLAYER} doesn't have any skull in\n"
+	.string "the Bag...$"
+
+MausoleumBoneBox_Text_10:
+# 542 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "{PLAYER} respectfully places a skull\n"
+	.string "in the vase.$"
+
+MausoleumBoneBox_Text_11:
+# 571 "data/maps/LittlerootMausoleum/scripts.pory"
+	.string "Leave another bone or skull?$"
+
+MausoleumTombstone_Text_0:
+# 580 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "It's a tombstone. The name on it does\n"
 	.string "not seem familiar.$"
 
 MausoleumIncense_Text_0:
-# 475 "data/maps/LittlerootMausoleum/scripts.pory"
+# 586 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "The incense fills the area with a sad,\n"
 	.string "nostalgic smell.$"
 
 MausoleumBouquet_Text_0:
-# 481 "data/maps/LittlerootMausoleum/scripts.pory"
+# 592 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "A flower bouquet. The vase is far from\n"
 	.string "new, but the flowers are well tended.$"
 
 MausoleumBlanket_Text_0:
-# 487 "data/maps/LittlerootMausoleum/scripts.pory"
+# 598 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "A spare bedding set from home. It looks\n"
 	.string "a bit out of place...$"
 
 MausoleumSigns_Text_0:
-# 493 "data/maps/LittlerootMausoleum/scripts.pory"
+# 604 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "“Littleroot Mausoleum.”$"
 
 MausoleumNogoDownstairs_Text_0:
-# 500 "data/maps/LittlerootMausoleum/scripts.pory"
+# 611 "data/maps/LittlerootMausoleum/scripts.pory"
 	.string "...\p"
 	.string "There is... no need to go there right\n"
 	.string "now...$"

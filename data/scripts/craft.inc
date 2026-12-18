@@ -1,3 +1,11 @@
+Craft_EventScript_CraftTableOld::
+    msgbox Text_CraftTable_WantToCraft, MSGBOX_YESNO
+    delay 4
+    closemessage
+    goto_if_eq VAR_RESULT, YES, Craft_EventScript_OpenCraftMenu
+    goto Craft_Cancel
+    end
+
 Craft_EventScript_CraftTable::
     msgbox Text_CraftTable_WantToCraft, MSGBOX_YESNO
     delay 4

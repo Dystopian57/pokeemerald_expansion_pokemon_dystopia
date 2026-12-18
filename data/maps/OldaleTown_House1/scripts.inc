@@ -23,7 +23,7 @@ OldaleHouse1Vase_2:
 # 14 "data/maps/OldaleTown_House1/scripts.pory"
 	msgbox OldaleHouse1Vase_Text_0
 # 15 "data/maps/OldaleTown_House1/scripts.pory"
-	giveitem ITEM_RED_SHARD
+	giveitem ITEM_YELLOW_SHARD
 # 16 "data/maps/OldaleTown_House1/scripts.pory"
 	setflag FLAG_ITEM_OLDALEHOUSE1VASE
 	goto OldaleHouse1Vase_1

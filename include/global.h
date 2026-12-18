@@ -143,6 +143,10 @@
 
 #define FEATURE_FLAG_ASSERT(flag, id) STATIC_ASSERT(flag > TEMP_FLAGS_END || flag == 0, id)
 
+
+#define IS_PLAYER_ONE (gSaveBlock2Ptr->player == 0)
+#define IS_MULTIPLAYER (gSaveBlock2Ptr->isMultiplayer == TRUE)
+
 // NOTE: This uses hardware timers 2 and 3; this will not work during active link connections or with the eReader
 static inline void CycleCountStart()
 {
@@ -589,6 +593,9 @@ struct SaveBlock2
              u16 optionsBattleSceneOff:1; // whether battle animations are disabled
              u16 regionMapZoom:1; // whether the map is zoomed in
              //u16 padding1:4;
+             u16 player:1;
+             u16 isMultiplayer:1;
+             //u16 padding1:2;
              //u16 padding2;
     /*0x18*/ struct Pokedex pokedex;
     /*0x90*/ u8 filler_90[0x8];

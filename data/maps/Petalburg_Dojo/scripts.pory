@@ -330,6 +330,7 @@ script PetalburgDojoIntro {
             setflag (dojosharpyandcamelia)
 
             clearflag (dojonorman)
+
             setspeaker ([SP_NAME_NORMAN])
             createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)
             msgbox(format("{PLAYER}... before we set out for {COLOR GREEN}Route 104{COLOR DARK_GRAY}, there's something I need your
@@ -631,6 +632,22 @@ script Petalburg_DojoNormanBeforeYouGo {
 	setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
 
 
+    checkplayergender
+	if(var(VAR_RESULT) == MALE){
+    msgbox(format("Having fought a friendly battle for the first time in a while,
+    {PLAYER} feels more at ease with with his Pokémon..."))
+    playfanfare (MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} can now pet his Pokémon!")) 
+
+    }
+	if(var(VAR_RESULT) == FEMALE){
+    msgbox(format("Having fought a friendly battle for the first time in a while,
+    {PLAYER} feels more at ease with with her Pokémon..."))  
+    playfanfare (MUS_OBTAIN_ITEM)
+    msgbox(format("{PLAYER} can now pet her Pokémon!")) 
+    }
+
+    setflag (pokemonamieunlock)
 
     setspeaker ([SP_NAME_NORMAN])
     createfieldmugshot (MUGSHOT_NORMAN , EMOTE_NORMAL)

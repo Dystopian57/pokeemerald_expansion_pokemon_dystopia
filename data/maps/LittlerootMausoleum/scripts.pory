@@ -174,7 +174,7 @@ script LittlerootMausoleum_HexGirl {
         setspeaker ([SP_NAME_SAMANTHA])
         msgbox (format("{COLOR LIGHT_GRAY}{SHADOW WHITE}Sigh...{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}
         What should I do?"))
-		dynmultichoice(0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, "You should go home", "I will help you")
+		dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "You should go home", "I will help you")
 
             if(var(VAR_RESULT) == 0){
             setspeaker ([SP_NAME_SAMANTHA])
@@ -462,6 +462,117 @@ script MausoleumHealingSigil {
     playbgm (MUS_RG_POKE_TOWER, TRUE)
 	fadescreenswapbuffers (FADE_FROM_WHITE)
 	releaseall		
+}
+
+script MausoleumBoneSign {
+	lockall
+    msgbox (format("If you find any Pokémon bones on your travels, lay them here to rest."))
+	releaseall		
+}
+
+script MausoleumBoneBox {
+	lock
+
+    msgbox (format("There are a few bones in the vase."))
+
+	if (checkitem (ITEM_RARE_BONE)  == TRUE || checkitem (ITEM_SKULL_FOSSIL)  == TRUE )
+    {   msgbox (format("Leave a Pokémon Bone or a Pokémon Skull?"))
+        boneofferingchoice:
+		dynmultichoice(0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, "Leave a bone", "Leave a skull", "Leave nothing")
+
+        if(var(VAR_RESULT) == 2){
+        goto (endofmausoleumboneoffering)
+        }
+        if(var(VAR_RESULT) == 0){
+
+            if (checkitem (ITEM_RARE_BONE)  == FALSE)
+            {
+             msgbox (format("{PLAYER} doesn't have any bone in the Bag..."))
+             goto (endofmausoleumboneoffering)
+            }
+
+            if (checkitem (ITEM_RARE_BONE)  == TRUE)
+            {
+            
+            closemessage
+            playse (SE_SWITCH)
+            waitse
+
+            msgbox (format("{PLAYER} respectfully places a bone in the vase."))
+            closemessage
+
+            addvar (VAR_BONEOFFERING, + 1)
+            removeitem (ITEM_RARE_BONE, 1)
+
+                if(var(VAR_BONEOFFERING) == 3){
+                clearflag (TEMPORARYSPAWN)
+                addobject (10)
+                playse (SE_M_CONFUSE_RAY)
+                waitse
+
+                playmoncry (SPECIES_DUSKULL, CRY_MODE_NORMAL)
+
+                msgbox (format("Duuu..."))  
+                applymovement (10, moves(walk_down_affine * 1))
+                waitmovement (10)
+                setflag (TEMPORARYSPAWN)
+                removeobject (10)
+                msgbox (format("The Duskull goes throw {PLAYER}. The Bag is somewhat heavier now..."))  
+
+                giveitem (ITEM_LAX_INCENSE)
+
+                release
+            }}
+         }
+     
+        if(var(VAR_RESULT) == 0){
+
+            if (checkitem (ITEM_SKULL_FOSSIL)  == FALSE)
+            {
+             msgbox (format("{PLAYER} doesn't have any skull in the Bag..."))
+             goto (endofmausoleumboneoffering)
+            }
+
+            if (checkitem (ITEM_SKULL_FOSSIL)  == TRUE)
+            {
+            closemessage
+            playse (SE_SWITCH)
+            waitse
+
+            msgbox (format("{PLAYER} respectfully places a skull in the vase."))
+            closemessage
+
+            addvar (VAR_BONEOFFERING, + 1)
+            removeitem (ITEM_SKULL_FOSSIL, 1)
+
+                if(var(VAR_BONEOFFERING) == 3){
+                clearflag (TEMPORARYSPAWN)
+                addobject (10)
+                playse (SE_M_CONFUSE_RAY)
+                waitse
+
+                playmoncry (SPECIES_DUSKULL, CRY_MODE_NORMAL)
+
+                msgbox (format("Duuu..."))  
+                applymovement (10, moves(walk_down_affine * 1))
+                waitmovement (10)
+                setflag (TEMPORARYSPAWN)
+                removeobject (10)
+                msgbox (format("The Duskull goes throw {PLAYER}. The Bag is somewhat heavier now..."))  
+
+                giveitem (ITEM_LAX_INCENSE)
+
+                release
+            }}
+         }
+
+        }
+
+        msgbox (format("Leave another bone or skull?"))
+        goto (boneofferingchoice)
+
+    endofmausoleumboneoffering:
+	release	
 }
 
 script MausoleumTombstone {

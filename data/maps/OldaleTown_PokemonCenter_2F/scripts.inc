@@ -84,17 +84,17 @@ innroomchoice2:
 	compare VAR_RESULT, 0
 	goto_if_eq InnNPCStopsPlayerfromInn_2
 InnNPCStopsPlayerfromInn_1:
-# 78 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 79 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq InnNPCStopsPlayerfromInn_5
 InnNPCStopsPlayerfromInn_4:
-# 87 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 88 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq InnNPCStopsPlayerfromInn_11
 InnNPCStopsPlayerfromInn_10:
-# 93 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-enddevoninnscript2:
 # 94 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+enddevoninnscript2:
+# 95 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	releaseall
 	return
 
@@ -107,17 +107,17 @@ InnNPCStopsPlayerfromInn_2:
 	compare VAR_RESULT, TRUE
 	goto_if_eq InnNPCStopsPlayerfromInn_8
 InnNPCStopsPlayerfromInn_7:
-# 67 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 68 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq InnNPCStopsPlayerfromInn_13
 	goto InnNPCStopsPlayerfromInn_1
 
 InnNPCStopsPlayerfromInn_5:
-# 79 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 80 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox InnNPCStopsPlayerfromInn_Text_8
-# 83 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_9
 # 84 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox InnNPCStopsPlayerfromInn_Text_9
+# 85 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto innroomchoice2
 	goto InnNPCStopsPlayerfromInn_4
 
@@ -142,269 +142,269 @@ InnNPCStopsPlayerfromInn_8:
 	clearflag claimedinnfreedrink
 # 62 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	clearflag watcheddevoninnshow
-# 65 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 66 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto enddevoninnscript2
 	goto InnNPCStopsPlayerfromInn_7
 
 InnNPCStopsPlayerfromInn_11:
-# 88 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_10
 # 89 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, InnNPCStopsPlayerfromInn_Movement_2
+	msgbox InnNPCStopsPlayerfromInn_Text_10
 # 90 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, InnNPCStopsPlayerfromInn_Movement_2
+# 91 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
 	goto InnNPCStopsPlayerfromInn_10
 
 InnNPCStopsPlayerfromInn_13:
-# 68 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_6
 # 69 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	hidemoneybox
+	msgbox InnNPCStopsPlayerfromInn_Text_6
 # 70 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_7
+	hidemoneybox
 # 71 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, InnNPCStopsPlayerfromInn_Movement_2
+	msgbox InnNPCStopsPlayerfromInn_Text_7
 # 72 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	applymovement OBJ_EVENT_ID_PLAYER, InnNPCStopsPlayerfromInn_Movement_2
 # 73 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement 1, InnNPCStopsPlayerfromInn_Movement_3
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 74 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitmovement 1
+	applymovement 1, InnNPCStopsPlayerfromInn_Movement_3
 # 75 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	waitmovement 1
+# 76 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto enddevoninnscript2
 	goto InnNPCStopsPlayerfromInn_1
 
 
 DevonInnNPC::
-# 98 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	checkitem ITEM_CARD_KEY
 # 99 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, pleaseenjoystay
+	checkitem ITEM_CARD_KEY
 # 100 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	goto_if_eq VAR_RESULT, FALSE, startinnnpcdialogue
+	goto_if_eq VAR_RESULT, TRUE, pleaseenjoystay
 # 101 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-startinnnpcdialogue:
+	goto_if_eq VAR_RESULT, FALSE, startinnnpcdialogue
 # 102 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
+startinnnpcdialogue:
 # 103 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	lock
 # 104 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement 1, InnNPCStopsPlayerfromInn_Movement_0
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 105 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_0
+	applymovement 1, InnNPCStopsPlayerfromInn_Movement_0
 # 106 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-innroomchoice:
+	msgbox InnNPCStopsPlayerfromInn_Text_0
 # 107 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, InnNPCStopsPlayerfromInn_Text_1, InnNPCStopsPlayerfromInn_Text_2, InnNPCStopsPlayerfromInn_Text_3
+innroomchoice:
 # 108 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, InnNPCStopsPlayerfromInn_Text_1, InnNPCStopsPlayerfromInn_Text_2, InnNPCStopsPlayerfromInn_Text_3
+# 109 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq DevonInnNPC_2
 DevonInnNPC_1:
-# 132 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 133 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq DevonInnNPC_5
 DevonInnNPC_4:
-# 141 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 142 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq DevonInnNPC_11
 DevonInnNPC_10:
-# 145 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-pleaseenjoystay:
 # 146 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement 1, InnNPCStopsPlayerfromInn_Movement_0
+pleaseenjoystay:
 # 147 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	applymovement 1, InnNPCStopsPlayerfromInn_Movement_0
+# 148 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox DevonInnNPC_Text_0
-# 149 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-enddevoninnscript:
 # 150 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+enddevoninnscript:
+# 151 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	releaseall
 	return
 
 DevonInnNPC_2:
-# 109 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	showmoneybox 18, 0
 # 110 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_4
+	showmoneybox 18, 0
 # 111 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	checkmoney 200
+	msgbox InnNPCStopsPlayerfromInn_Text_4
 # 112 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	checkmoney 200
+# 113 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq DevonInnNPC_8
 DevonInnNPC_7:
-# 125 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 126 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq DevonInnNPC_13
 	goto DevonInnNPC_1
 
 DevonInnNPC_5:
-# 133 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 134 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox InnNPCStopsPlayerfromInn_Text_8
-# 137 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_9
 # 138 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox InnNPCStopsPlayerfromInn_Text_9
+# 139 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto innroomchoice
 	goto DevonInnNPC_4
 
 DevonInnNPC_8:
-# 113 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	playse SE_SHOP
 # 114 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitse
+	playse SE_SHOP
 # 115 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	removemoney 200
+	waitse
 # 116 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	updatemoneybox
+	removemoney 200
 # 117 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	updatemoneybox
+# 118 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox InnNPCStopsPlayerfromInn_Text_5
-# 119 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	hidemoneybox
 # 120 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	hidemoneybox
+# 121 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	giveitem ITEM_CARD_KEY
-# 123 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 124 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto enddevoninnscript
 	goto DevonInnNPC_7
 
 DevonInnNPC_11:
-# 142 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_10
 # 143 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox InnNPCStopsPlayerfromInn_Text_10
+# 144 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto enddevoninnscript
 	goto DevonInnNPC_10
 
 DevonInnNPC_13:
-# 126 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_6
 # 127 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	hidemoneybox
+	msgbox InnNPCStopsPlayerfromInn_Text_6
 # 128 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox InnNPCStopsPlayerfromInn_Text_7
+	hidemoneybox
 # 129 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox InnNPCStopsPlayerfromInn_Text_7
+# 130 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto enddevoninnscript
 	goto DevonInnNPC_1
 
 
 DevonInnTakeKey::
-# 154 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	checkitem ITEM_CARD_KEY
 # 155 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, takeguestcard
+	checkitem ITEM_CARD_KEY
 # 156 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	goto_if_eq VAR_RESULT, TRUE, takeguestcard
+# 157 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto_if_eq VAR_RESULT, FALSE, letthroughdownstairs
-# 158 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-takeguestcard:
 # 159 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
+takeguestcard:
 # 160 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	lock
 # 161 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DevonInnTakeKey_Movement_0
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 162 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitmovement OBJ_EVENT_ID_PLAYER
+	applymovement OBJ_EVENT_ID_PLAYER, DevonInnTakeKey_Movement_0
 # 163 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement 1, InnNPCStopsPlayerfromInn_Movement_3
+	waitmovement OBJ_EVENT_ID_PLAYER
 # 164 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitmovement 1
+	applymovement 1, InnNPCStopsPlayerfromInn_Movement_3
 # 165 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	waitmovement 1
+# 166 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox DevonInnTakeKey_Text_0
-# 167 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 168 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	removeitem ITEM_CARD_KEY
-# 171 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-letthroughdownstairs:
 # 172 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+letthroughdownstairs:
+# 173 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	release
 	return
 
 
 DevonInnRoom1Sign::
-# 176 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
 # 177 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox DevonInnRoom1Sign_Text_0
+	lock
 # 178 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox DevonInnRoom1Sign_Text_0
+# 179 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	release
 	return
 
 
 DevonInnRoom2Sign::
-# 182 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
 # 183 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox DevonInnRoom2Sign_Text_0
+	lock
 # 184 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox DevonInnRoom2Sign_Text_0
+# 185 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	release
 	return
 
 
 DevonInnBreakLady::
-# 188 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
 # 189 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox DevonInnBreakLady_Text_0
+	lock
 # 190 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	msgbox DevonInnBreakLady_Text_0
+# 191 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	release
 	return
 
 
 DevonInnForbiddenFollower::
-# 197 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	hidefollower
 # 198 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	hidefollower
 # 199 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	clearflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 200 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	setflag B_FLAG_FOLLOWERS_DISABLED
 	return
 
 
 DevonInnAllowedFollower::
-# 203 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 204 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 205 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	clearflag B_FLAG_FOLLOWERS_DISABLED
 	return
 
 
 DevonInnBlockDoor::
-# 208 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 209 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	setmetatile 3, 1, METATILE_General_Door_PokeCenter, FALSE
 	return
 
 
 DevonInnClosedDoor::
-# 213 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	lock
 # 214 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	checkitem ITEM_CARD_KEY
+	lock
 # 215 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, inndoorisopen
+	checkitem ITEM_CARD_KEY
 # 216 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	goto_if_eq VAR_RESULT, TRUE, inndoorisopen
+# 217 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto_if_eq VAR_RESULT, FALSE, inndoorisclosed
-# 218 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-inndoorisopen:
 # 219 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	msgbox DevonInnClosedDoor_Text_0
+inndoorisopen:
 # 220 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	setflag B_FLAG_FOLLOWERS_DISABLED
+	msgbox DevonInnClosedDoor_Text_0
 # 221 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	opendoor 3, 1
+	setflag B_FLAG_FOLLOWERS_DISABLED
 # 222 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	playse SE_SLIDING_DOOR
+	opendoor 3, 1
 # 223 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	waitdooranim
+	playse SE_SLIDING_DOOR
 # 224 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, DevonInnClosedDoor_Movement_0
+	waitdooranim
 # 225 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	hideplayer
+	applymovement OBJ_EVENT_ID_PLAYER, DevonInnClosedDoor_Movement_0
 # 226 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-	closedoor 3, 1
+	hideplayer
 # 227 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+	closedoor 3, 1
+# 228 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	goto endinndoorscript
-# 229 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-inndoorisclosed:
 # 230 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+inndoorisclosed:
+# 231 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	msgbox DevonInnClosedDoor_Text_1
-# 232 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
-endinndoorscript:
 # 233 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+endinndoorscript:
+# 234 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	release
 	return
 
@@ -421,27 +421,27 @@ InnNPCStopsPlayerfromInn_Movement_1:
 	face_left
 	step_end
 
-# 71 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 72 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 InnNPCStopsPlayerfromInn_Movement_2:
-# 71 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 72 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	walk_down
 	step_end
 
-# 73 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 74 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 InnNPCStopsPlayerfromInn_Movement_3:
-# 73 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 74 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	face_down
 	step_end
 
-# 161 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 162 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 DevonInnTakeKey_Movement_0:
-# 161 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 162 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	face_up
 	step_end
 
-# 224 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 225 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 DevonInnClosedDoor_Movement_0:
-# 224 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 225 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	walk_up
 	step_end
 
@@ -473,17 +473,17 @@ InnNPCStopsPlayerfromInn_Text_5:
 	.string "- use it on the door to enter.$"
 
 InnNPCStopsPlayerfromInn_Text_6:
-# 68 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 69 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Ah, it would seem you are somewhat\n"
 	.string "short of the 200¥...$"
 
 InnNPCStopsPlayerfromInn_Text_7:
-# 70 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 71 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "We hope we can welcome you in another\n"
 	.string "ocassion!$"
 
 InnNPCStopsPlayerfromInn_Text_8:
-# 79 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 80 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Yes, there are three main rules...\p"
 	.string "Rule Number 1: While in the room,\n"
 	.string "Pokémon must be kept inside their\l"
@@ -494,44 +494,44 @@ InnNPCStopsPlayerfromInn_Text_8:
 	.string "upon leaving this floor.$"
 
 InnNPCStopsPlayerfromInn_Text_9:
-# 83 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 84 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "So... would you like a room?$"
 
 InnNPCStopsPlayerfromInn_Text_10:
-# 88 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 89 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Very well. We hope we can welcome you in\n"
 	.string "another ocassion!$"
 
 DevonInnNPC_Text_0:
-# 147 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 148 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Please enjoy your stay! And keep your\n"
 	.string "Pokémon in their Pokéballs.$"
 
 DevonInnTakeKey_Text_0:
-# 165 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 166 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "We hope you enjoyed your stay. I will\n"
 	.string "take your Guest Card now.\p"
 	.string "Please visit us again!$"
 
 DevonInnRoom1Sign_Text_0:
-# 177 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 178 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Room 1$"
 
 DevonInnRoom2Sign_Text_0:
-# 183 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 184 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "Room 2$"
 
 DevonInnBreakLady_Text_0:
-# 189 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 190 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "I'm sorry, I'm on my break here. Please\n"
 	.string "do not disturb me.$"
 
 DevonInnClosedDoor_Text_0:
-# 219 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 220 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "You approach the Guest Card to the\n"
 	.string "card reader. The door slides open.$"
 
 DevonInnClosedDoor_Text_1:
-# 230 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
+# 231 "data/maps/OldaleTown_PokemonCenter_2F/scripts.pory"
 	.string "The door does not slide open. It seems\n"
 	.string "it needs a Guest Card to do so.$"

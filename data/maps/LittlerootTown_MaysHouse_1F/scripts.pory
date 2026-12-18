@@ -803,7 +803,7 @@ script Won_or_Caught {
 	special(ShakeCamera)
 
     setflag(RIVAL_LEAVES_HOME)
-    setflag(DOLL_BATTLE)
+    setflag(TEMPORARYSPAWN)
     setvar(VAR_LITTLEROOT_PHASE, 4)
 	//clearflag (Oldmantyhide)
 	fadeoutbgm (1)

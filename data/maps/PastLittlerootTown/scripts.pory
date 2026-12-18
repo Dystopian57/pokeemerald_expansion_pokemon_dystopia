@@ -155,7 +155,7 @@ script PastWarFlashback {
 
         setspeaker (NULL)
 
-        msgbox (format("Primeape looks around with blank eyes."))
+        msgbox (format("{COLOR GREEN}Primeape looks around with blank eyes."))
         closemessage
 
         playse (SE_LEDGE)
@@ -213,13 +213,15 @@ script PastRivalTrauma {
 
     lock
 
+    setspeaker ([SP_NAME_RIVAL])
 	checkplayergender
 	if(var(VAR_RESULT) == MALE){
 	    msgbox (format("{PLAYER}, guess what! My arm doesn't hurt anymore."))}
 	else {    msgbox (format("{PLAYER}, guess what! My leg doesn't hurt anymore."))}
-
+    setspeaker ([SP_NAME_RIVAL])
     msgbox (format("{COLOR RED}tHaT mUsT mEaN It'S hEaLeD, rIiIgHT!?"))
     closemessage
+    setspeaker (NULL)
 	applymovement(24, moves(walk_down_affine))
 	applymovement(25, moves(walk_down_affine))
     waitmovement (24)
@@ -426,12 +428,25 @@ script PastBrendan {
 	setflag(FLAG_SYS_POKEDEX_GET)
     setflag(FLAG_SYS_POKEMON_GET)
 
+		setflag (FLAG_DOING_PLAYER_SWITCH)
+		special (SwitchCharacters)
+
+		if (flag (Unsafeningtutodone))
+		{setflag (FLAG_SYS_POKEDEX_GET)}
+		if(var(VAR_LITTLEROOT_PHASE) > 4)
+		{setflag (FLAG_SYS_B_DASH)}
 
 	if (var(VAR_FLASHBACK_WAKEUPLOCATION) == 1)
 	{	warpsilent (MAP_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 1)}
 
 	if (var(VAR_FLASHBACK_WAKEUPLOCATION) == 2)
 	{	warpsilent (MAP_POKE_INN_ROOM2, 2)}
+
+	if (var(VAR_FLASHBACK_WAKEUPLOCATION) == 3)
+	{	warpsilent (MAP_POKE_INN_ROOM2_1, 2)}
+
+	if (var(VAR_FLASHBACK_WAKEUPLOCATION) == 4)
+	{	warpsilent (MAP_PETALBURG_BEACH_CLINIC, 2)}
 
 }
 

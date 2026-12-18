@@ -2139,283 +2139,309 @@ RiverFerryBoat::
 	return
 
 
-RiverFerryManNotThatEntry::
+RiverFerryManNotThatEntryNorth::
 # 1232 "data/maps/Route103/scripts.pory"
 	lockall
 # 1233 "data/maps/Route103/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 1234 "data/maps/Route103/scripts.pory"
-	applymovement 34, Route103DevonDrivercheckedby_Movement_0
+	applymovement 37, Route103DevonDrivercheckedby_Movement_0
 # 1235 "data/maps/Route103/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route103DevonGruntCheckingDriver_Movement_0
 # 1236 "data/maps/Route103/scripts.pory"
-	msgbox RiverFerryManNotThatEntry_Text_0
+	msgbox RiverFerryManNotThatEntryNorth_Text_0
 # 1237 "data/maps/Route103/scripts.pory"
 	closemessage
 # 1238 "data/maps/Route103/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, RiverFerryGuyUp_Movement_5
+	applymovement 37, Sharpy103_Movement_3
 # 1239 "data/maps/Route103/scripts.pory"
-	waitmovement
+	applymovement OBJ_EVENT_ID_PLAYER, RiverFerryGuyUp_Movement_5
 # 1240 "data/maps/Route103/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 1241 "data/maps/Route103/scripts.pory"
+	releaseall
+	return
+
+
+RiverFerryManNotThatEntrySouth::
+# 1245 "data/maps/Route103/scripts.pory"
+	lockall
+# 1246 "data/maps/Route103/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 1247 "data/maps/Route103/scripts.pory"
+	applymovement 34, Route103DevonDrivercheckedby_Movement_0
+# 1248 "data/maps/Route103/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Route103DevonGruntCheckingDriver_Movement_0
+# 1249 "data/maps/Route103/scripts.pory"
+	msgbox RiverFerryManNotThatEntryNorth_Text_0
+# 1250 "data/maps/Route103/scripts.pory"
+	closemessage
+# 1251 "data/maps/Route103/scripts.pory"
+	applymovement 34, Sharpy103_Movement_3
+# 1252 "data/maps/Route103/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, RiverFerryGuyUp_Movement_5
+# 1253 "data/maps/Route103/scripts.pory"
+	waitmovement OBJ_EVENT_ID_PLAYER
+# 1254 "data/maps/Route103/scripts.pory"
 	releaseall
 	return
 
 
 FisherGuruRoute103::
-# 1244 "data/maps/Route103/scripts.pory"
+# 1258 "data/maps/Route103/scripts.pory"
 	lock
-# 1246 "data/maps/Route103/scripts.pory"
+# 1260 "data/maps/Route103/scripts.pory"
 	compare VAR_FISHERPROGRESS103, 0
 	goto_if_eq FisherGuruRoute103_2
 FisherGuruRoute103_1:
-# 1312 "data/maps/Route103/scripts.pory"
+# 1326 "data/maps/Route103/scripts.pory"
 	compare VAR_FISHERPROGRESS103, 0
 	goto_if_gt FisherGuruRoute103_5
 FisherGuruRoute103_4:
-# 1462 "data/maps/Route103/scripts.pory"
+# 1476 "data/maps/Route103/scripts.pory"
 finishfisherscript:
-# 1463 "data/maps/Route103/scripts.pory"
+# 1477 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1464 "data/maps/Route103/scripts.pory"
+# 1478 "data/maps/Route103/scripts.pory"
 	waitmovement 38
-# 1465 "data/maps/Route103/scripts.pory"
+# 1479 "data/maps/Route103/scripts.pory"
 	setspeaker NULL
-# 1466 "data/maps/Route103/scripts.pory"
+# 1480 "data/maps/Route103/scripts.pory"
 	releaseall
 	return
 
 FisherGuruRoute103_2:
-# 1249 "data/maps/Route103/scripts.pory"
+# 1263 "data/maps/Route103/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 1251 "data/maps/Route103/scripts.pory"
-	playse SE_M_SURF
-# 1252 "data/maps/Route103/scripts.pory"
-	waitse
-# 1253 "data/maps/Route103/scripts.pory"
-	playse SE_PIN
-# 1254 "data/maps/Route103/scripts.pory"
-	applymovement 38, Route103TouristApproach0_Movement_0
-# 1255 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_0
-# 1257 "data/maps/Route103/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route103Tourist_Movement_0
-# 1258 "data/maps/Route103/scripts.pory"
-	applymovement 38, Sharpy103_Movement_4
-# 1260 "data/maps/Route103/scripts.pory"
-	playse SE_M_DIVE
-# 1261 "data/maps/Route103/scripts.pory"
-	clearflag mudcrabcrawdaunt
-# 1262 "data/maps/Route103/scripts.pory"
-	addobject 39
-# 1264 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8004, 2
 # 1265 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8005, 6
+	playse SE_M_SURF
 # 1266 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8006, 4
+	waitse
 # 1267 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8007, 4
+	playse SE_PIN
 # 1268 "data/maps/Route103/scripts.pory"
-	special ShakeCamera
-# 1270 "data/maps/Route103/scripts.pory"
-	playse SE_SHINY
+	applymovement 38, Route103TouristApproach0_Movement_0
+# 1269 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_0
 # 1271 "data/maps/Route103/scripts.pory"
-	dofieldeffectsparkle 27, 13, 9
+	applymovement OBJ_EVENT_ID_PLAYER, Route103Tourist_Movement_0
 # 1272 "data/maps/Route103/scripts.pory"
-	waitse
+	applymovement 38, Sharpy103_Movement_4
 # 1274 "data/maps/Route103/scripts.pory"
-	playmoncry SPECIES_CRAWDAUNT, CRY_MODE_ENCOUNTER
-# 1275 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_1
-# 1276 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8004, 2
-# 1277 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8005, 6
-# 1278 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8006, 4
-# 1279 "data/maps/Route103/scripts.pory"
-	setvar VAR_0x8007, 4
-# 1280 "data/maps/Route103/scripts.pory"
-	special ShakeCamera
-# 1281 "data/maps/Route103/scripts.pory"
-	removeobject 39
-# 1282 "data/maps/Route103/scripts.pory"
-	setflag mudcrabcrawdaunt
-# 1283 "data/maps/Route103/scripts.pory"
 	playse SE_M_DIVE
+# 1275 "data/maps/Route103/scripts.pory"
+	clearflag mudcrabcrawdaunt
+# 1276 "data/maps/Route103/scripts.pory"
+	addobject 39
+# 1278 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8004, 2
+# 1279 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8005, 6
+# 1280 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8006, 4
+# 1281 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8007, 4
+# 1282 "data/maps/Route103/scripts.pory"
+	special ShakeCamera
 # 1284 "data/maps/Route103/scripts.pory"
-	waitse
+	playse SE_SHINY
 # 1285 "data/maps/Route103/scripts.pory"
+	dofieldeffectsparkle 27, 13, 9
+# 1286 "data/maps/Route103/scripts.pory"
+	waitse
+# 1288 "data/maps/Route103/scripts.pory"
+	playmoncry SPECIES_CRAWDAUNT, CRY_MODE_ENCOUNTER
+# 1289 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_1
+# 1290 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8004, 2
+# 1291 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8005, 6
+# 1292 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8006, 4
+# 1293 "data/maps/Route103/scripts.pory"
+	setvar VAR_0x8007, 4
+# 1294 "data/maps/Route103/scripts.pory"
+	special ShakeCamera
+# 1295 "data/maps/Route103/scripts.pory"
+	removeobject 39
+# 1296 "data/maps/Route103/scripts.pory"
+	setflag mudcrabcrawdaunt
+# 1297 "data/maps/Route103/scripts.pory"
+	playse SE_M_DIVE
+# 1298 "data/maps/Route103/scripts.pory"
+	waitse
+# 1299 "data/maps/Route103/scripts.pory"
 	goto_if_set FLAG_SYS_POKEDEX_GET, FisherGuruRoute103_8
 FisherGuruRoute103_7:
-# 1288 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_2
-# 1289 "data/maps/Route103/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route103DevonGruntCheckingDriver_Movement_1
-# 1290 "data/maps/Route103/scripts.pory"
-	applymovement 38, Route103TouristApproach0_Movement_1
-# 1291 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_3
-# 1293 "data/maps/Route103/scripts.pory"
-	applymovement 38, Sharpy103_Movement_4
-# 1294 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_4
-# 1297 "data/maps/Route103/scripts.pory"
-	applymovement 38, Route103TouristApproach0_Movement_1
-# 1298 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_5
-# 1300 "data/maps/Route103/scripts.pory"
-	giveitem ITEM_OLD_ROD
 # 1302 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_6
+	msgbox FisherGuruRoute103_Text_2
+# 1303 "data/maps/Route103/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Route103DevonGruntCheckingDriver_Movement_1
+# 1304 "data/maps/Route103/scripts.pory"
+	applymovement 38, Route103TouristApproach0_Movement_1
 # 1305 "data/maps/Route103/scripts.pory"
-	applymovement 38, Sharpy103_Movement_4
-# 1306 "data/maps/Route103/scripts.pory"
-	waitmovement 38
+	msgbox FisherGuruRoute103_Text_3
 # 1307 "data/maps/Route103/scripts.pory"
-	setvar VAR_FISHERPROGRESS103, 1
+	applymovement 38, Sharpy103_Movement_4
 # 1308 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_4
+# 1311 "data/maps/Route103/scripts.pory"
+	applymovement 38, Route103TouristApproach0_Movement_1
+# 1312 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_5
+# 1314 "data/maps/Route103/scripts.pory"
+	giveitem ITEM_OLD_ROD
+# 1316 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_6
+# 1319 "data/maps/Route103/scripts.pory"
+	applymovement 38, Sharpy103_Movement_4
+# 1320 "data/maps/Route103/scripts.pory"
+	waitmovement 38
+# 1321 "data/maps/Route103/scripts.pory"
+	setvar VAR_FISHERPROGRESS103, 1
+# 1322 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_1
 
 FisherGuruRoute103_5:
-# 1314 "data/maps/Route103/scripts.pory"
+# 1328 "data/maps/Route103/scripts.pory"
 	applymovement 38, Route103DevonDrivercheckedby_Movement_0
-# 1315 "data/maps/Route103/scripts.pory"
+# 1329 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1316 "data/maps/Route103/scripts.pory"
+# 1330 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_7
-# 1317 "data/maps/Route103/scripts.pory"
+# 1331 "data/maps/Route103/scripts.pory"
 	applymovement 38, Route103TouristApproach0_Movement_1
-# 1318 "data/maps/Route103/scripts.pory"
+# 1332 "data/maps/Route103/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, FisherGuruRoute103_Text_8, FisherGuruRoute103_Text_9, FisherGuruRoute103_Text_10, FisherGuruRoute103_Text_11
-# 1320 "data/maps/Route103/scripts.pory"
+# 1334 "data/maps/Route103/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq FisherGuruRoute103_11
 FisherGuruRoute103_10:
-# 1419 "data/maps/Route103/scripts.pory"
+# 1433 "data/maps/Route103/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq FisherGuruRoute103_14
 FisherGuruRoute103_13:
-# 1435 "data/maps/Route103/scripts.pory"
+# 1449 "data/maps/Route103/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq FisherGuruRoute103_20
 FisherGuruRoute103_19:
-# 1451 "data/maps/Route103/scripts.pory"
+# 1465 "data/maps/Route103/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq FisherGuruRoute103_27
 	goto FisherGuruRoute103_4
 
 FisherGuruRoute103_8:
-# 1286 "data/maps/Route103/scripts.pory"
+# 1300 "data/maps/Route103/scripts.pory"
 	setseenmon SPECIES_CRAWDAUNT
 	goto FisherGuruRoute103_7
 
 FisherGuruRoute103_11:
-# 1321 "data/maps/Route103/scripts.pory"
+# 1335 "data/maps/Route103/scripts.pory"
 	compare VAR_FISHERPROGRESS103, 2
 	goto_if_eq FisherGuruRoute103_17
 FisherGuruRoute103_16:
-# 1399 "data/maps/Route103/scripts.pory"
+# 1413 "data/maps/Route103/scripts.pory"
 	compare VAR_FISHERPROGRESS103, 3
 	goto_if_eq FisherGuruRoute103_22
 	goto FisherGuruRoute103_10
 
 FisherGuruRoute103_14:
-# 1420 "data/maps/Route103/scripts.pory"
+# 1434 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1421 "data/maps/Route103/scripts.pory"
+# 1435 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_23
-# 1423 "data/maps/Route103/scripts.pory"
-	applymovement 38, Sharpy103_Movement_4
-# 1424 "data/maps/Route103/scripts.pory"
-	setspeaker [ SP_NAME_IVAN ]
-# 1425 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_24
-# 1428 "data/maps/Route103/scripts.pory"
-	applymovement 38, Route103TouristApproach0_Movement_1
-# 1429 "data/maps/Route103/scripts.pory"
-	setspeaker [ SP_NAME_IVAN ]
-# 1430 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_25
-# 1432 "data/maps/Route103/scripts.pory"
-	goto finishfisherscript
-	goto FisherGuruRoute103_13
-
-FisherGuruRoute103_17:
-# 1323 "data/maps/Route103/scripts.pory"
-	getcaughtmon SPECIES_MAGIKARP
-# 1324 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq FisherGuruRoute103_25
-FisherGuruRoute103_24:
-# 1327 "data/maps/Route103/scripts.pory"
-	getcaughtmon SPECIES_FEEBAS
-# 1328 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq FisherGuruRoute103_33
-FisherGuruRoute103_32:
-# 1331 "data/maps/Route103/scripts.pory"
-	getcaughtmon SPECIES_TENTACOOL
-# 1332 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq FisherGuruRoute103_36
-FisherGuruRoute103_35:
-# 1335 "data/maps/Route103/scripts.pory"
-	getcaughtmon SPECIES_SURSKIT
-# 1336 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq FisherGuruRoute103_39
-FisherGuruRoute103_38:
-# 1339 "data/maps/Route103/scripts.pory"
-	getcaughtmon SPECIES_POLIWAG
-# 1340 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, TRUE
-	goto_if_eq FisherGuruRoute103_42
-FisherGuruRoute103_41:
-# 1343 "data/maps/Route103/scripts.pory"
-	compare VAR_FISHEDMONS, 0
-	goto_if_eq FisherGuruRoute103_45
-FisherGuruRoute103_44:
-# 1347 "data/maps/Route103/scripts.pory"
-	compare VAR_FISHEDMONS, 1
-	goto_if_eq FisherGuruRoute103_48
-FisherGuruRoute103_47:
-# 1351 "data/maps/Route103/scripts.pory"
-	compare VAR_FISHEDMONS, 2
-	goto_if_eq FisherGuruRoute103_51
-FisherGuruRoute103_50:
-# 1355 "data/maps/Route103/scripts.pory"
-	compare VAR_FISHEDMONS, 3
-	goto_if_ge FisherGuruRoute103_54
-FisherGuruRoute103_53:
-# 1386 "data/maps/Route103/scripts.pory"
-	compare VAR_RESULT, FALSE
-	goto_if_eq FisherGuruRoute103_56
-	goto FisherGuruRoute103_16
-
-FisherGuruRoute103_20:
-# 1436 "data/maps/Route103/scripts.pory"
-	setspeaker [ SP_NAME_IVAN ]
 # 1437 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_26
-# 1438 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1439 "data/maps/Route103/scripts.pory"
+# 1438 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1440 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_27
+# 1439 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_24
 # 1442 "data/maps/Route103/scripts.pory"
 	applymovement 38, Route103TouristApproach0_Movement_1
 # 1443 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
 # 1444 "data/maps/Route103/scripts.pory"
-	msgbox FisherGuruRoute103_Text_28
-# 1445 "data/maps/Route103/scripts.pory"
-	applymovement 38, Sharpy103_Movement_4
+	msgbox FisherGuruRoute103_Text_25
 # 1446 "data/maps/Route103/scripts.pory"
+	goto finishfisherscript
+	goto FisherGuruRoute103_13
+
+FisherGuruRoute103_17:
+# 1337 "data/maps/Route103/scripts.pory"
+	getcaughtmon SPECIES_MAGIKARP
+# 1338 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq FisherGuruRoute103_25
+FisherGuruRoute103_24:
+# 1341 "data/maps/Route103/scripts.pory"
+	getcaughtmon SPECIES_FEEBAS
+# 1342 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq FisherGuruRoute103_33
+FisherGuruRoute103_32:
+# 1345 "data/maps/Route103/scripts.pory"
+	getcaughtmon SPECIES_TENTACOOL
+# 1346 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq FisherGuruRoute103_36
+FisherGuruRoute103_35:
+# 1349 "data/maps/Route103/scripts.pory"
+	getcaughtmon SPECIES_SURSKIT
+# 1350 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq FisherGuruRoute103_39
+FisherGuruRoute103_38:
+# 1353 "data/maps/Route103/scripts.pory"
+	getcaughtmon SPECIES_POLIWAG
+# 1354 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, TRUE
+	goto_if_eq FisherGuruRoute103_42
+FisherGuruRoute103_41:
+# 1357 "data/maps/Route103/scripts.pory"
+	compare VAR_FISHEDMONS, 0
+	goto_if_eq FisherGuruRoute103_45
+FisherGuruRoute103_44:
+# 1361 "data/maps/Route103/scripts.pory"
+	compare VAR_FISHEDMONS, 1
+	goto_if_eq FisherGuruRoute103_48
+FisherGuruRoute103_47:
+# 1365 "data/maps/Route103/scripts.pory"
+	compare VAR_FISHEDMONS, 2
+	goto_if_eq FisherGuruRoute103_51
+FisherGuruRoute103_50:
+# 1369 "data/maps/Route103/scripts.pory"
+	compare VAR_FISHEDMONS, 3
+	goto_if_ge FisherGuruRoute103_54
+FisherGuruRoute103_53:
+# 1400 "data/maps/Route103/scripts.pory"
+	compare VAR_RESULT, FALSE
+	goto_if_eq FisherGuruRoute103_56
+	goto FisherGuruRoute103_16
+
+FisherGuruRoute103_20:
+# 1450 "data/maps/Route103/scripts.pory"
+	setspeaker [ SP_NAME_IVAN ]
+# 1451 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_26
+# 1452 "data/maps/Route103/scripts.pory"
+	applymovement 38, Sharpy103_Movement_4
+# 1453 "data/maps/Route103/scripts.pory"
+	setspeaker [ SP_NAME_IVAN ]
+# 1454 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_27
+# 1456 "data/maps/Route103/scripts.pory"
+	applymovement 38, Route103TouristApproach0_Movement_1
+# 1457 "data/maps/Route103/scripts.pory"
+	setspeaker [ SP_NAME_IVAN ]
+# 1458 "data/maps/Route103/scripts.pory"
+	msgbox FisherGuruRoute103_Text_28
+# 1459 "data/maps/Route103/scripts.pory"
+	applymovement 38, Sharpy103_Movement_4
+# 1460 "data/maps/Route103/scripts.pory"
 	waitmovement 38
-# 1447 "data/maps/Route103/scripts.pory"
+# 1461 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_19
 
@@ -2424,178 +2450,178 @@ FisherGuruRoute103_22:
 # 0 "data/maps/Route103/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq FisherGuruRoute103_29
-# 1412 "data/maps/Route103/scripts.pory"
+# 1426 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1413 "data/maps/Route103/scripts.pory"
+# 1427 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_22
-# 1414 "data/maps/Route103/scripts.pory"
+# 1428 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_10
 
 FisherGuruRoute103_25:
-# 1325 "data/maps/Route103/scripts.pory"
+# 1339 "data/maps/Route103/scripts.pory"
 	addvar VAR_FISHEDMONS, + 1
 	goto FisherGuruRoute103_24
 
 FisherGuruRoute103_27:
-# 1452 "data/maps/Route103/scripts.pory"
+# 1466 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1453 "data/maps/Route103/scripts.pory"
+# 1467 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_29
-# 1454 "data/maps/Route103/scripts.pory"
+# 1468 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1455 "data/maps/Route103/scripts.pory"
+# 1469 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1456 "data/maps/Route103/scripts.pory"
+# 1470 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_30
-# 1457 "data/maps/Route103/scripts.pory"
+# 1471 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_4
 
 FisherGuruRoute103_29:
-# 1402 "data/maps/Route103/scripts.pory"
+# 1416 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1403 "data/maps/Route103/scripts.pory"
+# 1417 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_21
-# 1407 "data/maps/Route103/scripts.pory"
+# 1421 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_10
 
 FisherGuruRoute103_33:
-# 1329 "data/maps/Route103/scripts.pory"
+# 1343 "data/maps/Route103/scripts.pory"
 	addvar VAR_FISHEDMONS, + 1
 	goto FisherGuruRoute103_32
 
 FisherGuruRoute103_36:
-# 1333 "data/maps/Route103/scripts.pory"
+# 1347 "data/maps/Route103/scripts.pory"
 	addvar VAR_FISHEDMONS, + 1
 	goto FisherGuruRoute103_35
 
 FisherGuruRoute103_39:
-# 1337 "data/maps/Route103/scripts.pory"
+# 1351 "data/maps/Route103/scripts.pory"
 	addvar VAR_FISHEDMONS, + 1
 	goto FisherGuruRoute103_38
 
 FisherGuruRoute103_42:
-# 1341 "data/maps/Route103/scripts.pory"
+# 1355 "data/maps/Route103/scripts.pory"
 	addvar VAR_FISHEDMONS, + 1
 	goto FisherGuruRoute103_41
 
 FisherGuruRoute103_45:
-# 1344 "data/maps/Route103/scripts.pory"
+# 1358 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_12
 	goto FisherGuruRoute103_44
 
 FisherGuruRoute103_48:
-# 1348 "data/maps/Route103/scripts.pory"
+# 1362 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_13
 	goto FisherGuruRoute103_47
 
 FisherGuruRoute103_51:
-# 1352 "data/maps/Route103/scripts.pory"
+# 1366 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_14
 	goto FisherGuruRoute103_50
 
 FisherGuruRoute103_54:
-# 1356 "data/maps/Route103/scripts.pory"
+# 1370 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1357 "data/maps/Route103/scripts.pory"
+# 1371 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_15
-# 1359 "data/maps/Route103/scripts.pory"
+# 1373 "data/maps/Route103/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route103Tourist_Movement_0
-# 1360 "data/maps/Route103/scripts.pory"
+# 1374 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1361 "data/maps/Route103/scripts.pory"
+# 1375 "data/maps/Route103/scripts.pory"
 	waitmovement
-# 1362 "data/maps/Route103/scripts.pory"
+# 1376 "data/maps/Route103/scripts.pory"
 	fadeoutbgm 1
-# 1363 "data/maps/Route103/scripts.pory"
+# 1377 "data/maps/Route103/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 1364 "data/maps/Route103/scripts.pory"
+# 1378 "data/maps/Route103/scripts.pory"
 	setspeaker NULL
-# 1365 "data/maps/Route103/scripts.pory"
+# 1379 "data/maps/Route103/scripts.pory"
 	playse SE_M_ICY_WIND
-# 1366 "data/maps/Route103/scripts.pory"
+# 1380 "data/maps/Route103/scripts.pory"
 	waitse
-# 1367 "data/maps/Route103/scripts.pory"
+# 1381 "data/maps/Route103/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 1368 "data/maps/Route103/scripts.pory"
+# 1382 "data/maps/Route103/scripts.pory"
 	compare VAR_ROUTE103_WEATHER, 0
 	goto_if_gt FisherGuruRoute103_59
-# 1370 "data/maps/Route103/scripts.pory"
+# 1384 "data/maps/Route103/scripts.pory"
 	playbgm MUS_MT_PYRE_EXTERIOR, TRUE
 FisherGuruRoute103_58:
-# 1371 "data/maps/Route103/scripts.pory"
+# 1385 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1372 "data/maps/Route103/scripts.pory"
+# 1386 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_16
-# 1374 "data/maps/Route103/scripts.pory"
+# 1388 "data/maps/Route103/scripts.pory"
 	applymovement 38, Route103TouristApproach0_Movement_1
-# 1375 "data/maps/Route103/scripts.pory"
+# 1389 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_17
-# 1376 "data/maps/Route103/scripts.pory"
+# 1390 "data/maps/Route103/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route103DevonGruntCheckingDriver_Movement_1
-# 1377 "data/maps/Route103/scripts.pory"
+# 1391 "data/maps/Route103/scripts.pory"
 	giveitem ITEM_GOOD_ROD
-# 1378 "data/maps/Route103/scripts.pory"
+# 1392 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1379 "data/maps/Route103/scripts.pory"
+# 1393 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_18
-# 1382 "data/maps/Route103/scripts.pory"
+# 1396 "data/maps/Route103/scripts.pory"
 	setvar VAR_FISHERPROGRESS103, 3
-# 1383 "data/maps/Route103/scripts.pory"
+# 1397 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_53
 
 FisherGuruRoute103_56:
-# 1387 "data/maps/Route103/scripts.pory"
+# 1401 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1388 "data/maps/Route103/scripts.pory"
+# 1402 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_19
-# 1390 "data/maps/Route103/scripts.pory"
+# 1404 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1391 "data/maps/Route103/scripts.pory"
+# 1405 "data/maps/Route103/scripts.pory"
 	setspeaker [ SP_NAME_IVAN ]
-# 1392 "data/maps/Route103/scripts.pory"
+# 1406 "data/maps/Route103/scripts.pory"
 	msgbox FisherGuruRoute103_Text_20
-# 1394 "data/maps/Route103/scripts.pory"
+# 1408 "data/maps/Route103/scripts.pory"
 	goto finishfisherscript
 	goto FisherGuruRoute103_16
 
 FisherGuruRoute103_59:
-# 1369 "data/maps/Route103/scripts.pory"
+# 1383 "data/maps/Route103/scripts.pory"
 	playbgm MUS_STORM, TRUE
 	goto FisherGuruRoute103_58
 
 
 MoveTutorSign::
-# 1470 "data/maps/Route103/scripts.pory"
+# 1484 "data/maps/Route103/scripts.pory"
 	lock
-# 1471 "data/maps/Route103/scripts.pory"
+# 1485 "data/maps/Route103/scripts.pory"
 	msgbox MoveTutorSign_Text_0
-# 1472 "data/maps/Route103/scripts.pory"
+# 1486 "data/maps/Route103/scripts.pory"
 	release
 	return
 
 
 Fishercallsfornumber::
-# 1476 "data/maps/Route103/scripts.pory"
+# 1490 "data/maps/Route103/scripts.pory"
 	lock
-# 1477 "data/maps/Route103/scripts.pory"
+# 1491 "data/maps/Route103/scripts.pory"
 	applymovement 38, Fishercallsfornumber_Movement_0
-# 1478 "data/maps/Route103/scripts.pory"
+# 1492 "data/maps/Route103/scripts.pory"
 	playse SE_PIN
-# 1479 "data/maps/Route103/scripts.pory"
+# 1493 "data/maps/Route103/scripts.pory"
 	msgbox Fishercallsfornumber_Text_0
-# 1480 "data/maps/Route103/scripts.pory"
+# 1494 "data/maps/Route103/scripts.pory"
 	register_matchcall TRAINER_FISHER_103
-# 1481 "data/maps/Route103/scripts.pory"
+# 1495 "data/maps/Route103/scripts.pory"
 	setvar VAR_FISHERPROGRESS103, 2
-# 1482 "data/maps/Route103/scripts.pory"
+# 1496 "data/maps/Route103/scripts.pory"
 	applymovement 38, Sharpy103_Movement_4
-# 1483 "data/maps/Route103/scripts.pory"
+# 1497 "data/maps/Route103/scripts.pory"
 	waitmovement 38
-# 1484 "data/maps/Route103/scripts.pory"
+# 1498 "data/maps/Route103/scripts.pory"
 	release
 	return
 
@@ -3096,11 +3122,11 @@ RiverFerryGuyDown_Movement_2:
 	walk_faster_down
 	step_end
 
-# 1477 "data/maps/Route103/scripts.pory"
+# 1491 "data/maps/Route103/scripts.pory"
 Fishercallsfornumber_Movement_0:
-# 1477 "data/maps/Route103/scripts.pory"
+# 1491 "data/maps/Route103/scripts.pory"
 	face_down
-# 1477 "data/maps/Route103/scripts.pory"
+# 1491 "data/maps/Route103/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
@@ -3599,26 +3625,26 @@ RiverFerryBoat_Text_0:
 	.string "It's an old boat, but it's well taken\n"
 	.string "care of.$"
 
-RiverFerryManNotThatEntry_Text_0:
+RiverFerryManNotThatEntryNorth_Text_0:
 # 1236 "data/maps/Route103/scripts.pory"
 	.string "Not so fast, young one...! If you want to\n"
 	.string "board, do it after me.$"
 
 FisherGuruRoute103_Text_0:
-# 1255 "data/maps/Route103/scripts.pory"
+# 1269 "data/maps/Route103/scripts.pory"
 	.string "Sssh... did you hear that? It's... IT'S\n"
 	.string "COMING!$"
 
 FisherGuruRoute103_Text_1:
-# 1275 "data/maps/Route103/scripts.pory"
+# 1289 "data/maps/Route103/scripts.pory"
 	.string "CRAAAAAAW!!$"
 
 FisherGuruRoute103_Text_2:
-# 1288 "data/maps/Route103/scripts.pory"
+# 1302 "data/maps/Route103/scripts.pory"
 	.string "AAH, CRAB BASKETS!$"
 
 FisherGuruRoute103_Text_3:
-# 1291 "data/maps/Route103/scripts.pory"
+# 1305 "data/maps/Route103/scripts.pory"
 	.string "That was the LEGENDARY MUD CRAB of\n"
 	.string "Route 103 - I've been looking for it for\l"
 	.string "WEEKS!\p"
@@ -3626,7 +3652,7 @@ FisherGuruRoute103_Text_3:
 	.string "not do anything!!$"
 
 FisherGuruRoute103_Text_4:
-# 1294 "data/maps/Route103/scripts.pory"
+# 1308 "data/maps/Route103/scripts.pory"
 	.string "Still, this can't be a coincidence - you\n"
 	.string "both showed up at the same time!!\p"
 	.string "HMM... my intuition tells me it saw\n"
@@ -3634,11 +3660,11 @@ FisherGuruRoute103_Text_4:
 	.string "disappointed.$"
 
 FisherGuruRoute103_Text_5:
-# 1298 "data/maps/Route103/scripts.pory"
+# 1312 "data/maps/Route103/scripts.pory"
 	.string "But we can fix that. Here, take THIS!$"
 
 FisherGuruRoute103_Text_6:
-# 1302 "data/maps/Route103/scripts.pory"
+# 1316 "data/maps/Route103/scripts.pory"
 	.string "I want you to take that rod and fish at\n"
 	.string "least THREE SPECIES OF POKÉMON!\p"
 	.string "WHY? Because only then will the\n"
@@ -3649,42 +3675,42 @@ FisherGuruRoute103_Text_6:
 	.string "and fulfil your destiny!!$"
 
 FisherGuruRoute103_Text_7:
-# 1316 "data/maps/Route103/scripts.pory"
+# 1330 "data/maps/Route103/scripts.pory"
 	.string "AHOY! How's the FISHING going!?$"
 
 FisherGuruRoute103_Text_8:
-# 1318 "data/maps/Route103/scripts.pory"
+# 1332 "data/maps/Route103/scripts.pory"
 	.string "About your request...$"
 
 FisherGuruRoute103_Text_9:
-# 1318 "data/maps/Route103/scripts.pory"
+# 1332 "data/maps/Route103/scripts.pory"
 	.string "Did you see the Mud Crab?$"
 
 FisherGuruRoute103_Text_10:
-# 1318 "data/maps/Route103/scripts.pory"
+# 1332 "data/maps/Route103/scripts.pory"
 	.string "How's it going?$"
 
 FisherGuruRoute103_Text_11:
-# 1318 "data/maps/Route103/scripts.pory"
+# 1332 "data/maps/Route103/scripts.pory"
 	.string "It's nothing$"
 
 FisherGuruRoute103_Text_12:
-# 1344 "data/maps/Route103/scripts.pory"
+# 1358 "data/maps/Route103/scripts.pory"
 	.string "What? You haven't fished a single\n"
 	.string "Pokémon? NADA? NICHT?$"
 
 FisherGuruRoute103_Text_13:
-# 1348 "data/maps/Route103/scripts.pory"
+# 1362 "data/maps/Route103/scripts.pory"
 	.string "Hm? You have only fished ONE measly\n"
 	.string "Pokémon?! It's a start, but...$"
 
 FisherGuruRoute103_Text_14:
-# 1352 "data/maps/Route103/scripts.pory"
+# 1366 "data/maps/Route103/scripts.pory"
 	.string "Oh, you have fished a couple Pokémon\n"
 	.string "already? Not bad, but...$"
 
 FisherGuruRoute103_Text_15:
-# 1357 "data/maps/Route103/scripts.pory"
+# 1371 "data/maps/Route103/scripts.pory"
 	.string "Ah, you've fished at least 3 Pokémon?\n"
 	.string "Good, GOOD!\p"
 	.string "I'm confident the Legendary Mud Crab\n"
@@ -3692,19 +3718,19 @@ FisherGuruRoute103_Text_15:
 	.string "Let's wait a bit!$"
 
 FisherGuruRoute103_Text_16:
-# 1372 "data/maps/Route103/scripts.pory"
+# 1386 "data/maps/Route103/scripts.pory"
 	.string "Hmm... I should have known. Such a\n"
 	.string "measly fishing test...\p"
 	.string "Is NOT ENOUGH to make the Mud Crab\n"
 	.string "acknowledge you!$"
 
 FisherGuruRoute103_Text_17:
-# 1375 "data/maps/Route103/scripts.pory"
+# 1389 "data/maps/Route103/scripts.pory"
 	.string "I suppose I've got no choice... here,\n"
 	.string "TAKE THIS!$"
 
 FisherGuruRoute103_Text_18:
-# 1379 "data/maps/Route103/scripts.pory"
+# 1393 "data/maps/Route103/scripts.pory"
 	.string "I want you to use that rod to bring me a\n"
 	.string "BIG PEARL!\p"
 	.string "If you are a true fisher... you will know\n"
@@ -3713,7 +3739,7 @@ FisherGuruRoute103_Text_18:
 	.string "Crab will show itself!$"
 
 FisherGuruRoute103_Text_19:
-# 1388 "data/maps/Route103/scripts.pory"
+# 1402 "data/maps/Route103/scripts.pory"
 	.string "Like I said, I need you to fish 3 species\n"
 	.string "of Pokémon!\p"
 	.string "If you are the fisher the Mud Crab\n"
@@ -3721,20 +3747,20 @@ FisherGuruRoute103_Text_19:
 	.string "any guidance!$"
 
 FisherGuruRoute103_Text_20:
-# 1392 "data/maps/Route103/scripts.pory"
+# 1406 "data/maps/Route103/scripts.pory"
 	.string "O-of course I could give it, but that\n"
 	.string "would defeat the purpose!$"
 
 FisherGuruRoute103_Text_21:
-# 1403 "data/maps/Route103/scripts.pory"
+# 1417 "data/maps/Route103/scripts.pory"
 	.string "pearl$"
 
 FisherGuruRoute103_Text_22:
-# 1413 "data/maps/Route103/scripts.pory"
+# 1427 "data/maps/Route103/scripts.pory"
 	.string "no pearl$"
 
 FisherGuruRoute103_Text_23:
-# 1421 "data/maps/Route103/scripts.pory"
+# 1435 "data/maps/Route103/scripts.pory"
 	.string "Regrettably, I haven't. Not even the tip\n"
 	.string "of that lustruous, star-shaped crown\l"
 	.string "of his...\p"
@@ -3742,7 +3768,7 @@ FisherGuruRoute103_Text_23:
 	.string "easily.$"
 
 FisherGuruRoute103_Text_24:
-# 1425 "data/maps/Route103/scripts.pory"
+# 1439 "data/maps/Route103/scripts.pory"
 	.string "They say he is forever waiting for a\n"
 	.string "trainer who saved his life during the\l"
 	.string "Assault on Route 103.\p"
@@ -3750,42 +3776,42 @@ FisherGuruRoute103_Text_24:
 	.string "will never meet again...$"
 
 FisherGuruRoute103_Text_25:
-# 1430 "data/maps/Route103/scripts.pory"
+# 1444 "data/maps/Route103/scripts.pory"
 	.string "In spite of its beastly appearance, the\n"
 	.string "Mud Crab is a loyal, tender Pokémon.\p"
 	.string "That's why I wish to catch him, and help\n"
 	.string "him heal!$"
 
 FisherGuruRoute103_Text_26:
-# 1437 "data/maps/Route103/scripts.pory"
+# 1451 "data/maps/Route103/scripts.pory"
 	.string "Ah, well, aside from the Mud Crab\n"
 	.string "business... not very good, I must say.$"
 
 FisherGuruRoute103_Text_27:
-# 1440 "data/maps/Route103/scripts.pory"
+# 1454 "data/maps/Route103/scripts.pory"
 	.string "The sea is poisoned, the rivers are\n"
 	.string "muddy...\p"
 	.string "Most of my buddies have moved up north.$"
 
 FisherGuruRoute103_Text_28:
-# 1444 "data/maps/Route103/scripts.pory"
+# 1458 "data/maps/Route103/scripts.pory"
 	.string "But me, I like the challenge!$"
 
 FisherGuruRoute103_Text_29:
-# 1453 "data/maps/Route103/scripts.pory"
+# 1467 "data/maps/Route103/scripts.pory"
 	.string "Then don't distract me! Does it look\n"
 	.string "like I'm doing nothing here!?$"
 
 FisherGuruRoute103_Text_30:
-# 1456 "data/maps/Route103/scripts.pory"
+# 1470 "data/maps/Route103/scripts.pory"
 	.string "... don't answer that.$"
 
 MoveTutorSign_Text_0:
-# 1471 "data/maps/Route103/scripts.pory"
+# 1485 "data/maps/Route103/scripts.pory"
 	.string "Move Tutor Colton's House$"
 
 Fishercallsfornumber_Text_0:
-# 1479 "data/maps/Route103/scripts.pory"
+# 1493 "data/maps/Route103/scripts.pory"
 	.string "Wait - add me on Devon Net! We must\n"
 	.string "keep in touch about this!$"
 

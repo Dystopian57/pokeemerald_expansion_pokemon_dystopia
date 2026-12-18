@@ -68,7 +68,6 @@
 #define VAR_FRONTIER_GAMBLER_SET_CHALLENGE               0x4031
 #define VAR_FRONTIER_GAMBLER_AMOUNT_BET                  0x4032
 #define VAR_FRONTIER_GAMBLER_STATE                       0x4033
-
 #define VAR_DEOXYS_ROCK_STEP_COUNT                       0x4034
 #define VAR_DEOXYS_ROCK_LEVEL                            0x4035
 #define VAR_PC_BOX_TO_SEND_MON                           0x4036
@@ -163,9 +162,9 @@
 #define VAR_DEVON_CORP_3F_STATE                          0x408F
 #define VAR_BRINEY_HOUSE_STATE                           0x4090
 #define VAR_PETALBURG_DOJO_POSITION                                 0x4091 // Unused Var
-#define VAR_LITTLEROOT_INTRO_STATE                       0x4092
-#define VAR_MAUVILLE_GYM_STATE                           0x4093
-#define VAR_LILYCOVE_MUSEUM_2F_STATE                     0x4094
+#define VAR_LITTLEROOT_INTRO_STATE                       0x4092          
+#define dexnavregisterdexnavspecies                           0x4093
+#define dexnavstepcounter                     0x4094
 #define VAR_LILYCOVE_FAN_CLUB_STATE                      0x4095
 #define VAR_BRINEY_LOCATION                              0x4096
 #define VAR_INIT_SECRET_BASE                             0x4097
@@ -198,7 +197,7 @@
 #define VAR_TRICK_HOUSE_PUZZLE_8_STATE                   0x40B2
 #define VAR_WEATHER_INSTITUTE_STATE                      0x40B3
 #define VAR_SS_TIDAL_STATE                               0x40B4
-#define VAR_TRICK_HOUSE_ENTER_FROM_CORRIDOR              0x40B5
+#define VAR_BONEOFFERING              0x40B5
 #define VAR_TRICK_HOUSE_PUZZLE_7_STATE_2                 0x40B6 // Leftover from RS, never set
 #define VAR_SLATEPORT_FAN_CLUB_STATE                     0x40B7
 #define VAR_WAITERQUEST                                0x40B8 // Unused Var

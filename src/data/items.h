@@ -821,29 +821,22 @@ const struct Item gItemsInfo[] =
 
     [ITEM_LEMONADE] =
     {
-        .name = ITEM_NAME("Lemonade"),
-        .price = (I_PRICE >= GEN_7) ? 400 : 350,
-        .holdEffectParam = 70,
-#if I_HEALTH_RECOVERY >= GEN_7
+        .name = ITEM_NAME("Cheap Beer"),
+        .price = 270,
+        .holdEffect = HOLD_EFFECT_DEFENSE_UP,
+        .holdEffectParam = 2,
         .description = COMPOUND_STRING(
-            "A very sweet drink\n"
-            "that restores HP\n"
-            "by 70 points."),
-#else
-        .description = COMPOUND_STRING(
-            "A very sweet drink\n"
-            "that restores HP\n"
-            "by 80 points."),
-#endif
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_HEALTH_RECOVERY,
+            "An alcoholic drink\n"
+            "that numbs the user,\n"
+            "increasing Defense."),
+        .pocket = POCKET_BERRIES,
         .type = ITEM_USE_PARTY_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_Medicine,
-        .battleUsage = EFFECT_ITEM_RESTORE_HP,
-        .effect = gItemEffect_Lemonade,
+        .battleUsage = EFFECT_ITEM_INCREASE_STAT,
+        .effect = gItemEffect_XDefense,
         .flingPower = 30,
-        .iconPic = gItemIcon_Lemonade,
-        .iconPalette = gItemIconPalette_Lemonade,
+        .iconPic = gItemIcon_Ampharosite,
+        .iconPalette = gItemIconPalette_Ampharosite,
     },
 
     [ITEM_MOOMOO_MILK] =
@@ -2965,29 +2958,29 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RED_SHARD] =
     {
-        .name = ITEM_NAME("Plastic Scrap"),
-        .price = 600,
+        .name = ITEM_NAME("Copper Scrap"),
+        .price = 500,
         .description = COMPOUND_STRING(
-            "A fragment of a\n"
-            "Ball or similar.\n"
-            "Can be sold."),
+            "Likely from a wire\n"
+            "or electric device.\n"
+            "Relatively valuable."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .flingPower = 30,
         .iconPic = gItemIcon_Shard,
-        .iconPalette = gItemIconPalette_YellowShard,
+        .iconPalette = gItemIconPalette_RedShard,
     },
 
     [ITEM_BLUE_SHARD] =
     {
         .name = ITEM_NAME("Iron Scrap"),
-        .price = 900,
+        .price = 200,
         .description = COMPOUND_STRING(
-            "A fragment of a\n"
-            "weapon or vehicle.\n"
-            "Can be sold."),
+            "A metallic piece\n"
+            "of an element with\n"
+            "a wide range of uses."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -2999,29 +2992,29 @@ const struct Item gItemsInfo[] =
 
     [ITEM_YELLOW_SHARD] =
     {
-        .name = ITEM_NAME("Copper Scrap"),
-        .price = 1500,
+        .name = ITEM_NAME("Plastic Scrap"),
+        .price = 300,
         .description = COMPOUND_STRING(
-            "Likely from a wire\n"
-            "or electric device.\n"
-            "Can be sold."),
+            "A piece of a material\n"
+            "that's versatile and\n"
+            "cheap to make."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .flingPower = 30,
         .iconPic = gItemIcon_Shard,
-        .iconPalette = gItemIconPalette_RedShard,
+        .iconPalette = gItemIconPalette_YellowShard,
     },
 
     [ITEM_GREEN_SHARD] =
     {
         .name = ITEM_NAME("Lead Scrap"),
-        .price = (I_PRICE >= GEN_7) ? 1000 : 1000,
+        .price = 200,
         .description = COMPOUND_STRING(
-            "The remains of\n"
-            "used ammunition.\n"
-            "Can be sold."),
+            "A toxic element\n"
+            "with many uses\n"
+            "in industry."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SHARD,
         .type = ITEM_USE_BAG_MENU,
@@ -3211,7 +3204,7 @@ const struct Item gItemsInfo[] =
 
     [ITEM_RELIC_STATUE] = //trash bag
     {
-        .name = ITEM_NAME("Relic Statue"),
+        .name = ITEM_NAME("Trash Bag"),
         .price = 0,
         .description = COMPOUND_STRING(
             "Miscellaneous waste\n"
@@ -3391,7 +3384,7 @@ const struct Item gItemsInfo[] =
     [ITEM_SKULL_FOSSIL] = //POKÉMON SKULL
     {
         .name = ITEM_NAME("Pokémon Skull"),
-        .price = (I_PRICE >= GEN_7) ? 7000: 1000,
+        .price = 3000,
         .description = COMPOUND_STRING(
             "The craneum of a\n"
             "deceased Pokémon."),
@@ -13873,7 +13866,6 @@ const struct Item gItemsInfo[] =
             "An old TV beyond\n"
             "repair. Useful for\n"
             "scrap."),
-        .importance = 1,
         .pocket = POCKET_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
@@ -14470,7 +14462,7 @@ const struct Item gItemsInfo[] =
     [ITEM_LOADED_DICE] =
     {
         .name = ITEM_NAME("Ammo Pouch"),
-        .pluralName = ITEM_PLURAL_NAME("Ammo pouches"),
+        .pluralName = ITEM_PLURAL_NAME("Ammo Pouches"),
         .price = 1000,
         .holdEffect = HOLD_EFFECT_LOADED_DICE,
         .description = COMPOUND_STRING(

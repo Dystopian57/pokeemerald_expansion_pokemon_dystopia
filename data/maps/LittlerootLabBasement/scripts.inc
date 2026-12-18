@@ -1187,11 +1187,19 @@ AideeBasementIdleTalk_90:
 finishunsafentutorial:
 # 2587 "data/maps/LittlerootLabBasement/scripts.pory"
 finishsafemontradescript:
-# 2588 "data/maps/LittlerootLabBasement/scripts.pory"
-	applymovement 1, AideMedicineDispenserScript_Movement_0
 # 2589 "data/maps/LittlerootLabBasement/scripts.pory"
-	removefieldmugshot
+	GetGameStat GAME_STAT_RODE_CABLE_CAR
 # 2590 "data/maps/LittlerootLabBasement/scripts.pory"
+	copyvar VAR_0x8000, VAR_RESULT
+# 2591 "data/maps/LittlerootLabBasement/scripts.pory"
+	compare VAR_RESULT, 5
+	goto_if_eq AideeBasementIdleTalk_95
+AideeBasementIdleTalk_93:
+# 2650 "data/maps/LittlerootLabBasement/scripts.pory"
+	applymovement 1, AideMedicineDispenserScript_Movement_0
+# 2651 "data/maps/LittlerootLabBasement/scripts.pory"
+	removefieldmugshot
+# 2652 "data/maps/LittlerootLabBasement/scripts.pory"
 	releaseall
 	return
 
@@ -1480,272 +1488,356 @@ secondsafemonlistreturn:
 	getseenmon SPECIES_NINKABURI
 # 851 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_94
-AideeBasementIdleTalk_93:
+	goto_if_eq AideeBasementIdleTalk_99
+AideeBasementIdleTalk_98:
 # 853 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_97
-AideeBasementIdleTalk_96:
+	goto_if_eq AideeBasementIdleTalk_102
+AideeBasementIdleTalk_101:
 # 856 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_SHIITAKO
 # 857 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_100
-AideeBasementIdleTalk_99:
+	goto_if_eq AideeBasementIdleTalk_105
+AideeBasementIdleTalk_104:
 # 859 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_103
-AideeBasementIdleTalk_102:
+	goto_if_eq AideeBasementIdleTalk_108
+AideeBasementIdleTalk_107:
 # 862 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_POOCHAIN
 # 863 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_106
-AideeBasementIdleTalk_105:
+	goto_if_eq AideeBasementIdleTalk_111
+AideeBasementIdleTalk_110:
 # 865 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_109
-AideeBasementIdleTalk_108:
+	goto_if_eq AideeBasementIdleTalk_114
+AideeBasementIdleTalk_113:
 # 869 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_76
 # 870 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 873 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_112
-AideeBasementIdleTalk_111:
+	goto_if_eq AideeBasementIdleTalk_117
+AideeBasementIdleTalk_116:
 # 925 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_115
-AideeBasementIdleTalk_114:
+	goto_if_eq AideeBasementIdleTalk_120
+AideeBasementIdleTalk_119:
 # 981 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_121
-AideeBasementIdleTalk_120:
+	goto_if_eq AideeBasementIdleTalk_126
+AideeBasementIdleTalk_125:
 # 1036 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 4
-	goto_if_eq AideeBasementIdleTalk_132
-AideeBasementIdleTalk_131:
+	goto_if_eq AideeBasementIdleTalk_137
+AideeBasementIdleTalk_136:
 # 1044 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_143
-AideeBasementIdleTalk_142:
+	goto_if_eq AideeBasementIdleTalk_148
+AideeBasementIdleTalk_147:
 # 1065 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 1066 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 1068 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_151
-AideeBasementIdleTalk_150:
+	goto_if_eq AideeBasementIdleTalk_156
+AideeBasementIdleTalk_155:
 # 1123 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_157
-AideeBasementIdleTalk_156:
+	goto_if_eq AideeBasementIdleTalk_162
+AideeBasementIdleTalk_161:
 # 1179 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_166
-AideeBasementIdleTalk_165:
+	goto_if_eq AideeBasementIdleTalk_171
+AideeBasementIdleTalk_170:
 # 1240 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 4
-	goto_if_eq AideeBasementIdleTalk_180
-AideeBasementIdleTalk_179:
+	goto_if_eq AideeBasementIdleTalk_185
+AideeBasementIdleTalk_184:
 # 1249 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_194
-AideeBasementIdleTalk_193:
+	goto_if_eq AideeBasementIdleTalk_199
+AideeBasementIdleTalk_198:
 # 1270 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 1271 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 1273 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_205
-AideeBasementIdleTalk_204:
+	goto_if_eq AideeBasementIdleTalk_210
+AideeBasementIdleTalk_209:
 # 1329 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_217
-AideeBasementIdleTalk_216:
+	goto_if_eq AideeBasementIdleTalk_222
+AideeBasementIdleTalk_221:
 # 1385 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_226
-AideeBasementIdleTalk_225:
+	goto_if_eq AideeBasementIdleTalk_231
+AideeBasementIdleTalk_230:
 # 1442 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_240
-AideeBasementIdleTalk_239:
+	goto_if_eq AideeBasementIdleTalk_245
+AideeBasementIdleTalk_244:
 # 1463 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 1464 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 1466 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_254
-AideeBasementIdleTalk_253:
+	goto_if_eq AideeBasementIdleTalk_259
+AideeBasementIdleTalk_258:
 # 1522 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_268
-AideeBasementIdleTalk_267:
+	goto_if_eq AideeBasementIdleTalk_273
+AideeBasementIdleTalk_272:
 # 1578 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_279
-AideeBasementIdleTalk_278:
+	goto_if_eq AideeBasementIdleTalk_284
+AideeBasementIdleTalk_283:
 # 1635 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_293
-AideeBasementIdleTalk_292:
+	goto_if_eq AideeBasementIdleTalk_298
+AideeBasementIdleTalk_297:
 # 1656 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 1657 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 1659 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_307
-AideeBasementIdleTalk_306:
+	goto_if_eq AideeBasementIdleTalk_312
+AideeBasementIdleTalk_311:
 # 1715 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_321
-AideeBasementIdleTalk_320:
+	goto_if_eq AideeBasementIdleTalk_326
+AideeBasementIdleTalk_325:
 # 1772 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_332
-AideeBasementIdleTalk_331:
+	goto_if_eq AideeBasementIdleTalk_337
+AideeBasementIdleTalk_336:
 # 1829 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_346
-AideeBasementIdleTalk_345:
+	goto_if_eq AideeBasementIdleTalk_351
+AideeBasementIdleTalk_350:
 # 1850 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 1851 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 1853 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_360
-AideeBasementIdleTalk_359:
+	goto_if_eq AideeBasementIdleTalk_365
+AideeBasementIdleTalk_364:
 # 1909 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_374
-AideeBasementIdleTalk_373:
+	goto_if_eq AideeBasementIdleTalk_379
+AideeBasementIdleTalk_378:
 # 1965 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_385
-AideeBasementIdleTalk_384:
+	goto_if_eq AideeBasementIdleTalk_390
+AideeBasementIdleTalk_389:
 # 2024 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_399
-AideeBasementIdleTalk_398:
+	goto_if_eq AideeBasementIdleTalk_404
+AideeBasementIdleTalk_403:
 # 2045 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 2046 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 2048 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_413
-AideeBasementIdleTalk_412:
+	goto_if_eq AideeBasementIdleTalk_418
+AideeBasementIdleTalk_417:
 # 2100 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_427
-AideeBasementIdleTalk_426:
+	goto_if_eq AideeBasementIdleTalk_432
+AideeBasementIdleTalk_431:
 # 2156 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_438
-AideeBasementIdleTalk_437:
+	goto_if_eq AideeBasementIdleTalk_443
+AideeBasementIdleTalk_442:
 # 2213 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_449
-AideeBasementIdleTalk_448:
+	goto_if_eq AideeBasementIdleTalk_454
+AideeBasementIdleTalk_453:
 # 2234 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 2235 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 2237 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_463
-AideeBasementIdleTalk_462:
+	goto_if_eq AideeBasementIdleTalk_468
+AideeBasementIdleTalk_467:
 # 2293 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_477
-AideeBasementIdleTalk_476:
+	goto_if_eq AideeBasementIdleTalk_482
+AideeBasementIdleTalk_481:
 # 2349 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_488
-AideeBasementIdleTalk_487:
+	goto_if_eq AideeBasementIdleTalk_493
+AideeBasementIdleTalk_492:
 # 2406 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 3
-	goto_if_eq AideeBasementIdleTalk_502
-AideeBasementIdleTalk_501:
+	goto_if_eq AideeBasementIdleTalk_507
+AideeBasementIdleTalk_506:
 # 2427 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_90
 # 2428 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_77, AideeBasementIdleTalk_Text_78, AideeBasementIdleTalk_Text_79, AideeBasementIdleTalk_Text_59, AideeBasementIdleTalk_Text_60
 # 2430 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_516
-AideeBasementIdleTalk_515:
+	goto_if_eq AideeBasementIdleTalk_521
+AideeBasementIdleTalk_520:
 # 2486 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_530
-AideeBasementIdleTalk_529:
+	goto_if_eq AideeBasementIdleTalk_535
+AideeBasementIdleTalk_534:
 # 2543 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 2
-	goto_if_eq AideeBasementIdleTalk_540
+	goto_if_eq AideeBasementIdleTalk_545
 	goto AideeBasementIdleTalk_90
 
 AideeBasementIdleTalk_94:
-# 852 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NINKABURI
+# 2594 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2595 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_HAPPY
+# 2596 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_163
+# 2598 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2599 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_NORMAL
+# 2600 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_164
+# 2603 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2604 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_TALK
+# 2605 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_165
+# 2607 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2608 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_HAPPY
+# 2609 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_166
+# 2610 "data/maps/LittlerootLabBasement/scripts.pory"
+	removefieldmugshot
+# 2611 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker NULL
+# 2612 "data/maps/LittlerootLabBasement/scripts.pory"
+	closemessage
+# 2613 "data/maps/LittlerootLabBasement/scripts.pory"
+	playse SE_DEX_SEARCH
+# 2614 "data/maps/LittlerootLabBasement/scripts.pory"
+	waitse
+# 2615 "data/maps/LittlerootLabBasement/scripts.pory"
+	playfanfare MUS_OBTAIN_ITEM
+# 2616 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_167
+# 2619 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2620 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_HAPPY
+# 2621 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_168
+# 2624 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2625 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_TALK
+# 2626 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_169
+# 2629 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2630 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_NORMAL
+# 2631 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_170
+# 2634 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2635 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_TALK
+# 2636 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_171
+# 2638 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2639 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_HAPPY
+# 2640 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_172
+# 2643 "data/maps/LittlerootLabBasement/scripts.pory"
+	setspeaker [ SP_NAME_AIDEE ]
+# 2644 "data/maps/LittlerootLabBasement/scripts.pory"
+	createfieldmugshot MUGSHOT_AIDEE, EMOTE_NORMAL
+# 2645 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_173
+# 2647 "data/maps/LittlerootLabBasement/scripts.pory"
+	setflag dexnavget
 	goto AideeBasementIdleTalk_93
 
-AideeBasementIdleTalk_97:
+AideeBasementIdleTalk_95:
+# 2591 "data/maps/LittlerootLabBasement/scripts.pory"
+	goto_if_unset dexnavget, AideeBasementIdleTalk_94
+	goto AideeBasementIdleTalk_93
+
+AideeBasementIdleTalk_99:
+# 852 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NINKABURI
+	goto AideeBasementIdleTalk_98
+
+AideeBasementIdleTalk_102:
 # 854 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_96
+	goto AideeBasementIdleTalk_101
 
-AideeBasementIdleTalk_100:
+AideeBasementIdleTalk_105:
 # 858 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_SHIITAKO
-	goto AideeBasementIdleTalk_99
+	goto AideeBasementIdleTalk_104
 
-AideeBasementIdleTalk_103:
+AideeBasementIdleTalk_108:
 # 860 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_102
+	goto AideeBasementIdleTalk_107
 
-AideeBasementIdleTalk_106:
+AideeBasementIdleTalk_111:
 # 864 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_POOCHAIN
-	goto AideeBasementIdleTalk_105
+	goto AideeBasementIdleTalk_110
 
-AideeBasementIdleTalk_109:
+AideeBasementIdleTalk_114:
 # 866 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_108
+	goto AideeBasementIdleTalk_113
 
-AideeBasementIdleTalk_112:
+AideeBasementIdleTalk_117:
 # 874 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_NINKABURI
 # 875 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_118
-AideeBasementIdleTalk_117:
+	goto_if_eq AideeBasementIdleTalk_123
+AideeBasementIdleTalk_122:
 # 915 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_126
-	goto AideeBasementIdleTalk_111
+	goto_if_eq AideeBasementIdleTalk_131
+	goto AideeBasementIdleTalk_116
 
-AideeBasementIdleTalk_115:
+AideeBasementIdleTalk_120:
 # 926 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_SHIITAKO
 # 927 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_124
-AideeBasementIdleTalk_123:
+	goto_if_eq AideeBasementIdleTalk_129
+AideeBasementIdleTalk_128:
 # 970 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_137
-	goto AideeBasementIdleTalk_114
+	goto_if_eq AideeBasementIdleTalk_142
+	goto AideeBasementIdleTalk_119
 
-AideeBasementIdleTalk_118:
+AideeBasementIdleTalk_123:
 # 877 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 878 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1755,28 +1847,28 @@ AideeBasementIdleTalk_118:
 	checkitem ITEM_HONEY
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_128
+	goto_if_eq AideeBasementIdleTalk_133
 # 908 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 909 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 912 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_117
+	goto AideeBasementIdleTalk_122
 
-AideeBasementIdleTalk_121:
+AideeBasementIdleTalk_126:
 # 982 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_POOCHAIN
 # 983 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_135
-AideeBasementIdleTalk_134:
+	goto_if_eq AideeBasementIdleTalk_140
+AideeBasementIdleTalk_139:
 # 1026 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_145
-	goto AideeBasementIdleTalk_120
+	goto_if_eq AideeBasementIdleTalk_150
+	goto AideeBasementIdleTalk_125
 
-AideeBasementIdleTalk_124:
+AideeBasementIdleTalk_129:
 # 930 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 931 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1786,16 +1878,16 @@ AideeBasementIdleTalk_124:
 	checkitem ITEM_BLACK_SLUDGE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_139
+	goto_if_eq AideeBasementIdleTalk_144
 # 961 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 962 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 965 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_123
+	goto AideeBasementIdleTalk_128
 
-AideeBasementIdleTalk_126:
+AideeBasementIdleTalk_131:
 # 916 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 917 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1804,9 +1896,9 @@ AideeBasementIdleTalk_126:
 	msgbox AideeBasementIdleTalk_Text_83
 # 921 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto secondsafemonlistreturn
-	goto AideeBasementIdleTalk_111
+	goto AideeBasementIdleTalk_116
 
-AideeBasementIdleTalk_128:
+AideeBasementIdleTalk_133:
 # 883 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_81
 # 885 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1847,18 +1939,18 @@ AideeBasementIdleTalk_128:
 	removeitem ITEM_HONEY, 1
 # 905 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_117
+	goto AideeBasementIdleTalk_122
 
-AideeBasementIdleTalk_132:
+AideeBasementIdleTalk_137:
 # 1037 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1038 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_75
 # 1039 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_131
+	goto AideeBasementIdleTalk_136
 
-AideeBasementIdleTalk_135:
+AideeBasementIdleTalk_140:
 # 985 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 986 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1868,16 +1960,16 @@ AideeBasementIdleTalk_135:
 	checkitem ITEM_CHOICE_BAND
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_147
+	goto_if_eq AideeBasementIdleTalk_152
 # 1017 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1018 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1021 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_134
+	goto AideeBasementIdleTalk_139
 
-AideeBasementIdleTalk_137:
+AideeBasementIdleTalk_142:
 # 971 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 972 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1886,9 +1978,9 @@ AideeBasementIdleTalk_137:
 	msgbox AideeBasementIdleTalk_Text_83
 # 976 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto secondsafemonlistreturn
-	goto AideeBasementIdleTalk_114
+	goto AideeBasementIdleTalk_119
 
-AideeBasementIdleTalk_139:
+AideeBasementIdleTalk_144:
 # 936 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_85
 # 938 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1929,43 +2021,43 @@ AideeBasementIdleTalk_139:
 	removeitem ITEM_BLACK_SLUDGE, 1
 # 958 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_123
+	goto AideeBasementIdleTalk_128
 
-AideeBasementIdleTalk_143:
+AideeBasementIdleTalk_148:
 # 1045 "data/maps/LittlerootLabBasement/scripts.pory"
 thirdsafemonlistreturn:
 # 1046 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_FOOMING
 # 1047 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_154
-AideeBasementIdleTalk_153:
+	goto_if_eq AideeBasementIdleTalk_159
+AideeBasementIdleTalk_158:
 # 1049 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_163
-AideeBasementIdleTalk_162:
+	goto_if_eq AideeBasementIdleTalk_168
+AideeBasementIdleTalk_167:
 # 1052 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GEOSLUG
 # 1053 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_177
-AideeBasementIdleTalk_176:
+	goto_if_eq AideeBasementIdleTalk_182
+AideeBasementIdleTalk_181:
 # 1055 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_191
-AideeBasementIdleTalk_190:
+	goto_if_eq AideeBasementIdleTalk_196
+AideeBasementIdleTalk_195:
 # 1058 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_NIDORAN_I
 # 1059 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_202
-AideeBasementIdleTalk_201:
+	goto_if_eq AideeBasementIdleTalk_207
+AideeBasementIdleTalk_206:
 # 1061 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_214
-	goto AideeBasementIdleTalk_142
+	goto_if_eq AideeBasementIdleTalk_219
+	goto AideeBasementIdleTalk_147
 
-AideeBasementIdleTalk_145:
+AideeBasementIdleTalk_150:
 # 1027 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1028 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -1974,9 +2066,9 @@ AideeBasementIdleTalk_145:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1032 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto secondsafemonlistreturn
-	goto AideeBasementIdleTalk_120
+	goto AideeBasementIdleTalk_125
 
-AideeBasementIdleTalk_147:
+AideeBasementIdleTalk_152:
 # 992 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_88
 # 994 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2017,38 +2109,38 @@ AideeBasementIdleTalk_147:
 	removeitem ITEM_CHOICE_BAND, 1
 # 1014 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_134
+	goto AideeBasementIdleTalk_139
 
-AideeBasementIdleTalk_151:
+AideeBasementIdleTalk_156:
 # 1069 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_FOOMING
 # 1070 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_160
-AideeBasementIdleTalk_159:
+	goto_if_eq AideeBasementIdleTalk_165
+AideeBasementIdleTalk_164:
 # 1113 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_171
-	goto AideeBasementIdleTalk_150
+	goto_if_eq AideeBasementIdleTalk_176
+	goto AideeBasementIdleTalk_155
 
-AideeBasementIdleTalk_154:
+AideeBasementIdleTalk_159:
 # 1048 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_FOOMING
-	goto AideeBasementIdleTalk_153
+	goto AideeBasementIdleTalk_158
 
-AideeBasementIdleTalk_157:
+AideeBasementIdleTalk_162:
 # 1124 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GEOSLUG
 # 1125 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_169
-AideeBasementIdleTalk_168:
+	goto_if_eq AideeBasementIdleTalk_174
+AideeBasementIdleTalk_173:
 # 1168 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_185
-	goto AideeBasementIdleTalk_156
+	goto_if_eq AideeBasementIdleTalk_190
+	goto AideeBasementIdleTalk_161
 
-AideeBasementIdleTalk_160:
+AideeBasementIdleTalk_165:
 # 1073 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1074 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2058,33 +2150,33 @@ AideeBasementIdleTalk_160:
 	checkitem ITEM_BLACK_SLUDGE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_173
+	goto_if_eq AideeBasementIdleTalk_178
 # 1104 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1105 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1108 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_159
+	goto AideeBasementIdleTalk_164
 
-AideeBasementIdleTalk_163:
+AideeBasementIdleTalk_168:
 # 1050 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_162
+	goto AideeBasementIdleTalk_167
 
-AideeBasementIdleTalk_166:
+AideeBasementIdleTalk_171:
 # 1180 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_NIDORAN_I
 # 1181 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_183
-AideeBasementIdleTalk_182:
+	goto_if_eq AideeBasementIdleTalk_188
+AideeBasementIdleTalk_187:
 # 1230 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_196
-	goto AideeBasementIdleTalk_165
+	goto_if_eq AideeBasementIdleTalk_201
+	goto AideeBasementIdleTalk_170
 
-AideeBasementIdleTalk_169:
+AideeBasementIdleTalk_174:
 # 1128 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1129 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2094,16 +2186,16 @@ AideeBasementIdleTalk_169:
 	checkitem ITEM_CHARCOAL
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_187
+	goto_if_eq AideeBasementIdleTalk_192
 # 1159 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1160 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1163 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_168
+	goto AideeBasementIdleTalk_173
 
-AideeBasementIdleTalk_171:
+AideeBasementIdleTalk_176:
 # 1114 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1115 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2112,9 +2204,9 @@ AideeBasementIdleTalk_171:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1119 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto thirdsafemonlistreturn
-	goto AideeBasementIdleTalk_150
+	goto AideeBasementIdleTalk_155
 
-AideeBasementIdleTalk_173:
+AideeBasementIdleTalk_178:
 # 1079 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_92
 # 1081 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2155,23 +2247,23 @@ AideeBasementIdleTalk_173:
 	removeitem ITEM_BLACK_SLUDGE, 1
 # 1101 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_159
+	goto AideeBasementIdleTalk_164
 
-AideeBasementIdleTalk_177:
+AideeBasementIdleTalk_182:
 # 1054 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_GEOSLUG
-	goto AideeBasementIdleTalk_176
+	goto AideeBasementIdleTalk_181
 
-AideeBasementIdleTalk_180:
+AideeBasementIdleTalk_185:
 # 1241 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1242 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_75
 # 1243 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_179
+	goto AideeBasementIdleTalk_184
 
-AideeBasementIdleTalk_183:
+AideeBasementIdleTalk_188:
 # 1184 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1185 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2181,16 +2273,16 @@ AideeBasementIdleTalk_183:
 	checkitem ITEM_OVAL_CHARM
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_198
+	goto_if_eq AideeBasementIdleTalk_203
 # 1221 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1222 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1225 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_182
+	goto AideeBasementIdleTalk_187
 
-AideeBasementIdleTalk_185:
+AideeBasementIdleTalk_190:
 # 1169 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1170 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2199,9 +2291,9 @@ AideeBasementIdleTalk_185:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1174 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto thirdsafemonlistreturn
-	goto AideeBasementIdleTalk_156
+	goto AideeBasementIdleTalk_161
 
-AideeBasementIdleTalk_187:
+AideeBasementIdleTalk_192:
 # 1134 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_95
 # 1136 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2242,48 +2334,48 @@ AideeBasementIdleTalk_187:
 	removeitem ITEM_CHARCOAL, 1
 # 1156 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_168
+	goto AideeBasementIdleTalk_173
 
-AideeBasementIdleTalk_191:
+AideeBasementIdleTalk_196:
 # 1056 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_190
+	goto AideeBasementIdleTalk_195
 
-AideeBasementIdleTalk_194:
+AideeBasementIdleTalk_199:
 # 1250 "data/maps/LittlerootLabBasement/scripts.pory"
 fourthsafemonlistreturn:
 # 1251 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MUDDER
 # 1252 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_208
-AideeBasementIdleTalk_207:
+	goto_if_eq AideeBasementIdleTalk_213
+AideeBasementIdleTalk_212:
 # 1254 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_223
-AideeBasementIdleTalk_222:
+	goto_if_eq AideeBasementIdleTalk_228
+AideeBasementIdleTalk_227:
 # 1257 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_LOADTAD
 # 1258 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_237
-AideeBasementIdleTalk_236:
+	goto_if_eq AideeBasementIdleTalk_242
+AideeBasementIdleTalk_241:
 # 1260 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_251
-AideeBasementIdleTalk_250:
+	goto_if_eq AideeBasementIdleTalk_256
+AideeBasementIdleTalk_255:
 # 1263 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_HELIPIP
 # 1264 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_265
-AideeBasementIdleTalk_264:
+	goto_if_eq AideeBasementIdleTalk_270
+AideeBasementIdleTalk_269:
 # 1266 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_276
-	goto AideeBasementIdleTalk_193
+	goto_if_eq AideeBasementIdleTalk_281
+	goto AideeBasementIdleTalk_198
 
-AideeBasementIdleTalk_196:
+AideeBasementIdleTalk_201:
 # 1231 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1232 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2292,9 +2384,9 @@ AideeBasementIdleTalk_196:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1236 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto thirdsafemonlistreturn
-	goto AideeBasementIdleTalk_165
+	goto AideeBasementIdleTalk_170
 
-AideeBasementIdleTalk_198:
+AideeBasementIdleTalk_203:
 # 1190 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_98
 # 1193 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2304,10 +2396,10 @@ AideeBasementIdleTalk_198:
 # 1195 "data/maps/LittlerootLabBasement/scripts.pory"
 	switch VAR_RESULT
 # 1196 "data/maps/LittlerootLabBasement/scripts.pory"
-	case 0, AideeBasementIdleTalk_212
+	case 0, AideeBasementIdleTalk_217
 # 1197 "data/maps/LittlerootLabBasement/scripts.pory"
-	case 1, AideeBasementIdleTalk_213
-AideeBasementIdleTalk_210:
+	case 1, AideeBasementIdleTalk_218
+AideeBasementIdleTalk_215:
 # 1199 "data/maps/LittlerootLabBasement/scripts.pory"
 	copyvar VAR_0x8004, VAR_0x8008
 # 1200 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2344,58 +2436,58 @@ AideeBasementIdleTalk_210:
 	removeitem ITEM_OVAL_CHARM, 1
 # 1218 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_182
+	goto AideeBasementIdleTalk_187
 
-AideeBasementIdleTalk_202:
+AideeBasementIdleTalk_207:
 # 1060 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_NIDORAN_I
-	goto AideeBasementIdleTalk_201
+	goto AideeBasementIdleTalk_206
 
-AideeBasementIdleTalk_205:
+AideeBasementIdleTalk_210:
 # 1274 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MUDDER
 # 1275 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_220
-AideeBasementIdleTalk_219:
+	goto_if_eq AideeBasementIdleTalk_225
+AideeBasementIdleTalk_224:
 # 1318 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_231
-	goto AideeBasementIdleTalk_204
-
-AideeBasementIdleTalk_208:
-# 1253 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_MUDDER
-	goto AideeBasementIdleTalk_207
-
-AideeBasementIdleTalk_212:
-# 1196 "data/maps/LittlerootLabBasement/scripts.pory"
-	setvar VAR_0x8008, INGAME_TRADE_NIDORAN_M
-	goto AideeBasementIdleTalk_210
+	goto_if_eq AideeBasementIdleTalk_236
+	goto AideeBasementIdleTalk_209
 
 AideeBasementIdleTalk_213:
-# 1197 "data/maps/LittlerootLabBasement/scripts.pory"
-	setvar VAR_0x8008, INGAME_TRADE_NIDORAN_F
-	goto AideeBasementIdleTalk_210
-
-AideeBasementIdleTalk_214:
-# 1062 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_142
+# 1253 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_MUDDER
+	goto AideeBasementIdleTalk_212
 
 AideeBasementIdleTalk_217:
+# 1196 "data/maps/LittlerootLabBasement/scripts.pory"
+	setvar VAR_0x8008, INGAME_TRADE_NIDORAN_M
+	goto AideeBasementIdleTalk_215
+
+AideeBasementIdleTalk_218:
+# 1197 "data/maps/LittlerootLabBasement/scripts.pory"
+	setvar VAR_0x8008, INGAME_TRADE_NIDORAN_F
+	goto AideeBasementIdleTalk_215
+
+AideeBasementIdleTalk_219:
+# 1062 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_147
+
+AideeBasementIdleTalk_222:
 # 1330 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_LOADTAD
 # 1331 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_229
-AideeBasementIdleTalk_228:
+	goto_if_eq AideeBasementIdleTalk_234
+AideeBasementIdleTalk_233:
 # 1372 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_245
-	goto AideeBasementIdleTalk_216
+	goto_if_eq AideeBasementIdleTalk_250
+	goto AideeBasementIdleTalk_221
 
-AideeBasementIdleTalk_220:
+AideeBasementIdleTalk_225:
 # 1278 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1279 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2405,33 +2497,33 @@ AideeBasementIdleTalk_220:
 	checkitem ITEM_BLACK_SLUDGE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_233
+	goto_if_eq AideeBasementIdleTalk_238
 # 1309 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1310 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1313 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_219
+	goto AideeBasementIdleTalk_224
 
-AideeBasementIdleTalk_223:
+AideeBasementIdleTalk_228:
 # 1255 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_222
+	goto AideeBasementIdleTalk_227
 
-AideeBasementIdleTalk_226:
+AideeBasementIdleTalk_231:
 # 1386 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_HELIPIP
 # 1387 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_243
-AideeBasementIdleTalk_242:
+	goto_if_eq AideeBasementIdleTalk_248
+AideeBasementIdleTalk_247:
 # 1429 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_259
-	goto AideeBasementIdleTalk_225
+	goto_if_eq AideeBasementIdleTalk_264
+	goto AideeBasementIdleTalk_230
 
-AideeBasementIdleTalk_229:
+AideeBasementIdleTalk_234:
 # 1334 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1335 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2441,16 +2533,16 @@ AideeBasementIdleTalk_229:
 	checkitem ITEM_MIRACLE_SEED
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_247
+	goto_if_eq AideeBasementIdleTalk_252
 # 1365 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1366 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1369 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_228
+	goto AideeBasementIdleTalk_233
 
-AideeBasementIdleTalk_231:
+AideeBasementIdleTalk_236:
 # 1319 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1320 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2459,9 +2551,9 @@ AideeBasementIdleTalk_231:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1324 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fourthsafemonlistreturn
-	goto AideeBasementIdleTalk_204
+	goto AideeBasementIdleTalk_209
 
-AideeBasementIdleTalk_233:
+AideeBasementIdleTalk_238:
 # 1284 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_101
 # 1286 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2502,48 +2594,48 @@ AideeBasementIdleTalk_233:
 	removeitem ITEM_BLACK_SLUDGE, 1
 # 1306 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_219
+	goto AideeBasementIdleTalk_224
 
-AideeBasementIdleTalk_237:
+AideeBasementIdleTalk_242:
 # 1259 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_LOADTAD
-	goto AideeBasementIdleTalk_236
+	goto AideeBasementIdleTalk_241
 
-AideeBasementIdleTalk_240:
+AideeBasementIdleTalk_245:
 # 1443 "data/maps/LittlerootLabBasement/scripts.pory"
 fifthsafemonlistreturn:
 # 1444 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MANCHINE
 # 1445 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_257
-AideeBasementIdleTalk_256:
+	goto_if_eq AideeBasementIdleTalk_262
+AideeBasementIdleTalk_261:
 # 1447 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_274
-AideeBasementIdleTalk_273:
+	goto_if_eq AideeBasementIdleTalk_279
+AideeBasementIdleTalk_278:
 # 1450 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_VERDOOM
 # 1451 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_290
-AideeBasementIdleTalk_289:
+	goto_if_eq AideeBasementIdleTalk_295
+AideeBasementIdleTalk_294:
 # 1453 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_304
-AideeBasementIdleTalk_303:
+	goto_if_eq AideeBasementIdleTalk_309
+AideeBasementIdleTalk_308:
 # 1456 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_TUMBELA
 # 1457 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_318
-AideeBasementIdleTalk_317:
+	goto_if_eq AideeBasementIdleTalk_323
+AideeBasementIdleTalk_322:
 # 1459 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_329
-	goto AideeBasementIdleTalk_239
+	goto_if_eq AideeBasementIdleTalk_334
+	goto AideeBasementIdleTalk_244
 
-AideeBasementIdleTalk_243:
+AideeBasementIdleTalk_248:
 # 1390 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1391 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2553,16 +2645,16 @@ AideeBasementIdleTalk_243:
 	checkitem ITEM_MIRACLE_SEED
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_261
+	goto_if_eq AideeBasementIdleTalk_266
 # 1421 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1422 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1425 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_242
+	goto AideeBasementIdleTalk_247
 
-AideeBasementIdleTalk_245:
+AideeBasementIdleTalk_250:
 # 1373 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1374 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2571,9 +2663,9 @@ AideeBasementIdleTalk_245:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1378 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fourthsafemonlistreturn
-	goto AideeBasementIdleTalk_216
+	goto AideeBasementIdleTalk_221
 
-AideeBasementIdleTalk_247:
+AideeBasementIdleTalk_252:
 # 1340 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_104
 # 1342 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2614,31 +2706,31 @@ AideeBasementIdleTalk_247:
 	removeitem ITEM_MIRACLE_SEED, 1
 # 1362 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_228
+	goto AideeBasementIdleTalk_233
 
-AideeBasementIdleTalk_251:
+AideeBasementIdleTalk_256:
 # 1261 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_250
+	goto AideeBasementIdleTalk_255
 
-AideeBasementIdleTalk_254:
+AideeBasementIdleTalk_259:
 # 1467 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MANCHINE
 # 1468 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_271
-AideeBasementIdleTalk_270:
+	goto_if_eq AideeBasementIdleTalk_276
+AideeBasementIdleTalk_275:
 # 1511 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_284
-	goto AideeBasementIdleTalk_253
+	goto_if_eq AideeBasementIdleTalk_289
+	goto AideeBasementIdleTalk_258
 
-AideeBasementIdleTalk_257:
+AideeBasementIdleTalk_262:
 # 1446 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_MANCHINE
-	goto AideeBasementIdleTalk_256
+	goto AideeBasementIdleTalk_261
 
-AideeBasementIdleTalk_259:
+AideeBasementIdleTalk_264:
 # 1430 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1431 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2647,9 +2739,9 @@ AideeBasementIdleTalk_259:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1435 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fourthsafemonlistreturn
-	goto AideeBasementIdleTalk_225
+	goto AideeBasementIdleTalk_230
 
-AideeBasementIdleTalk_261:
+AideeBasementIdleTalk_266:
 # 1396 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_104
 # 1398 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2690,26 +2782,26 @@ AideeBasementIdleTalk_261:
 	removeitem ITEM_MIRACLE_SEED, 1
 # 1418 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_242
+	goto AideeBasementIdleTalk_247
 
-AideeBasementIdleTalk_265:
+AideeBasementIdleTalk_270:
 # 1265 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_HELIPIP
-	goto AideeBasementIdleTalk_264
+	goto AideeBasementIdleTalk_269
 
-AideeBasementIdleTalk_268:
+AideeBasementIdleTalk_273:
 # 1523 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_VERDOOM
 # 1524 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_282
-AideeBasementIdleTalk_281:
+	goto_if_eq AideeBasementIdleTalk_287
+AideeBasementIdleTalk_286:
 # 1565 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_298
-	goto AideeBasementIdleTalk_267
+	goto_if_eq AideeBasementIdleTalk_303
+	goto AideeBasementIdleTalk_272
 
-AideeBasementIdleTalk_271:
+AideeBasementIdleTalk_276:
 # 1471 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1472 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2719,38 +2811,38 @@ AideeBasementIdleTalk_271:
 	checkitem ITEM_METAL_COAT
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_286
+	goto_if_eq AideeBasementIdleTalk_291
 # 1502 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1503 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1506 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_270
-
-AideeBasementIdleTalk_274:
-# 1448 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_273
-
-AideeBasementIdleTalk_276:
-# 1267 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_193
+	goto AideeBasementIdleTalk_275
 
 AideeBasementIdleTalk_279:
+# 1448 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NONE
+	goto AideeBasementIdleTalk_278
+
+AideeBasementIdleTalk_281:
+# 1267 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_198
+
+AideeBasementIdleTalk_284:
 # 1579 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_HELIPIP
 # 1580 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_296
-AideeBasementIdleTalk_295:
+	goto_if_eq AideeBasementIdleTalk_301
+AideeBasementIdleTalk_300:
 # 1622 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_312
-	goto AideeBasementIdleTalk_278
+	goto_if_eq AideeBasementIdleTalk_317
+	goto AideeBasementIdleTalk_283
 
-AideeBasementIdleTalk_282:
+AideeBasementIdleTalk_287:
 # 1527 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1528 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2760,16 +2852,16 @@ AideeBasementIdleTalk_282:
 	checkitem ITEM_METAL_COAT
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_300
+	goto_if_eq AideeBasementIdleTalk_305
 # 1558 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1559 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1562 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_281
+	goto AideeBasementIdleTalk_286
 
-AideeBasementIdleTalk_284:
+AideeBasementIdleTalk_289:
 # 1512 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1513 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2778,9 +2870,9 @@ AideeBasementIdleTalk_284:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1517 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fifthsafemonlistreturn
-	goto AideeBasementIdleTalk_253
+	goto AideeBasementIdleTalk_258
 
-AideeBasementIdleTalk_286:
+AideeBasementIdleTalk_291:
 # 1477 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_101
 # 1479 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2821,48 +2913,48 @@ AideeBasementIdleTalk_286:
 	removeitem ITEM_METAL_COAT, 1
 # 1499 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_270
+	goto AideeBasementIdleTalk_275
 
-AideeBasementIdleTalk_290:
+AideeBasementIdleTalk_295:
 # 1452 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_VERDOOM
-	goto AideeBasementIdleTalk_289
+	goto AideeBasementIdleTalk_294
 
-AideeBasementIdleTalk_293:
+AideeBasementIdleTalk_298:
 # 1636 "data/maps/LittlerootLabBasement/scripts.pory"
 sixthsafemonlistreturn:
 # 1637 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ARYSTAL
 # 1638 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_310
-AideeBasementIdleTalk_309:
+	goto_if_eq AideeBasementIdleTalk_315
+AideeBasementIdleTalk_314:
 # 1640 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_327
-AideeBasementIdleTalk_326:
+	goto_if_eq AideeBasementIdleTalk_332
+AideeBasementIdleTalk_331:
 # 1643 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_WARTZ
 # 1644 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_343
-AideeBasementIdleTalk_342:
+	goto_if_eq AideeBasementIdleTalk_348
+AideeBasementIdleTalk_347:
 # 1646 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_357
-AideeBasementIdleTalk_356:
+	goto_if_eq AideeBasementIdleTalk_362
+AideeBasementIdleTalk_361:
 # 1649 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_VERIWOODO
 # 1650 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_371
-AideeBasementIdleTalk_370:
+	goto_if_eq AideeBasementIdleTalk_376
+AideeBasementIdleTalk_375:
 # 1652 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_382
-	goto AideeBasementIdleTalk_292
+	goto_if_eq AideeBasementIdleTalk_387
+	goto AideeBasementIdleTalk_297
 
-AideeBasementIdleTalk_296:
+AideeBasementIdleTalk_301:
 # 1583 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1584 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2872,16 +2964,16 @@ AideeBasementIdleTalk_296:
 	checkitem ITEM_MYSTIC_WATER
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_314
+	goto_if_eq AideeBasementIdleTalk_319
 # 1614 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1615 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1618 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_295
+	goto AideeBasementIdleTalk_300
 
-AideeBasementIdleTalk_298:
+AideeBasementIdleTalk_303:
 # 1566 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1567 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2890,9 +2982,9 @@ AideeBasementIdleTalk_298:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1571 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fifthsafemonlistreturn
-	goto AideeBasementIdleTalk_267
+	goto AideeBasementIdleTalk_272
 
-AideeBasementIdleTalk_300:
+AideeBasementIdleTalk_305:
 # 1533 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_111
 # 1535 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2933,31 +3025,31 @@ AideeBasementIdleTalk_300:
 	removeitem ITEM_METAL_COAT, 1
 # 1555 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_281
+	goto AideeBasementIdleTalk_286
 
-AideeBasementIdleTalk_304:
+AideeBasementIdleTalk_309:
 # 1454 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_303
+	goto AideeBasementIdleTalk_308
 
-AideeBasementIdleTalk_307:
+AideeBasementIdleTalk_312:
 # 1660 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ARYSTAL
 # 1661 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_324
-AideeBasementIdleTalk_323:
+	goto_if_eq AideeBasementIdleTalk_329
+AideeBasementIdleTalk_328:
 # 1704 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_337
-	goto AideeBasementIdleTalk_306
+	goto_if_eq AideeBasementIdleTalk_342
+	goto AideeBasementIdleTalk_311
 
-AideeBasementIdleTalk_310:
+AideeBasementIdleTalk_315:
 # 1639 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_ARYSTAL
-	goto AideeBasementIdleTalk_309
+	goto AideeBasementIdleTalk_314
 
-AideeBasementIdleTalk_312:
+AideeBasementIdleTalk_317:
 # 1623 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1624 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -2966,9 +3058,9 @@ AideeBasementIdleTalk_312:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1628 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto fifthsafemonlistreturn
-	goto AideeBasementIdleTalk_278
+	goto AideeBasementIdleTalk_283
 
-AideeBasementIdleTalk_314:
+AideeBasementIdleTalk_319:
 # 1589 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_114
 # 1591 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3009,26 +3101,26 @@ AideeBasementIdleTalk_314:
 	removeitem ITEM_MYSTIC_WATER, 1
 # 1611 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_295
+	goto AideeBasementIdleTalk_300
 
-AideeBasementIdleTalk_318:
+AideeBasementIdleTalk_323:
 # 1458 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_TUMBELA
-	goto AideeBasementIdleTalk_317
+	goto AideeBasementIdleTalk_322
 
-AideeBasementIdleTalk_321:
+AideeBasementIdleTalk_326:
 # 1716 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_WARTZ
 # 1717 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_335
-AideeBasementIdleTalk_334:
+	goto_if_eq AideeBasementIdleTalk_340
+AideeBasementIdleTalk_339:
 # 1759 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_351
-	goto AideeBasementIdleTalk_320
+	goto_if_eq AideeBasementIdleTalk_356
+	goto AideeBasementIdleTalk_325
 
-AideeBasementIdleTalk_324:
+AideeBasementIdleTalk_329:
 # 1664 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1665 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3038,38 +3130,38 @@ AideeBasementIdleTalk_324:
 	checkitem ITEM_HARD_STONE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_339
+	goto_if_eq AideeBasementIdleTalk_344
 # 1695 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1696 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1699 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_323
-
-AideeBasementIdleTalk_327:
-# 1641 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_326
-
-AideeBasementIdleTalk_329:
-# 1460 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_239
+	goto AideeBasementIdleTalk_328
 
 AideeBasementIdleTalk_332:
+# 1641 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NONE
+	goto AideeBasementIdleTalk_331
+
+AideeBasementIdleTalk_334:
+# 1460 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_244
+
+AideeBasementIdleTalk_337:
 # 1773 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_HELIPIP
 # 1774 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_349
-AideeBasementIdleTalk_348:
+	goto_if_eq AideeBasementIdleTalk_354
+AideeBasementIdleTalk_353:
 # 1816 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_365
-	goto AideeBasementIdleTalk_331
+	goto_if_eq AideeBasementIdleTalk_370
+	goto AideeBasementIdleTalk_336
 
-AideeBasementIdleTalk_335:
+AideeBasementIdleTalk_340:
 # 1720 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1721 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3079,16 +3171,16 @@ AideeBasementIdleTalk_335:
 	checkitem ITEM_TWISTED_SPOON
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_353
+	goto_if_eq AideeBasementIdleTalk_358
 # 1752 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1753 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1756 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_334
+	goto AideeBasementIdleTalk_339
 
-AideeBasementIdleTalk_337:
+AideeBasementIdleTalk_342:
 # 1705 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1706 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3097,9 +3189,9 @@ AideeBasementIdleTalk_337:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1710 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto sixthsafemonlistreturn
-	goto AideeBasementIdleTalk_306
+	goto AideeBasementIdleTalk_311
 
-AideeBasementIdleTalk_339:
+AideeBasementIdleTalk_344:
 # 1670 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_101
 # 1672 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3140,48 +3232,48 @@ AideeBasementIdleTalk_339:
 	removeitem ITEM_HARD_STONE, 1
 # 1692 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_323
+	goto AideeBasementIdleTalk_328
 
-AideeBasementIdleTalk_343:
+AideeBasementIdleTalk_348:
 # 1645 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_WARTZ
-	goto AideeBasementIdleTalk_342
+	goto AideeBasementIdleTalk_347
 
-AideeBasementIdleTalk_346:
+AideeBasementIdleTalk_351:
 # 1830 "data/maps/LittlerootLabBasement/scripts.pory"
 seventhsafemonlistreturn:
 # 1831 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GUMMIN
 # 1832 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_363
-AideeBasementIdleTalk_362:
+	goto_if_eq AideeBasementIdleTalk_368
+AideeBasementIdleTalk_367:
 # 1834 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_380
-AideeBasementIdleTalk_379:
+	goto_if_eq AideeBasementIdleTalk_385
+AideeBasementIdleTalk_384:
 # 1837 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ROLLOON
 # 1838 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_396
-AideeBasementIdleTalk_395:
+	goto_if_eq AideeBasementIdleTalk_401
+AideeBasementIdleTalk_400:
 # 1840 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_410
-AideeBasementIdleTalk_409:
+	goto_if_eq AideeBasementIdleTalk_415
+AideeBasementIdleTalk_414:
 # 1843 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_TRASHEAL
 # 1844 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_424
-AideeBasementIdleTalk_423:
+	goto_if_eq AideeBasementIdleTalk_429
+AideeBasementIdleTalk_428:
 # 1846 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_435
-	goto AideeBasementIdleTalk_345
+	goto_if_eq AideeBasementIdleTalk_440
+	goto AideeBasementIdleTalk_350
 
-AideeBasementIdleTalk_349:
+AideeBasementIdleTalk_354:
 # 1777 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1778 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3191,16 +3283,16 @@ AideeBasementIdleTalk_349:
 	checkitem ITEM_HARD_STONE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_367
+	goto_if_eq AideeBasementIdleTalk_372
 # 1808 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1809 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1812 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_348
+	goto AideeBasementIdleTalk_353
 
-AideeBasementIdleTalk_351:
+AideeBasementIdleTalk_356:
 # 1760 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1761 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3209,9 +3301,9 @@ AideeBasementIdleTalk_351:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1765 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto sixthsafemonlistreturn
-	goto AideeBasementIdleTalk_320
+	goto AideeBasementIdleTalk_325
 
-AideeBasementIdleTalk_353:
+AideeBasementIdleTalk_358:
 # 1727 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_119
 # 1729 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3252,31 +3344,31 @@ AideeBasementIdleTalk_353:
 	removeitem ITEM_TWISTED_SPOON, 1
 # 1749 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_334
+	goto AideeBasementIdleTalk_339
 
-AideeBasementIdleTalk_357:
+AideeBasementIdleTalk_362:
 # 1647 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_356
+	goto AideeBasementIdleTalk_361
 
-AideeBasementIdleTalk_360:
+AideeBasementIdleTalk_365:
 # 1854 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GUMMIN
 # 1855 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_377
-AideeBasementIdleTalk_376:
+	goto_if_eq AideeBasementIdleTalk_382
+AideeBasementIdleTalk_381:
 # 1898 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_390
-	goto AideeBasementIdleTalk_359
+	goto_if_eq AideeBasementIdleTalk_395
+	goto AideeBasementIdleTalk_364
 
-AideeBasementIdleTalk_363:
+AideeBasementIdleTalk_368:
 # 1833 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_GUMMIN
-	goto AideeBasementIdleTalk_362
+	goto AideeBasementIdleTalk_367
 
-AideeBasementIdleTalk_365:
+AideeBasementIdleTalk_370:
 # 1817 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1818 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3285,9 +3377,9 @@ AideeBasementIdleTalk_365:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1822 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto sixthsafemonlistreturn
-	goto AideeBasementIdleTalk_331
+	goto AideeBasementIdleTalk_336
 
-AideeBasementIdleTalk_367:
+AideeBasementIdleTalk_372:
 # 1783 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_122
 # 1785 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3328,26 +3420,26 @@ AideeBasementIdleTalk_367:
 	removeitem ITEM_HARD_STONE, 1
 # 1805 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_348
+	goto AideeBasementIdleTalk_353
 
-AideeBasementIdleTalk_371:
+AideeBasementIdleTalk_376:
 # 1651 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_VERIWOODO
-	goto AideeBasementIdleTalk_370
+	goto AideeBasementIdleTalk_375
 
-AideeBasementIdleTalk_374:
+AideeBasementIdleTalk_379:
 # 1910 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ROLLOON
 # 1911 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_388
-AideeBasementIdleTalk_387:
+	goto_if_eq AideeBasementIdleTalk_393
+AideeBasementIdleTalk_392:
 # 1952 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_404
-	goto AideeBasementIdleTalk_373
+	goto_if_eq AideeBasementIdleTalk_409
+	goto AideeBasementIdleTalk_378
 
-AideeBasementIdleTalk_377:
+AideeBasementIdleTalk_382:
 # 1858 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1859 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3357,38 +3449,38 @@ AideeBasementIdleTalk_377:
 	checkitem ITEM_BLACK_SLUDGE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_392
+	goto_if_eq AideeBasementIdleTalk_397
 # 1889 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1890 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1893 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_376
-
-AideeBasementIdleTalk_380:
-# 1835 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_379
-
-AideeBasementIdleTalk_382:
-# 1653 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_292
+	goto AideeBasementIdleTalk_381
 
 AideeBasementIdleTalk_385:
+# 1835 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NONE
+	goto AideeBasementIdleTalk_384
+
+AideeBasementIdleTalk_387:
+# 1653 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_297
+
+AideeBasementIdleTalk_390:
 # 1966 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_TRASHEAL
 # 1967 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_402
-AideeBasementIdleTalk_401:
+	goto_if_eq AideeBasementIdleTalk_407
+AideeBasementIdleTalk_406:
 # 2009 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_418
-	goto AideeBasementIdleTalk_384
+	goto_if_eq AideeBasementIdleTalk_423
+	goto AideeBasementIdleTalk_389
 
-AideeBasementIdleTalk_388:
+AideeBasementIdleTalk_393:
 # 1914 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1915 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3398,16 +3490,16 @@ AideeBasementIdleTalk_388:
 	checkitem ITEM_AIR_BALLOON
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_406
+	goto_if_eq AideeBasementIdleTalk_411
 # 1945 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 1946 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 1949 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_387
+	goto AideeBasementIdleTalk_392
 
-AideeBasementIdleTalk_390:
+AideeBasementIdleTalk_395:
 # 1899 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1900 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3416,9 +3508,9 @@ AideeBasementIdleTalk_390:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1904 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto seventhsafemonlistreturn
-	goto AideeBasementIdleTalk_359
+	goto AideeBasementIdleTalk_364
 
-AideeBasementIdleTalk_392:
+AideeBasementIdleTalk_397:
 # 1864 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_125
 # 1866 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3459,48 +3551,48 @@ AideeBasementIdleTalk_392:
 	removeitem ITEM_BLACK_SLUDGE, 1
 # 1886 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_376
+	goto AideeBasementIdleTalk_381
 
-AideeBasementIdleTalk_396:
+AideeBasementIdleTalk_401:
 # 1839 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_ROLLOON
-	goto AideeBasementIdleTalk_395
+	goto AideeBasementIdleTalk_400
 
-AideeBasementIdleTalk_399:
+AideeBasementIdleTalk_404:
 # 2025 "data/maps/LittlerootLabBasement/scripts.pory"
 eighthsafemonlistreturn:
 # 2026 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_KAMOKEN
 # 2027 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_416
-AideeBasementIdleTalk_415:
+	goto_if_eq AideeBasementIdleTalk_421
+AideeBasementIdleTalk_420:
 # 2029 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_433
-AideeBasementIdleTalk_432:
+	goto_if_eq AideeBasementIdleTalk_438
+AideeBasementIdleTalk_437:
 # 2032 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_DELIBIN
 # 2033 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_446
-AideeBasementIdleTalk_445:
+	goto_if_eq AideeBasementIdleTalk_451
+AideeBasementIdleTalk_450:
 # 2035 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_460
-AideeBasementIdleTalk_459:
+	goto_if_eq AideeBasementIdleTalk_465
+AideeBasementIdleTalk_464:
 # 2038 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_DOUNO
 # 2039 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_474
-AideeBasementIdleTalk_473:
+	goto_if_eq AideeBasementIdleTalk_479
+AideeBasementIdleTalk_478:
 # 2041 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_485
-	goto AideeBasementIdleTalk_398
+	goto_if_eq AideeBasementIdleTalk_490
+	goto AideeBasementIdleTalk_403
 
-AideeBasementIdleTalk_402:
+AideeBasementIdleTalk_407:
 # 1970 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 1971 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3510,16 +3602,16 @@ AideeBasementIdleTalk_402:
 	checkitem ITEM_CHOICE_BAND
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_420
+	goto_if_eq AideeBasementIdleTalk_425
 # 2001 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2002 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2005 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_401
+	goto AideeBasementIdleTalk_406
 
-AideeBasementIdleTalk_404:
+AideeBasementIdleTalk_409:
 # 1953 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 1954 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3528,9 +3620,9 @@ AideeBasementIdleTalk_404:
 	msgbox AideeBasementIdleTalk_Text_83
 # 1958 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto seventhsafemonlistreturn
-	goto AideeBasementIdleTalk_373
+	goto AideeBasementIdleTalk_378
 
-AideeBasementIdleTalk_406:
+AideeBasementIdleTalk_411:
 # 1920 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_128
 # 1922 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3571,31 +3663,31 @@ AideeBasementIdleTalk_406:
 	removeitem ITEM_AIR_BALLOON, 1
 # 1942 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_387
+	goto AideeBasementIdleTalk_392
 
-AideeBasementIdleTalk_410:
+AideeBasementIdleTalk_415:
 # 1841 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_409
+	goto AideeBasementIdleTalk_414
 
-AideeBasementIdleTalk_413:
+AideeBasementIdleTalk_418:
 # 2049 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_KAMOKEN
 # 2050 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_430
-AideeBasementIdleTalk_429:
+	goto_if_eq AideeBasementIdleTalk_435
+AideeBasementIdleTalk_434:
 # 2089 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_443
-	goto AideeBasementIdleTalk_412
+	goto_if_eq AideeBasementIdleTalk_448
+	goto AideeBasementIdleTalk_417
 
-AideeBasementIdleTalk_416:
+AideeBasementIdleTalk_421:
 # 2028 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_KAMOKEN
-	goto AideeBasementIdleTalk_415
+	goto AideeBasementIdleTalk_420
 
-AideeBasementIdleTalk_418:
+AideeBasementIdleTalk_423:
 # 2010 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2011 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3604,9 +3696,9 @@ AideeBasementIdleTalk_418:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2015 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto seventhsafemonlistreturn
-	goto AideeBasementIdleTalk_384
+	goto AideeBasementIdleTalk_389
 
-AideeBasementIdleTalk_420:
+AideeBasementIdleTalk_425:
 # 1976 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_131
 # 1978 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3647,26 +3739,26 @@ AideeBasementIdleTalk_420:
 	removeitem ITEM_CHOICE_BAND, 1
 # 1998 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_401
+	goto AideeBasementIdleTalk_406
 
-AideeBasementIdleTalk_424:
+AideeBasementIdleTalk_429:
 # 1845 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_TRASHEAL
-	goto AideeBasementIdleTalk_423
+	goto AideeBasementIdleTalk_428
 
-AideeBasementIdleTalk_427:
+AideeBasementIdleTalk_432:
 # 2101 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_DELIBIN
 # 2102 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_441
-AideeBasementIdleTalk_440:
+	goto_if_eq AideeBasementIdleTalk_446
+AideeBasementIdleTalk_445:
 # 2143 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_454
-	goto AideeBasementIdleTalk_426
+	goto_if_eq AideeBasementIdleTalk_459
+	goto AideeBasementIdleTalk_431
 
-AideeBasementIdleTalk_430:
+AideeBasementIdleTalk_435:
 # 2053 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2054 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3721,31 +3813,31 @@ AideeBasementIdleTalk_430:
 	msgbox AideeBasementIdleTalk_Text_136
 # 2084 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_429
-
-AideeBasementIdleTalk_433:
-# 2030 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_432
-
-AideeBasementIdleTalk_435:
-# 1847 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_345
+	goto AideeBasementIdleTalk_434
 
 AideeBasementIdleTalk_438:
+# 2030 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NONE
+	goto AideeBasementIdleTalk_437
+
+AideeBasementIdleTalk_440:
+# 1847 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_350
+
+AideeBasementIdleTalk_443:
 # 2157 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_DOUNO
 # 2158 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_452
-AideeBasementIdleTalk_451:
+	goto_if_eq AideeBasementIdleTalk_457
+AideeBasementIdleTalk_456:
 # 2200 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_468
-	goto AideeBasementIdleTalk_437
+	goto_if_eq AideeBasementIdleTalk_473
+	goto AideeBasementIdleTalk_442
 
-AideeBasementIdleTalk_441:
+AideeBasementIdleTalk_446:
 # 2105 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2106 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3755,16 +3847,16 @@ AideeBasementIdleTalk_441:
 	checkitem ITEM_NEVER_MELT_ICE
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_456
+	goto_if_eq AideeBasementIdleTalk_461
 # 2136 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2137 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2140 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_440
+	goto AideeBasementIdleTalk_445
 
-AideeBasementIdleTalk_443:
+AideeBasementIdleTalk_448:
 # 2090 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2091 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3773,48 +3865,48 @@ AideeBasementIdleTalk_443:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2095 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto eighthsafemonlistreturn
-	goto AideeBasementIdleTalk_412
+	goto AideeBasementIdleTalk_417
 
-AideeBasementIdleTalk_446:
+AideeBasementIdleTalk_451:
 # 2034 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_DELIBIN
-	goto AideeBasementIdleTalk_445
+	goto AideeBasementIdleTalk_450
 
-AideeBasementIdleTalk_449:
+AideeBasementIdleTalk_454:
 # 2214 "data/maps/LittlerootLabBasement/scripts.pory"
 ninthsafemonlistreturn:
 # 2215 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_KANGASKID
 # 2216 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_466
-AideeBasementIdleTalk_465:
+	goto_if_eq AideeBasementIdleTalk_471
+AideeBasementIdleTalk_470:
 # 2218 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_483
-AideeBasementIdleTalk_482:
+	goto_if_eq AideeBasementIdleTalk_488
+AideeBasementIdleTalk_487:
 # 2221 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GACHAPOD
 # 2222 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_499
-AideeBasementIdleTalk_498:
+	goto_if_eq AideeBasementIdleTalk_504
+AideeBasementIdleTalk_503:
 # 2224 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_513
-AideeBasementIdleTalk_512:
+	goto_if_eq AideeBasementIdleTalk_518
+AideeBasementIdleTalk_517:
 # 2227 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_TAMARAKKU
 # 2228 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_527
-AideeBasementIdleTalk_526:
+	goto_if_eq AideeBasementIdleTalk_532
+AideeBasementIdleTalk_531:
 # 2230 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_538
-	goto AideeBasementIdleTalk_448
+	goto_if_eq AideeBasementIdleTalk_543
+	goto AideeBasementIdleTalk_453
 
-AideeBasementIdleTalk_452:
+AideeBasementIdleTalk_457:
 # 2161 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2162 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3824,16 +3916,16 @@ AideeBasementIdleTalk_452:
 	checkitem ITEM_RARE_CANDY
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_470
+	goto_if_eq AideeBasementIdleTalk_475
 # 2192 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2193 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2196 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_451
+	goto AideeBasementIdleTalk_456
 
-AideeBasementIdleTalk_454:
+AideeBasementIdleTalk_459:
 # 2144 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2145 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3842,9 +3934,9 @@ AideeBasementIdleTalk_454:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2149 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto eighthsafemonlistreturn
-	goto AideeBasementIdleTalk_426
+	goto AideeBasementIdleTalk_431
 
-AideeBasementIdleTalk_456:
+AideeBasementIdleTalk_461:
 # 2111 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_138
 # 2113 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3885,31 +3977,31 @@ AideeBasementIdleTalk_456:
 	removeitem ITEM_NEVER_MELT_ICE, 1
 # 2133 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_440
+	goto AideeBasementIdleTalk_445
 
-AideeBasementIdleTalk_460:
+AideeBasementIdleTalk_465:
 # 2036 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_459
+	goto AideeBasementIdleTalk_464
 
-AideeBasementIdleTalk_463:
+AideeBasementIdleTalk_468:
 # 2238 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_KANGASKHAN
 # 2239 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_480
-AideeBasementIdleTalk_479:
+	goto_if_eq AideeBasementIdleTalk_485
+AideeBasementIdleTalk_484:
 # 2282 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_493
-	goto AideeBasementIdleTalk_462
+	goto_if_eq AideeBasementIdleTalk_498
+	goto AideeBasementIdleTalk_467
 
-AideeBasementIdleTalk_466:
+AideeBasementIdleTalk_471:
 # 2217 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_KANGASKID
-	goto AideeBasementIdleTalk_465
+	goto AideeBasementIdleTalk_470
 
-AideeBasementIdleTalk_468:
+AideeBasementIdleTalk_473:
 # 2201 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2202 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3918,9 +4010,9 @@ AideeBasementIdleTalk_468:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2206 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto eighthsafemonlistreturn
-	goto AideeBasementIdleTalk_437
+	goto AideeBasementIdleTalk_442
 
-AideeBasementIdleTalk_470:
+AideeBasementIdleTalk_475:
 # 2167 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_141
 # 2169 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3961,26 +4053,26 @@ AideeBasementIdleTalk_470:
 	removeitem ITEM_RARE_CANDY, 1
 # 2189 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_451
+	goto AideeBasementIdleTalk_456
 
-AideeBasementIdleTalk_474:
+AideeBasementIdleTalk_479:
 # 2040 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_DOUNO
-	goto AideeBasementIdleTalk_473
+	goto AideeBasementIdleTalk_478
 
-AideeBasementIdleTalk_477:
+AideeBasementIdleTalk_482:
 # 2294 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_GACHAPOD
 # 2295 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_491
-AideeBasementIdleTalk_490:
+	goto_if_eq AideeBasementIdleTalk_496
+AideeBasementIdleTalk_495:
 # 2336 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_507
-	goto AideeBasementIdleTalk_476
+	goto_if_eq AideeBasementIdleTalk_512
+	goto AideeBasementIdleTalk_481
 
-AideeBasementIdleTalk_480:
+AideeBasementIdleTalk_485:
 # 2242 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2243 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -3990,38 +4082,38 @@ AideeBasementIdleTalk_480:
 	checkitem ITEM_RARE_CANDY
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_495
+	goto_if_eq AideeBasementIdleTalk_500
 # 2273 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2274 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2277 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_479
-
-AideeBasementIdleTalk_483:
-# 2219 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_482
-
-AideeBasementIdleTalk_485:
-# 2042 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_398
+	goto AideeBasementIdleTalk_484
 
 AideeBasementIdleTalk_488:
+# 2219 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_1, SPECIES_NONE
+	goto AideeBasementIdleTalk_487
+
+AideeBasementIdleTalk_490:
+# 2042 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_NONE
+	goto AideeBasementIdleTalk_403
+
+AideeBasementIdleTalk_493:
 # 2350 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_TAMARAKKU
 # 2351 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_505
-AideeBasementIdleTalk_504:
+	goto_if_eq AideeBasementIdleTalk_510
+AideeBasementIdleTalk_509:
 # 2393 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_521
-	goto AideeBasementIdleTalk_487
+	goto_if_eq AideeBasementIdleTalk_526
+	goto AideeBasementIdleTalk_492
 
-AideeBasementIdleTalk_491:
+AideeBasementIdleTalk_496:
 # 2298 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2299 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4031,16 +4123,16 @@ AideeBasementIdleTalk_491:
 	checkitem ITEM_RAZOR_FANG
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_509
+	goto_if_eq AideeBasementIdleTalk_514
 # 2329 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2330 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2333 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_490
+	goto AideeBasementIdleTalk_495
 
-AideeBasementIdleTalk_493:
+AideeBasementIdleTalk_498:
 # 2283 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2284 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4049,9 +4141,9 @@ AideeBasementIdleTalk_493:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2288 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto ninthsafemonlistreturn
-	goto AideeBasementIdleTalk_462
+	goto AideeBasementIdleTalk_467
 
-AideeBasementIdleTalk_495:
+AideeBasementIdleTalk_500:
 # 2248 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_144
 # 2250 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4092,48 +4184,48 @@ AideeBasementIdleTalk_495:
 	removeitem ITEM_RARE_CANDY, 1
 # 2270 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_479
+	goto AideeBasementIdleTalk_484
 
-AideeBasementIdleTalk_499:
+AideeBasementIdleTalk_504:
 # 2223 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_GACHAPOD
-	goto AideeBasementIdleTalk_498
+	goto AideeBasementIdleTalk_503
 
-AideeBasementIdleTalk_502:
+AideeBasementIdleTalk_507:
 # 2407 "data/maps/LittlerootLabBasement/scripts.pory"
 tenthsafemonlistreturn:
 # 2408 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ROTOM_MONITOR
 # 2409 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_519
-AideeBasementIdleTalk_518:
+	goto_if_eq AideeBasementIdleTalk_524
+AideeBasementIdleTalk_523:
 # 2411 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_536
-AideeBasementIdleTalk_535:
+	goto_if_eq AideeBasementIdleTalk_541
+AideeBasementIdleTalk_540:
 # 2414 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MIMIYURUI
 # 2415 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_551
-AideeBasementIdleTalk_550:
+	goto_if_eq AideeBasementIdleTalk_556
+AideeBasementIdleTalk_555:
 # 2417 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_562
-AideeBasementIdleTalk_561:
+	goto_if_eq AideeBasementIdleTalk_567
+AideeBasementIdleTalk_566:
 # 2420 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_WARABBIT
 # 2421 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_570
-AideeBasementIdleTalk_569:
+	goto_if_eq AideeBasementIdleTalk_575
+AideeBasementIdleTalk_574:
 # 2423 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_575
-	goto AideeBasementIdleTalk_501
+	goto_if_eq AideeBasementIdleTalk_580
+	goto AideeBasementIdleTalk_506
 
-AideeBasementIdleTalk_505:
+AideeBasementIdleTalk_510:
 # 2354 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2355 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4143,16 +4235,16 @@ AideeBasementIdleTalk_505:
 	checkitem ITEM_RARE_CANDY
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_523
+	goto_if_eq AideeBasementIdleTalk_528
 # 2385 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2386 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2389 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_504
+	goto AideeBasementIdleTalk_509
 
-AideeBasementIdleTalk_507:
+AideeBasementIdleTalk_512:
 # 2337 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2338 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4161,9 +4253,9 @@ AideeBasementIdleTalk_507:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2342 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto ninthsafemonlistreturn
-	goto AideeBasementIdleTalk_476
+	goto AideeBasementIdleTalk_481
 
-AideeBasementIdleTalk_509:
+AideeBasementIdleTalk_514:
 # 2304 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_147
 # 2306 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4204,31 +4296,31 @@ AideeBasementIdleTalk_509:
 	removeitem ITEM_RAZOR_FANG, 1
 # 2326 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_490
+	goto AideeBasementIdleTalk_495
 
-AideeBasementIdleTalk_513:
+AideeBasementIdleTalk_518:
 # 2225 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_512
+	goto AideeBasementIdleTalk_517
 
-AideeBasementIdleTalk_516:
+AideeBasementIdleTalk_521:
 # 2431 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_ROTOM_MONITOR
 # 2432 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_533
-AideeBasementIdleTalk_532:
+	goto_if_eq AideeBasementIdleTalk_538
+AideeBasementIdleTalk_537:
 # 2475 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_545
-	goto AideeBasementIdleTalk_515
+	goto_if_eq AideeBasementIdleTalk_550
+	goto AideeBasementIdleTalk_520
 
-AideeBasementIdleTalk_519:
+AideeBasementIdleTalk_524:
 # 2410 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_ROTOM_MONITOR
-	goto AideeBasementIdleTalk_518
+	goto AideeBasementIdleTalk_523
 
-AideeBasementIdleTalk_521:
+AideeBasementIdleTalk_526:
 # 2394 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2395 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4237,9 +4329,9 @@ AideeBasementIdleTalk_521:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2399 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto ninthsafemonlistreturn
-	goto AideeBasementIdleTalk_487
+	goto AideeBasementIdleTalk_492
 
-AideeBasementIdleTalk_523:
+AideeBasementIdleTalk_528:
 # 2360 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_150
 # 2362 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4280,26 +4372,26 @@ AideeBasementIdleTalk_523:
 	removeitem ITEM_RARE_CANDY, 1
 # 2382 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_504
+	goto AideeBasementIdleTalk_509
 
-AideeBasementIdleTalk_527:
+AideeBasementIdleTalk_532:
 # 2229 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_TAMARAKKU
-	goto AideeBasementIdleTalk_526
+	goto AideeBasementIdleTalk_531
 
-AideeBasementIdleTalk_530:
+AideeBasementIdleTalk_535:
 # 2487 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_MIMIYURUI
 # 2488 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_543
-AideeBasementIdleTalk_542:
+	goto_if_eq AideeBasementIdleTalk_548
+AideeBasementIdleTalk_547:
 # 2530 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_556
-	goto AideeBasementIdleTalk_529
+	goto_if_eq AideeBasementIdleTalk_561
+	goto AideeBasementIdleTalk_534
 
-AideeBasementIdleTalk_533:
+AideeBasementIdleTalk_538:
 # 2435 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2436 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4309,38 +4401,38 @@ AideeBasementIdleTalk_533:
 	checkitem ITEM_METAL_COAT
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_547
+	goto_if_eq AideeBasementIdleTalk_552
 # 2466 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2467 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2470 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_532
+	goto AideeBasementIdleTalk_537
 
-AideeBasementIdleTalk_536:
+AideeBasementIdleTalk_541:
 # 2412 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, SPECIES_NONE
-	goto AideeBasementIdleTalk_535
+	goto AideeBasementIdleTalk_540
 
-AideeBasementIdleTalk_538:
+AideeBasementIdleTalk_543:
 # 2231 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_448
+	goto AideeBasementIdleTalk_453
 
-AideeBasementIdleTalk_540:
+AideeBasementIdleTalk_545:
 # 2544 "data/maps/LittlerootLabBasement/scripts.pory"
 	getseenmon SPECIES_WARABBIT
 # 2545 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_554
-AideeBasementIdleTalk_553:
+	goto_if_eq AideeBasementIdleTalk_559
+AideeBasementIdleTalk_558:
 # 2569 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, FALSE
-	goto_if_eq AideeBasementIdleTalk_564
+	goto_if_eq AideeBasementIdleTalk_569
 	goto AideeBasementIdleTalk_90
 
-AideeBasementIdleTalk_543:
+AideeBasementIdleTalk_548:
 # 2491 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_POKEBALL
 # 2492 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4350,16 +4442,16 @@ AideeBasementIdleTalk_543:
 	checkdecor DECOR_PURACHU_DOLL
 # 0 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, TRUE
-	goto_if_eq AideeBasementIdleTalk_558
+	goto_if_eq AideeBasementIdleTalk_563
 # 2523 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
 # 2524 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_68
 # 2527 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_542
+	goto AideeBasementIdleTalk_547
 
-AideeBasementIdleTalk_545:
+AideeBasementIdleTalk_550:
 # 2476 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2477 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4368,9 +4460,9 @@ AideeBasementIdleTalk_545:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2481 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto tenthsafemonlistreturn
-	goto AideeBasementIdleTalk_515
+	goto AideeBasementIdleTalk_520
 
-AideeBasementIdleTalk_547:
+AideeBasementIdleTalk_552:
 # 2441 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_153
 # 2443 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4411,31 +4503,31 @@ AideeBasementIdleTalk_547:
 	removeitem ITEM_METAL_COAT, 1
 # 2463 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_532
+	goto AideeBasementIdleTalk_537
 
-AideeBasementIdleTalk_551:
+AideeBasementIdleTalk_556:
 # 2416 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_MIMIYURUI
-	goto AideeBasementIdleTalk_550
+	goto AideeBasementIdleTalk_555
 
-AideeBasementIdleTalk_554:
+AideeBasementIdleTalk_559:
 # 2547 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_158
 # 2550 "data/maps/LittlerootLabBasement/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 3, 0, DYN_MULTICHOICE_CB_NONE, AideeBasementIdleTalk_Text_159, AideeBasementIdleTalk_Text_160
 # 2552 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 0
-	goto_if_eq AideeBasementIdleTalk_567
-AideeBasementIdleTalk_566:
+	goto_if_eq AideeBasementIdleTalk_572
+AideeBasementIdleTalk_571:
 # 2563 "data/maps/LittlerootLabBasement/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq AideeBasementIdleTalk_573
-AideeBasementIdleTalk_572:
+	goto_if_eq AideeBasementIdleTalk_578
+AideeBasementIdleTalk_577:
 # 2566 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_553
+	goto AideeBasementIdleTalk_558
 
-AideeBasementIdleTalk_556:
+AideeBasementIdleTalk_561:
 # 2531 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2532 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4444,9 +4536,9 @@ AideeBasementIdleTalk_556:
 	msgbox AideeBasementIdleTalk_Text_83
 # 2536 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto tenthsafemonlistreturn
-	goto AideeBasementIdleTalk_529
+	goto AideeBasementIdleTalk_534
 
-AideeBasementIdleTalk_558:
+AideeBasementIdleTalk_563:
 # 2498 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_156
 # 2500 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4487,14 +4579,14 @@ AideeBasementIdleTalk_558:
 	removedecoration DECOR_PURACHU_DOLL
 # 2520 "data/maps/LittlerootLabBasement/scripts.pory"
 	goto finishsafemontradescript
-	goto AideeBasementIdleTalk_542
+	goto AideeBasementIdleTalk_547
 
-AideeBasementIdleTalk_562:
+AideeBasementIdleTalk_567:
 # 2418 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_2, SPECIES_NONE
-	goto AideeBasementIdleTalk_561
+	goto AideeBasementIdleTalk_566
 
-AideeBasementIdleTalk_564:
+AideeBasementIdleTalk_569:
 # 2570 "data/maps/LittlerootLabBasement/scripts.pory"
 	playse SE_RG_HELP_ERROR
 # 2571 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -4505,213 +4597,213 @@ AideeBasementIdleTalk_564:
 	goto tenthsafemonlistreturn
 	goto AideeBasementIdleTalk_90
 
-AideeBasementIdleTalk_567:
+AideeBasementIdleTalk_572:
 # 2552 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_161
-	goto AideeBasementIdleTalk_566
-
-AideeBasementIdleTalk_570:
-# 2422 "data/maps/LittlerootLabBasement/scripts.pory"
-	bufferspeciesname STR_VAR_3, SPECIES_WARABBIT
-	goto AideeBasementIdleTalk_569
-
-AideeBasementIdleTalk_573:
-# 2564 "data/maps/LittlerootLabBasement/scripts.pory"
-	msgbox AideeBasementIdleTalk_Text_162
-	goto AideeBasementIdleTalk_572
+	goto AideeBasementIdleTalk_571
 
 AideeBasementIdleTalk_575:
+# 2422 "data/maps/LittlerootLabBasement/scripts.pory"
+	bufferspeciesname STR_VAR_3, SPECIES_WARABBIT
+	goto AideeBasementIdleTalk_574
+
+AideeBasementIdleTalk_578:
+# 2564 "data/maps/LittlerootLabBasement/scripts.pory"
+	msgbox AideeBasementIdleTalk_Text_162
+	goto AideeBasementIdleTalk_577
+
+AideeBasementIdleTalk_580:
 # 2424 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_3, SPECIES_NONE
-	goto AideeBasementIdleTalk_501
+	goto AideeBasementIdleTalk_506
 
 
 	.align 2
-# 2593 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials0:
-# 2594 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2595 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-	.2byte ITEM_NONE
-
-	.align 2
-# 2599 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials1:
-# 2600 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2601 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-# 2602 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HONEY
-# 2603 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_BLACK_SLUDGE
-# 2604 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHOICE_BAND
-	.2byte ITEM_NONE
-
-	.align 2
-# 2607 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials2:
-# 2608 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2609 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-# 2610 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HONEY
-# 2611 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_BLACK_SLUDGE
-# 2612 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHOICE_BAND
-# 2613 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHARCOAL
-# 2614 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_OVAL_CHARM
-# 2615 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MIRACLE_SEED
-	.2byte ITEM_NONE
-
-	.align 2
-# 2618 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials3:
-# 2619 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2620 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-# 2621 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HONEY
-# 2622 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_BLACK_SLUDGE
-# 2623 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHOICE_BAND
-# 2624 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHARCOAL
-# 2625 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_OVAL_CHARM
-# 2626 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MIRACLE_SEED
-# 2627 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_METAL_COAT
-# 2628 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MYSTIC_WATER
-# 2629 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HARD_STONE
-	.2byte ITEM_NONE
-
-	.align 2
-# 2632 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials4:
-# 2633 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2634 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-# 2635 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HONEY
-# 2636 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_BLACK_SLUDGE
-# 2637 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHOICE_BAND
-# 2638 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHARCOAL
-# 2639 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_OVAL_CHARM
-# 2640 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MIRACLE_SEED
-# 2641 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_METAL_COAT
-# 2642 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MYSTIC_WATER
-# 2643 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HARD_STONE
-# 2644 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_TWISTED_SPOON
-# 2645 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_AIR_BALLOON
-# 2646 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_NEVER_MELT_ICE
-	.2byte ITEM_NONE
-
-	.align 2
-# 2649 "data/maps/LittlerootLabBasement/scripts.pory"
-AideMaterials5:
-# 2650 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_COMET_SHARD
-# 2651 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MAGNET
-# 2652 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HONEY
-# 2653 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_BLACK_SLUDGE
-# 2654 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHOICE_BAND
 # 2655 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_CHARCOAL
+AideMaterials0:
 # 2656 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_OVAL_CHARM
+	.2byte ITEM_COMET_SHARD
 # 2657 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MIRACLE_SEED
-# 2658 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_METAL_COAT
-# 2659 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_MYSTIC_WATER
-# 2660 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_HARD_STONE
+	.2byte ITEM_MAGNET
+	.2byte ITEM_NONE
+
+	.align 2
 # 2661 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_TWISTED_SPOON
+AideMaterials1:
 # 2662 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_AIR_BALLOON
+	.2byte ITEM_COMET_SHARD
 # 2663 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_NEVER_MELT_ICE
+	.2byte ITEM_MAGNET
 # 2664 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_RAZOR_FANG
+	.2byte ITEM_HONEY
 # 2665 "data/maps/LittlerootLabBasement/scripts.pory"
-	.2byte ITEM_FLAME_ORB
+	.2byte ITEM_BLACK_SLUDGE
 # 2666 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHOICE_BAND
+	.2byte ITEM_NONE
+
+	.align 2
+# 2669 "data/maps/LittlerootLabBasement/scripts.pory"
+AideMaterials2:
+# 2670 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_COMET_SHARD
+# 2671 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MAGNET
+# 2672 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HONEY
+# 2673 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_BLACK_SLUDGE
+# 2674 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHOICE_BAND
+# 2675 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHARCOAL
+# 2676 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_OVAL_CHARM
+# 2677 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MIRACLE_SEED
+	.2byte ITEM_NONE
+
+	.align 2
+# 2680 "data/maps/LittlerootLabBasement/scripts.pory"
+AideMaterials3:
+# 2681 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_COMET_SHARD
+# 2682 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MAGNET
+# 2683 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HONEY
+# 2684 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_BLACK_SLUDGE
+# 2685 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHOICE_BAND
+# 2686 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHARCOAL
+# 2687 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_OVAL_CHARM
+# 2688 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MIRACLE_SEED
+# 2689 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_METAL_COAT
+# 2690 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MYSTIC_WATER
+# 2691 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HARD_STONE
+	.2byte ITEM_NONE
+
+	.align 2
+# 2694 "data/maps/LittlerootLabBasement/scripts.pory"
+AideMaterials4:
+# 2695 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_COMET_SHARD
+# 2696 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MAGNET
+# 2697 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HONEY
+# 2698 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_BLACK_SLUDGE
+# 2699 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHOICE_BAND
+# 2700 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHARCOAL
+# 2701 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_OVAL_CHARM
+# 2702 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MIRACLE_SEED
+# 2703 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_METAL_COAT
+# 2704 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MYSTIC_WATER
+# 2705 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HARD_STONE
+# 2706 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_TWISTED_SPOON
+# 2707 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_AIR_BALLOON
+# 2708 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_NEVER_MELT_ICE
+	.2byte ITEM_NONE
+
+	.align 2
+# 2711 "data/maps/LittlerootLabBasement/scripts.pory"
+AideMaterials5:
+# 2712 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_COMET_SHARD
+# 2713 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MAGNET
+# 2714 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HONEY
+# 2715 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_BLACK_SLUDGE
+# 2716 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHOICE_BAND
+# 2717 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_CHARCOAL
+# 2718 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_OVAL_CHARM
+# 2719 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MIRACLE_SEED
+# 2720 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_METAL_COAT
+# 2721 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_MYSTIC_WATER
+# 2722 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_HARD_STONE
+# 2723 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_TWISTED_SPOON
+# 2724 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_AIR_BALLOON
+# 2725 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_NEVER_MELT_ICE
+# 2726 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_RAZOR_FANG
+# 2727 "data/maps/LittlerootLabBasement/scripts.pory"
+	.2byte ITEM_FLAME_ORB
+# 2728 "data/maps/LittlerootLabBasement/scripts.pory"
 	.2byte ITEM_RARE_CANDY
 	.2byte ITEM_NONE
 
 CancelTradeSafemonSelection::
-# 2672 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2734 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_TALK
-# 2673 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2735 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
-# 2674 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2736 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox CancelTradeSafemonSelection_Text_0
-# 2676 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2738 "data/maps/LittlerootLabBasement/scripts.pory"
 	releaseall
 	return
 
 
 SelectedIncorrectTradeSafemon::
-# 2680 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2742 "data/maps/LittlerootLabBasement/scripts.pory"
 	bufferspeciesname STR_VAR_1, VAR_0x8009
-# 2681 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2743 "data/maps/LittlerootLabBasement/scripts.pory"
 	createfieldmugshot MUGSHOT_AIDEE, EMOTE_HAPPY
-# 2682 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2744 "data/maps/LittlerootLabBasement/scripts.pory"
 	setspeaker [ SP_NAME_AIDEE ]
-# 2683 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2745 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox SelectedIncorrectTradeSafemon_Text_0
-# 2685 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2747 "data/maps/LittlerootLabBasement/scripts.pory"
 	removefieldmugshot
-# 2686 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2748 "data/maps/LittlerootLabBasement/scripts.pory"
 	releaseall
 	return
 
 
 CheerorbBasementIdleTalk::
-# 2690 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2752 "data/maps/LittlerootLabBasement/scripts.pory"
 	lock
-# 2691 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2753 "data/maps/LittlerootLabBasement/scripts.pory"
 	applymovement 4, AideeBasementIdleTalk_Movement_0
-# 2692 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2754 "data/maps/LittlerootLabBasement/scripts.pory"
 	playmoncry SPECIES_CHEERORB, CRY_MODE_NORMAL
-# 2693 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2755 "data/maps/LittlerootLabBasement/scripts.pory"
 	msgbox AideeBasementIdleTalk_Text_6
-# 2694 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2756 "data/maps/LittlerootLabBasement/scripts.pory"
 	applymovement 4, AideCasettePlayer_Movement_3
-# 2695 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2757 "data/maps/LittlerootLabBasement/scripts.pory"
 	waitmovement 4
-# 2696 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2758 "data/maps/LittlerootLabBasement/scripts.pory"
 	releaseall
 	return
 
@@ -5805,7 +5897,7 @@ AideeBasementIdleTalk_Text_154:
 AideeBasementIdleTalk_Text_155:
 # 2493 "data/maps/LittlerootLabBasement/scripts.pory"
 	.string "Mimiyurui, huh? Well, to unsafen this\n"
-	.string "one we need a {COLOR RED}INSERT ITEM{COLOR DARK_GRAY}...$"
+	.string "one we need a {COLOR RED}Purachu Doll{COLOR DARK_GRAY}...$"
 
 AideeBasementIdleTalk_Text_156:
 # 2498 "data/maps/LittlerootLabBasement/scripts.pory"
@@ -5862,13 +5954,75 @@ AideeBasementIdleTalk_Text_162:
 	.string "very rare Pokémon, and that you should\l"
 	.string "take care of it!$"
 
+AideeBasementIdleTalk_Text_163:
+# 2596 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "Oh, {PLAYER} - this marks the FIFTH\n"
+	.string "Safemon you have brought to Unsafen!$"
+
+AideeBasementIdleTalk_Text_164:
+# 2600 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "It's a modest milestone, but your help\n"
+	.string "is lifting some field work off my busy\l"
+	.string "schedule.$"
+
+AideeBasementIdleTalk_Text_165:
+# 2605 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "Not like I'm idling during my newly found\n"
+	.string "free time - quite the contrary...$"
+
+AideeBasementIdleTalk_Text_166:
+# 2609 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "And to prove it... here it comes!\n"
+	.string "Initiating... forceful Devondex Update!$"
+
+AideeBasementIdleTalk_Text_167:
+# 2616 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "{COLOR GREEN}The Devondex begins to rumble - the\n"
+	.string "option {COLOR BLUE}“Dexnav”{COLOR GREEN} appears on the screen!$"
+
+AideeBasementIdleTalk_Text_168:
+# 2621 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "I've just installed the {COLOR BLUE}Dexnav{COLOR DARK_GRAY} function\n"
+	.string "on your Devondex, {PLAYER}!$"
+
+AideeBasementIdleTalk_Text_169:
+# 2626 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "It will allow you to scan both Pokémon\n"
+	.string "and Safemon you have registered in the\l"
+	.string "Devondex, and point you in their\l"
+	.string "direction.$"
+
+AideeBasementIdleTalk_Text_170:
+# 2631 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "Unlike the Pokémon that just assault\n"
+	.string "you however, these ones are likely to be\l"
+	.string "more skittish...$"
+
+AideeBasementIdleTalk_Text_171:
+# 2636 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "Which means you should be careful when\n"
+	.string "approaching them.$"
+
+AideeBasementIdleTalk_Text_172:
+# 2640 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "Birch told me you're a gamer, right? Well,\n"
+	.string "imagine yourself pressing, I don't know,\l"
+	.string "“B” on your controller, and walking\l"
+	.string "reeeal slowly towards them.$"
+
+AideeBasementIdleTalk_Text_173:
+# 2645 "data/maps/LittlerootLabBasement/scripts.pory"
+	.string "I hope this makes it more efficient to\n"
+	.string "help us with our research. And more fun\l"
+	.string "too!$"
+
 CancelTradeSafemonSelection_Text_0:
-# 2674 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2736 "data/maps/LittlerootLabBasement/scripts.pory"
 	.string "Oh, changed your mind? I guess some\n"
 	.string "Safemon have their charm after all.$"
 
 SelectedIncorrectTradeSafemon_Text_0:
-# 2683 "data/maps/LittlerootLabBasement/scripts.pory"
+# 2745 "data/maps/LittlerootLabBasement/scripts.pory"
 	.string "Oh, that's not a {STR_VAR_1},\n"
 	.string "{PLAYER}! You should do some\l"
 	.string "reviewing with that Devondex I gave\l"

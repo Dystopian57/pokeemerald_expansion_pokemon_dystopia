@@ -547,8 +547,8 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SPECIES(POOCHAIN)",
-      "x": 23,
-      "y": 35,
+      "x": 1,
+      "y": 22,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_WALK_IN_PLACE_DOWN",
       "movement_range_x": 0,
@@ -644,7 +644,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "RiverFerryManNotThatEntry"
+      "script": "RiverFerryManNotThatEntrySouth"
     },
     {
       "type": "trigger",
@@ -653,7 +653,7 @@
       "elevation": 0,
       "var": "VAR_TEMP_0",
       "var_value": "0",
-      "script": "RiverFerryManNotThatEntry"
+      "script": "RiverFerryManNotThatEntryNorth"
     },
     {
       "type": "trigger",

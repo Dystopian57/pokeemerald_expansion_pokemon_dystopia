@@ -253,7 +253,7 @@ script OldaleVendingMachine {
     lock
     msgbox(format("It's a vending machine."))
     showmoneybox (18, 0)
-    dynmultichoice(0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, "Fresh Water - 175¥", "Tea - 100¥", "Lava Cookie - 200¥", "Leave")
+    dynmultichoice(0, 0, TRUE, 4, 0, DYN_MULTICHOICE_CB_NONE, "Fresh Water - 175¥", "Tea - 100¥", "Lava Cookie - 400¥", "Leave")
     
             //Fresh Water
             if(var(VAR_RESULT) == 0){
@@ -365,9 +365,9 @@ script OldaleVendingMachine {
 
             //Lavacookie
             if(var(VAR_RESULT) == 2){
-            		checkmoney (200)
+            		checkmoney (400)
 				if (var(VAR_RESULT) == TRUE) {
-					removemoney (200)
+					removemoney (400)
                     updatemoneybox
 					playse (SE_SHOP)
 					waitse
@@ -382,9 +382,9 @@ script OldaleVendingMachine {
 
 					msgbox(format("A Lava Cookie dropped on the machine's tray."))
                     hidemoneybox
-                    giveitem (ITEM_HEAL_POWDER)
+                    giveitem (ITEM_LAVA_COOKIE)
 					
-                    random (20)
+                    random (10)
                     goto_if_ne (VAR_RESULT, 0, endvendingmachine)
                     goto_if_eq (VAR_RESULT, FALSE, gotextralavacookie)
 
@@ -1072,7 +1072,7 @@ script OldaleDevonGrunts { //karen and jerry
         playse (SE_BALL_OPEN)
         applymovement (14, moves(walk_in_place_up * 1))
         applymovement (15, moves(walk_in_place_up * 1))
-        clearflag (DOLL_BATTLE)
+        clearflag (TEMPORARYSPAWN)
         addobject (36)
 		applymovement (36, moves(walk_in_place_down * 1))
         waitse
@@ -1163,7 +1163,7 @@ script OldaleDevonGrunts { //karen and jerry
         waitse
 		applymovement (36, moves(walk_fast_down * 1, walk_in_place_left))
         waitmovement (36)
-        setflag (DOLL_BATTLE)
+        setflag (TEMPORARYSPAWN)
         removeobject (36)
         playse (SE_EXIT)
         waitse

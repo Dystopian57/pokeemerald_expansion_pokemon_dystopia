@@ -7,15 +7,28 @@ raw `
 
 mapscripts PokeInnRoom2_MapScripts {
     MAP_SCRIPT_ON_LOAD: PokeInnRoom2MapScriptBundle
-    MAP_SCRIPT_ON_TRANSITION: PokeInnRoom2MapScriptBundle
-    MAP_SCRIPT_ON_FRAME_TABLE: PokeInnRoom2MapScriptBundle}
+    //MAP_SCRIPT_ON_TRANSITION: PokeInnRoom2MapScriptBundle
+    //MAP_SCRIPT_ON_FRAME_TABLE: PokeInnRoom2MapScriptBundle
+	}
 
 script PokeInnRoom2MapScriptBundle {
+	//hidefollower
 	setflag (FLAG_TEMP_HIDE_FOLLOWER)
 	//setrespawn (HEAL_LOCATION_OLDALE_TOWN)
 	//special (TurnOnTVScreen)
 
-	goto (DayNightAmbientLight)
+		gettimeofday
+		if (var(VAR_0x8000) == TIME_MORNING)
+		{setweather (WEATHER_NONE)}
+
+		if (var(VAR_0x8000) == TIME_DAY)
+		{setweather (WEATHER_NONE)}
+
+		if (var(VAR_0x8000) == TIME_EVENING)
+		{setweather (WEATHER_NONE)}
+
+		if (var(VAR_0x8000) == TIME_NIGHT)
+		{setweather (WEATHER_SHADE)}
 
 	}
 
@@ -723,9 +736,9 @@ script DLCInnBedTime {
 	fadescreen (FADE_TO_BLACK)
 	playse (MUS_HEAL)
 	waitse
-	random (4)
-	copyvar (VAR_TEMP_1, VAR_RESULT)
 
+		//random (4)
+		//copyvar (VAR_TEMP_1, VAR_RESULT)
 		//switch (var(VAR_RESULT))
 		//{case 0: setvar(VAR_ROUTE103_WEATHER, 3)
 		//case 1: setvar(VAR_ROUTE102_WEATHER, 3)
@@ -739,13 +752,17 @@ script DLCInnBedTime {
 	playse (SE_SUCCESS)
 	waitse
 
-	if (var(VAR_OLDALE_PHASE) >= 1 && (var(VAR_FLASHBACK_DREAM) == 0))
-	{	setvar (VAR_FLASHBACK_WAKEUPLOCATION, 2) //1 wakes up in room, 2 means wake up at Oldale, 3 in Petalburg Inn
+	if (flag(FLAG_SYS_POKEMON_GET) && (var(VAR_FLASHBACK_DREAM) == 0))
+	{	setvar (VAR_FLASHBACK_WAKEUPLOCATION, 1) //1 wakes up in room, 2 means wake up at Oldale, 3 in Petalburg Inn
 		fadeoutbgm (1)
-		warpsilent (MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 0)}
+		setflag (FLAG_DOING_PLAYER_SWITCH)
+		special (SwitchCharacters)
+		clearflag (FLAG_SYS_B_DASH)
+		clearflag (FLAG_SYS_POKEDEX_GET)
+		warpsilent (MAP_PAST_LITTLEROOT_TOWN_BRENDANS_HOUSE_2F, 0)
+		}
 
 	fadescreen (FADE_FROM_BLACK)
-
 
 
 	msgbox (format("{PLAYER} wakes up."))
