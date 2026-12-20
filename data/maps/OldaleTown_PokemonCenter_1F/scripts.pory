@@ -645,7 +645,7 @@ script OldaleATM {
 	lock
 	setflag (FLAG_SAFE_FOLLOWER_MOVEMENT)
 	msgbox(format("Hello! I am a Devon Pokeyen Card Terminal. Which card will you buy?"))
-	dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, "Gem Card - 1000¥", "Gold Card - 5000¥", "Diamond Card - 10000¥", "Information", "Leave")
+	dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, "Jewel Card - 1000¥", "Gold Card - 5000¥", "Diamond Card - 10000¥", "Information", "Leave")
 
 	if(var(VAR_RESULT) == 0){
 		checkmoney (1000)

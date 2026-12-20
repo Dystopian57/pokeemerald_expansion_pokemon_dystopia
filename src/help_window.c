@@ -15,7 +15,7 @@ static const struct WindowTemplate sHelpWindowTemplate = {
     .tilemapTop = 3,
     .width = 26,
     .height = 14,
-    .paletteNum = 13, //15 originally
+    .paletteNum = 15, //15 originally //LEFT AT 8
     .baseBlock = 8
 };
 

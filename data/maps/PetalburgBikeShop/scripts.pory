@@ -47,9 +47,16 @@ script HardwareStoreDesynthRecipeSign {
 	
 }
 
+//This DI
 
 script GiveitemsinHardwareStore {
-    giveitem (ITEM_DAMP_MULCH)
+    additem (ITEM_TEACHY_TV, 20)
+    additem (ITEM_RELIC_STATUE, 20)
+    additem (ITEM_RELIC_VASE, 20)
+    additem (ITEM_RELIC_COPPER, 20)
+    additem (ITEM_RELIC_BAND, 20)
+
+    removeitem (VAR_ITEM_ID, 2) 
 }
 
 
@@ -83,94 +90,809 @@ script Craft_Scrap {
     lock
 	specialvar (VAR_RESULT, PlayerHasScrapMaterial)
 
+    if(var(VAR_RESULT) == FALSE){ 
+    msgbox(format("There's nothing to scrap in the Bag..."))
+    goto (endofdesynth)
+    }
+
     if(var(VAR_RESULT) == TRUE){ 
         msgbox(format("Select the item to Scrap."))
         fadescreenswapbuffers (FADE_TO_BLACK)
         special (Bag_ChooseScrapMaterial)
         waitstate
             if(var(VAR_ITEM_ID) == 0){
-            goto (NoScrapMaterial)
+            goto (CancelScrap)
             }
 
-            if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
-            msgbox(format("How many Trash Bags to scrap?"))
+            else {
 
-                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
-                "1",
-                "2",
-                "3",
-                "4",
-                "5",         
-                )
-                if (var(VAR_RESULT) == 0) {
+                if(var(VAR_ITEM_ID) == ITEM_PARK_BALL //DAMAGED BALL
+                || var(VAR_ITEM_ID) == ITEM_POKE_BALL  //DEVON BALL
+                || var(VAR_ITEM_ID) == ITEM_GREAT_BALL  //MAKESHIFT BALL
+                ){ 
                 closemessage
-                playse (SE_M_SCRATCH)
+                removeitem (VAR_ITEM_ID, 1) 
                 call (ScrapShake)
+                playse (SE_ICE_BREAK)
                 waitse
-                playse (SE_M_SCRATCH)
                 call (ScrapShake)
+                playse (SE_ICE_BREAK)
                 waitse
 
-                random (2)
-                copyvar (VAR_TEMP_1, VAR_RESULT)
-                switch (var(VAR_RESULT))
-                {
-                case 0: 
-                giveitem (ITEM_YELLOW_SHARD, 3)
-                case 1: 
-                giveitem (ITEM_YELLOW_SHARD, 4)
-                case 2: 
-                giveitem (ITEM_YELLOW_SHARD, 5)
+                giveitem (ITEM_YELLOW_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                giveitem (ITEM_BLUE_SHARD, 1)
+                goto (endofdesynth)
                 }
-                }     
-            waitmessage
-            waitbuttonpress
-            removeitem (VAR_ITEM_ID)       
-            }          
-            }
 
-            if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
-
-            msgbox(format("How many Iron Barrels to scrap?"))
-
-                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
-                "1",
-                "2",
-                "3",
-                "4",
-                "5",         
-                )
-                if (var(VAR_RESULT) == 0) {
+                if(var(VAR_ITEM_ID) == ITEM_STRAWBERRY_SWEET //JEWEL CARD
+                || var(VAR_ITEM_ID) == ITEM_BERRY_SWEET  //GOLD CARD
+                || var(VAR_ITEM_ID) == ITEM_CLOVER_SWEET  //DIAMOND CARD
+                ){ 
+                msgbox(format("This feels like a waste, but..."))
                 closemessage
-                playse (SE_UNLOCK)
+                removeitem (VAR_ITEM_ID, 1) 
                 call (ScrapShake)
+                playse (SE_SWITCH)
                 waitse
-                playse (SE_UNLOCK)
                 call (ScrapShake)
+                playse (SE_SWITCH)
                 waitse
 
-                random (2)
-                copyvar (VAR_TEMP_1, VAR_RESULT)
-                switch (var(VAR_RESULT))
-                {
-                case 0: 
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+
+
+                if(var(VAR_ITEM_ID) == ITEM_ESCAPE_ROPE){ //ABRAPORTER
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_BOTTLE_CAP //SERVICE MEDAL
+                || var(VAR_ITEM_ID) == ITEM_STARDUST  //ARMY TAG
+                ){ 
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_GOLD_BOTTLE_CAP){ //HONORARY MEDAL
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_NUGGET, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_ODD_KEYSTONE){ //FEEBAS KEYCHAIN
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                
+                if(var(VAR_ITEM_ID) == ITEM_STRANGE_SOUVENIR){ //STRANGE SOUVENIR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                msgbox(format("There was something inside the hollow souvenir...?"))
+
+                giveitem (ITEM_GRASSIUM_Z, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_AMULET_COIN  //LUCKY QUARTER
+                || var(VAR_ITEM_ID) == ITEM_LUCK_INCENSE  //LUCK INCENSE
+                || var(VAR_ITEM_ID) == ITEM_RELIC_CROWN  //BOTTLE CAP
+                ){
+
+                msgbox(format("This feels like a great waste..."))
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_THROAT_SPRAY){ //AMP RADIO
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_RED_SHARD, 2)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_BLUE_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_NEVER_MELT_ICE){ //ICE BAG
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_PUDDLE)
+                waitse
+                call (ScrapShake)
+                playse (SE_PUDDLE)
+                waitse
+
+                giveitem (ITEM_FRESH_WATER, 3)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_SNOWBALL, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_SOFT_SAND){ //SAND BAG
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_FLAME_ORB){ //LEAKY LIGTHER
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LUMINOUS_MOSS){ //DIRTY TOWEL
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 3)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LIFE_ORB){ //NUCLEAR CELL
+                msgbox(format("L-let's... leave this alone..."))
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_WIDE_LENS){ //BINOCULARS
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 2)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_WISE_GLASSES){ //CRACKED GLASSES
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LIGHT_CLAY){ //AT DEVICE
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_LIFE_ORB, 1)
+                giveitem (ITEM_BLUE_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 2)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_ZOOM_LENS){ //SNAP CAMERA
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_OVAL_CHARM){ //PHEROMONE GAS
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_TRUCK_STOP)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_METRONOME){ //ALARM CLOCK
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_DESTINY_KNOT){ //HAND-KNIT SCARF
+                msgbox(format("This is a precious present... can't destroy it."))
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_EJECT_BUTTON){ //WALKIE TALKIE
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_COVERT_CLOAK){ //ARMY CAP
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_POKE_FLUTE){ //ELECTRIC GUITAR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_BRICK_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_BRICK_BREAK)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_RED_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+////////////////////////
+                if(var(VAR_ITEM_ID) == ITEM_REVIVAL_HERB){ //DEFLYMSILATOR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                giveitem (ITEM_MAGNET, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_FULL_INCENSE){ //DEFLYMSILATOR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 2)
+                giveitem (ITEM_RED_SHARD, 1)
+                giveitem (ITEM_MAGNET, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_MACHO_BRACE){ //HEAVY DUMBBELL
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_STRENGTH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_STRENGTH)
+                waitse
+
                 giveitem (ITEM_BLUE_SHARD, 3)
-                case 1: 
-                giveitem (ITEM_BLUE_SHARD, 4)
-                case 2: 
-                giveitem (ITEM_BLUE_SHARD, 5)
+                goto (endofdesynth)
                 }
 
-                }     
-            waitmessage
-            waitbuttonpress
-            removeitem (VAR_ITEM_ID)  
-            goto (endofdesynth)     
-            }
+                if(var(VAR_ITEM_ID) == ITEM_MYSTIC_WATER){ //OLD FLASK
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_PUDDLE)
+                waitse
 
-            if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_FRESH_WATER, 1)
+                goto (endofdesynth)
+                }
 
-            msgbox(format("How many Broken TVs to scrap?"))
+                if(var(VAR_ITEM_ID) == ITEM_SMOKE_BALL){ //STUN GRENADE
+                msgbox(format("{PLAYER} dismantles the grenade very carefully..."))
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_GREEN_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LEFTOVERS){ //SERUM BAG
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_PUDDLE)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_STICKY_BARB){ //SHOCK COLLAR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_THUNDERBOLT2)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_ROCKY_HELMET, 1)
+                giveitem (ITEM_MAGNET, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LOADED_DICE){ //AMMO POUCH
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 1)
+                giveitem (ITEM_CHOICE_SCARF, 3)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LINKING_CORD){ //LINKING CORD
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_RED_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_AIR_BALLOON){ //DRIFTING PARACHUTE
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_IRON_BALL, 1)
+                giveitem (ITEM_YELLOW_SHARD, 3)
+                giveitem (ITEM_BINDING_BAND, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_IRON_BALL){ //BULKY BACKPACK
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 3)
+                giveitem (ITEM_SUPER_POTION, 2)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_SHARP_BEAK){ //HELIX PIECE
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+                giveitem (ITEM_RED_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_CHOICE_SCARF){ //CHOICE BULLET
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_GREEN_SHARD, 1)
+                giveitem (ITEM_RED_SHARD, 1)
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LURE){ //FLARE GUN
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_RED_SHARD, 1)
+                giveitem (ITEM_YELLOW_SHARD, 2)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_POKE_TOY){ //WHITE FLAG
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_CLEAR_AMULET){ //SUPER SUB DOLL
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 1)
+                giveitem (ITEM_PRETTY_FEATHER, 3)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_RAZOR_FANG){ //PRY BAR
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_LUCKY_PUNCH){ //ROCKET PUNCH
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_PUNCHING_GLOVE, 1)
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_CHARCOAL, 1)
+                giveitem (ITEM_FLAME_ORB, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_METAL_COAT  //GOOD WRENCH
+                || var(VAR_ITEM_ID) == ITEM_GRIP_CLAW  //STRONG CUFFS
+                || var(VAR_ITEM_ID) == ITEM_CHOICE_BAND //CHOICE KNIFE
+                || var(VAR_ITEM_ID) == ITEM_CHOICE_SPECS //CHOICE COMPASS
+                || var(VAR_ITEM_ID) == ITEM_PUNCHING_GLOVE //IRON KNUCKLES
+                ){ //
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_BRIGHT_POWDER || //CAMMO CLOAK
+                var(VAR_ITEM_ID) == ITEM_FOCUS_BAND ||  //BLOODY BAND
+                var(VAR_ITEM_ID) == ITEM_SILK_SCARF){ //DIRTY ARMBAND
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_RELIC_BAND, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_QUICK_CLAW){ //SNAPPY CUTTER
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_SHELL_BELL){ //ODD DYNAMO
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 1)
+                giveitem (ITEM_RED_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_MUSCLE_BAND){ //REBEL STICKER
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_BERRY_JUICE, 1)
+                giveitem (ITEM_YELLOW_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_BIG_ROOT){ //PLUNGER
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_ROCKY_HELMET){ //BARBED WIRE
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_SWITCH)
+                waitse
+
+                giveitem (ITEM_BLUE_SHARD, 2)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_SAFETY_GOGGLES){ //HAZARD MASK
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 1)
+
+                goto (endofdesynth)
+                }
+
+                if(var(VAR_ITEM_ID) == ITEM_UTILITY_UMBRELLA){ //PROTECTIVE SUIT
+                closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+                call (ScrapShake)
+                playse (SE_M_SCRATCH)
+                waitse
+
+                giveitem (ITEM_YELLOW_SHARD, 5)
+
+                goto (endofdesynth)
+                }
+
+                else {
+
+            
+            msgbox(format("How many to scrap?"))
 
                 dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
                 "1",
@@ -179,82 +901,384 @@ script Craft_Scrap {
                 "4",
                 "5",         
                 )
+
                 if (var(VAR_RESULT) == 0) {
                 closemessage
+                removeitem (VAR_ITEM_ID, 1) 
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+                call (ScrapShake)
+                playse (SE_ICE_BREAK)
+                waitse
+
+
+
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){ //TRASH BAG
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_YELLOW_SHARD, 2)
+                    case 1: 
+                    giveitem (ITEM_YELLOW_SHARD, 3)
+                    case 2: 
+                    giveitem (ITEM_YELLOW_SHARD, 4)
+                    }
+                    }
+
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){ //IRON BARREL
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_BLUE_SHARD, 2)
+                    case 1: 
+                    giveitem (ITEM_BLUE_SHARD, 3)
+                    case 2: 
+                    giveitem (ITEM_BLUE_SHARD, 4)
+                    }}
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){ //AMMO SHELLS
+                    random (1)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_GREEN_SHARD, 2)
+                    giveitem (ITEM_RED_SHARD, 1)
+                    case 1: 
+                    giveitem (ITEM_GREEN_SHARD, 3)
+                    giveitem (ITEM_RED_SHARD, 2)
+                    }
+                    }
+
+
+                    if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){ //BROKEN TV
+
+                    giveitem (ITEM_RED_SHARD, 3)
+                    giveitem (ITEM_GREEN_SHARD, 1)
+                    giveitem (ITEM_YELLOW_SHARD, 1)
+
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_BAND){ //PILLED CLOTH
+
+                    giveitem (ITEM_SUPER_POTION, 3)
+
+                    }
+
+                    
+
+
+
+                goto (endofdesynth)
+                }     
+
+                if (var(VAR_RESULT) == 1) {
+
+				if (checkitem (VAR_ITEM_ID, 2)  == FALSE)
+				{msgbox(format("Don't have that many of this item..."))
+                goto (endofdesynth)}
+
+                closemessage
+                removeitem (VAR_ITEM_ID, 2) 
                 playse (SE_ICE_BREAK)
                 call (ScrapShake)
                 waitse
-                playse (SE_M_BRICK_BREAK)
+                playse (SE_ICE_BREAK)
                 call (ScrapShake)
                 waitse
 
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_YELLOW_SHARD, 4)
+                    case 1: 
+                    giveitem (ITEM_YELLOW_SHARD, 6)
+                    case 2: 
+                    giveitem (ITEM_YELLOW_SHARD, 8)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_BLUE_SHARD, 4)
+                    case 1: 
+                    giveitem (ITEM_BLUE_SHARD, 6)
+                    case 2: 
+                    giveitem (ITEM_BLUE_SHARD, 8)
+                    }
+                    }
 
 
-                random (2)
-                copyvar (VAR_TEMP_1, VAR_RESULT)
-                switch (var(VAR_RESULT))
-                {
-                case 0: 
-                giveitem (ITEM_RED_SHARD, 3)
-                case 1: 
-                giveitem (ITEM_RED_SHARD, 4)
-                case 2: 
-                giveitem (ITEM_RED_SHARD, 5)
-                }
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+                    random (1)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_GREEN_SHARD, 4)
+                    giveitem (ITEM_RED_SHARD, 2)
+                    case 1: 
+                    giveitem (ITEM_GREEN_SHARD, 6)
+                    giveitem (ITEM_RED_SHARD, 4)
+                    }}
 
-                giveitem (ITEM_GREEN_SHARD, 2)  
-                giveitem (ITEM_YELLOW_SHARD, 1)  
+                    if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){
 
-                }     
-            waitmessage
-            waitbuttonpress
-            removeitem (VAR_ITEM_ID)  
-            goto (endofdesynth)     
-            }
+                    giveitem (ITEM_RED_SHARD, 6)
+                    giveitem (ITEM_GREEN_SHARD, 2)
+                    giveitem (ITEM_YELLOW_SHARD, 2)
 
-            if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+                    }
 
-            msgbox(format("How many Ammo Shells to scrap?"))
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_BAND){ //PILLED CLOTH
 
-                dynmultichoice(0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE,
-                "1",
-                "2",
-                "3",
-                "4",
-                "5",         
-                )
-                if (var(VAR_RESULT) == 0) {
+                    giveitem (ITEM_SUPER_POTION, 6)}
+
+                    
+
+                goto (endofdesynth)
+                } 
+
+                if (var(VAR_RESULT) == 2) {
+
+				if (checkitem (VAR_ITEM_ID, 3)  == FALSE)
+				{msgbox(format("Don't have that many of this item..."))
+                goto (endofdesynth)}
+
                 closemessage
-                playse (SE_UNLOCK)
+                removeitem (VAR_ITEM_ID, 3) 
+                playse (SE_M_SCRATCH)
                 call (ScrapShake)
                 waitse
-                playse (SE_UNLOCK)
+                playse (SE_M_SCRATCH)
                 call (ScrapShake)
                 waitse
 
-                random (1)
-                copyvar (VAR_TEMP_1, VAR_RESULT)
-                switch (var(VAR_RESULT))
-                {
-                case 0: 
-                giveitem (ITEM_GREEN_SHARD, 2)
-                case 1: 
-                giveitem (ITEM_GREEN_SHARD, 3)
-                }
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_YELLOW_SHARD, 6)
+                    case 1: 
+                    giveitem (ITEM_YELLOW_SHARD, 9)
+                    case 2: 
+                    giveitem (ITEM_YELLOW_SHARD, 12)
+                    }
+                    }
 
-                giveitem (ITEM_RED_SHARD, 1)  
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_BLUE_SHARD, 6)
+                    case 1: 
+                    giveitem (ITEM_BLUE_SHARD, 9)
+                    case 2: 
+                    giveitem (ITEM_BLUE_SHARD, 12)
+                    }
+                    }
 
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+                    random (1)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_GREEN_SHARD, 6)
+                    giveitem (ITEM_RED_SHARD, 3)
+                    case 1: 
+                    giveitem (ITEM_GREEN_SHARD, 9)
+                    giveitem (ITEM_RED_SHARD, 6)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){ //BROKEN TV
+
+                    giveitem (ITEM_RED_SHARD, 9)
+                    giveitem (ITEM_GREEN_SHARD, 3)
+                    giveitem (ITEM_YELLOW_SHARD, 3)
+
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_BAND){ //PILLED CLOTH
+
+                    giveitem (ITEM_SUPER_POTION, 9)}
+
+                goto (endofdesynth)
                 }     
+
+                if (var(VAR_RESULT) == 3) {
+
+				if (checkitem (VAR_ITEM_ID, 4)  == FALSE)
+				{msgbox(format("Don't have that many of this item..."))
+                goto (endofdesynth)}
+
+                closemessage
+                removeitem (VAR_ITEM_ID, 4) 
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_YELLOW_SHARD, 8)
+                    case 1: 
+                    giveitem (ITEM_YELLOW_SHARD, 12)
+                    case 2: 
+                    giveitem (ITEM_YELLOW_SHARD, 16)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_BLUE_SHARD, 8)
+                    case 1: 
+                    giveitem (ITEM_BLUE_SHARD, 12)
+                    case 2: 
+                    giveitem (ITEM_BLUE_SHARD, 16)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+                    random (1)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_GREEN_SHARD, 8)
+                    giveitem (ITEM_RED_SHARD, 4)
+                    case 1: 
+                    giveitem (ITEM_GREEN_SHARD, 12)
+                    giveitem (ITEM_RED_SHARD, 6)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){ //BROKEN TV
+
+                    giveitem (ITEM_RED_SHARD, 12)
+                    giveitem (ITEM_GREEN_SHARD, 4)
+                    giveitem (ITEM_YELLOW_SHARD, 4)
+
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_BAND){ //PILLED CLOTH
+
+                    giveitem (ITEM_SUPER_POTION, 12)}
+
+                goto (endofdesynth)
+                }  
+
+                if (var(VAR_RESULT) == 4) {
+
+				if (checkitem (VAR_ITEM_ID, 5)  == FALSE)
+				{msgbox(format("Don't have that many of this item..."))
+                goto (endofdesynth)}
+
+                closemessage
+                removeitem (VAR_ITEM_ID, 5) 
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+                playse (SE_M_SCRATCH)
+                call (ScrapShake)
+                waitse
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_STATUE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_YELLOW_SHARD, 10)
+                    case 1: 
+                    giveitem (ITEM_YELLOW_SHARD, 15)
+                    case 2: 
+                    giveitem (ITEM_YELLOW_SHARD, 20)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_VASE){
+                    random (2)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_BLUE_SHARD, 10)
+                    case 1: 
+                    giveitem (ITEM_BLUE_SHARD, 15)
+                    case 2: 
+                    giveitem (ITEM_BLUE_SHARD, 20)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_COPPER){
+                    random (1)
+                    copyvar (VAR_TEMP_1, VAR_RESULT)
+                    switch (var(VAR_RESULT))
+                    {
+                    case 0: 
+                    giveitem (ITEM_GREEN_SHARD, 10)
+                    giveitem (ITEM_RED_SHARD, 5)
+                    case 1: 
+                    giveitem (ITEM_GREEN_SHARD, 15)
+                    giveitem (ITEM_RED_SHARD, 10)
+                    }
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_TEACHY_TV){ //BROKEN TV
+
+                    giveitem (ITEM_RED_SHARD, 15)
+                    giveitem (ITEM_GREEN_SHARD, 5)
+                    giveitem (ITEM_YELLOW_SHARD, 5)
+
+                    }
+
+                    if(var(VAR_ITEM_ID) == ITEM_RELIC_BAND){ //PILLED CLOTH
+
+                    giveitem (ITEM_SUPER_POTION, 15)}
+
+                goto (endofdesynth)
+                }        
+
             waitmessage
-            waitbuttonpress
-            removeitem (VAR_ITEM_ID)    
-            goto (endofdesynth)   
+            waitbuttonpress      
+            }   
+            }       
             }
         
         goto (endofdesynth)
     
-    NoScrapMaterial:
-        msgbox(format("There is nothing to scrap in the bag."))
+    CancelScrap:
+        msgbox(format("Let's not scrap anything..."))
     endofdesynth:
     closemessage
     release

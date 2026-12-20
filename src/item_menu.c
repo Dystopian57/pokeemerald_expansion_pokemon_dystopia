@@ -1175,7 +1175,7 @@ static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 {
     if (gSpecialVar_ItemId == ITEM_RELIC_STATUE)
     {
-        RemoveBagItem(gSpecialVar_ItemId, 1);
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
         PlaySE (SE_VEND);
         ShakeBagSprite();
         Task_FadeAndCloseBagMenu(taskId);
@@ -1184,7 +1184,6 @@ static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 
     if (gSpecialVar_ItemId == ITEM_RELIC_VASE)
     {
-        RemoveBagItem(gSpecialVar_ItemId, 1);
         PlaySE (SE_VEND);
         ShakeBagSprite();
         Task_FadeAndCloseBagMenu(taskId);
@@ -1193,7 +1192,6 @@ static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 
     if (gSpecialVar_ItemId == ITEM_RELIC_BAND)
     {
-        RemoveBagItem(gSpecialVar_ItemId, 1);
         PlaySE (SE_VEND);
         ShakeBagSprite();
         Task_FadeAndCloseBagMenu(taskId);
@@ -1202,7 +1200,6 @@ static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 
     if (gSpecialVar_ItemId == ITEM_TEACHY_TV)
     {
-        RemoveBagItem(gSpecialVar_ItemId, 1);
         PlaySE (SE_VEND);
         ShakeBagSprite();
         Task_FadeAndCloseBagMenu(taskId);
@@ -1211,12 +1208,565 @@ static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 
     if (gSpecialVar_ItemId == ITEM_RELIC_COPPER)
     {
-        RemoveBagItem(gSpecialVar_ItemId, 1);
         PlaySE (SE_VEND);
         ShakeBagSprite();
         Task_FadeAndCloseBagMenu(taskId);
         return;
     }
+
+    if (gSpecialVar_ItemId == ITEM_POKE_BALL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_GREAT_BALL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_PARK_BALL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_REVIVAL_HERB)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_MAGNET)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_FULL_INCENSE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_CHOICE_BAND)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_CHOICE_SPECS)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_CHOICE_SCARF)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LURE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_POKE_TOY)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_CLEAR_AMULET)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SHARP_BEAK)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_METAL_COAT)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_BRIGHT_POWDER)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_QUICK_CLAW)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SOOTHE_BELL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SHELL_BELL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_MUSCLE_BAND)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_FOCUS_BAND)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_IRON_BALL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_GRIP_CLAW)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_BIG_ROOT)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_RAZOR_FANG)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_ROCKY_HELMET)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SAFETY_GOGGLES)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_UTILITY_UMBRELLA)
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_PUNCHING_GLOVE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_MACHO_BRACE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_MYSTIC_WATER)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SMOKE_BALL)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LEFTOVERS)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_STICKY_BARB)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LOADED_DICE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LINKING_CORD)
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_AIR_BALLOON)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_STRAWBERRY_SWEET) //Jewel Card
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_BERRY_SWEET) //Gold Card
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_CLOVER_SWEET) //Diamond Card
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+//////////
+
+    if (gSpecialVar_ItemId == ITEM_ESCAPE_ROPE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_BOTTLE_CAP)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_GOLD_BOTTLE_CAP)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_STARDUST)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_ODD_KEYSTONE)
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_RELIC_CROWN)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_THROAT_SPRAY) 
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_NEVER_MELT_ICE) 
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_SOFT_SAND)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+/////////////////////
+
+    if (gSpecialVar_ItemId == ITEM_FLAME_ORB)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LUMINOUS_MOSS)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LIFE_ORB)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_WIDE_LENS)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_WISE_GLASSES)
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_LIGHT_CLAY)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_ZOOM_LENS)
+    {
+       // RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_METRONOME) 
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_DESTINY_KNOT)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_OVAL_CHARM)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_EJECT_BUTTON)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_COVERT_CLOAK)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    if (gSpecialVar_ItemId == ITEM_POKE_FLUTE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
 
     
     DisplayDadsAdviceCannotUseItemMessage(taskId, FALSE);

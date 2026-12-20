@@ -5,15 +5,13 @@ const struct HelpWindow gHelpWindowInfo[] =
 {
     [HELP_SCRAP_RECIPES] =
     {
-        .header = COMPOUND_STRING("Need a material in particular? Here's some scrap tips."),
-        .desc = COMPOUND_STRING("For copper, scrap any electronic device: old\n"
-                                "TVs, radios, clocks, Pokéballs, etc.\n\n"
-                                
-                                "For iron, scrap things that look sturdy: barrels,\n"
-                                "weapons, tools, cheap medals and tags, bottle caps, etc.\n\n"
-
-                                "For plastic, scrap trash or things that look cheaply\n"
-                                "made: trash bags, lighters, \n\n"
+        .header = COMPOUND_STRING("Scrapping Tips"),
+        .desc = COMPOUND_STRING("For {COLOR RED}copper{COLOR DARK_GRAY}, scrap any electronic device: old TVs,\n"
+                                "radios, clocks, Pokéballs, etc.\n"
+                                "For {COLOR BLUE}iron{COLOR DARK_GRAY}, scrap things that look sturdy: barrels,\n"
+                                "weapons, tools, cheap medals and tags, bottle caps, etc.\n"
+                                "For {COLOR GREEN}plastic{COLOR DARK_GRAY}, scrap trash or things that look cheaply\n"
+                                "made: trash bags, lighters, cheap electronics, etc."
                             ),
         .headerFont = FONT_NORMAL,
         .descFont = FONT_NARROWER

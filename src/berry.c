@@ -2356,6 +2356,13 @@ bool8 PlayerHasScrapMaterial(void)
         return TRUE;
     if (CheckBagHasItem(ITEM_RELIC_VASE, 1))
         return TRUE;
+    if (CheckBagHasItem(ITEM_RELIC_BAND, 1))
+        return TRUE;
+    if (CheckBagHasItem(ITEM_RELIC_COPPER, 1))
+        return TRUE;
+    if (CheckBagHasItem(ITEM_TEACHY_TV, 1))
+        return TRUE;
+
     return FALSE;
 }
 

@@ -2509,7 +2509,7 @@ OldaleATM_Text_0:
 
 OldaleATM_Text_1:
 # 648 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
-	.string "Gem Card - 1000¥$"
+	.string "Jewel Card - 1000¥$"
 
 OldaleATM_Text_2:
 # 648 "data/maps/OldaleTown_PokemonCenter_1F/scripts.pory"
