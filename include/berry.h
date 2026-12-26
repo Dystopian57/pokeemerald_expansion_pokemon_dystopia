@@ -19,6 +19,7 @@ void GetBerryNameByBerryType(u8 berry, u8 *string);
 void Bag_ChooseBerry(void);
 void Bag_ChooseMulch(void);
 void Bag_ChooseScrapMaterial(void);
+void Bag_ChooseForkliftKey(void);
 void ObjectEventInteractionGetBerryTreeData(void);
 void ObjectEventInteractionPlantBerryTree(void);
 void ObjectEventInteractionPickBerryTree(void);

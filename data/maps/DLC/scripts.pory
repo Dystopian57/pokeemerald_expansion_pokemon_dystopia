@@ -890,6 +890,25 @@ script BookshelfDLC {
     releaseall
 }
 
+script BluksofWrathPassage {
+    lock
+    msgbox(format("A novel on the shelf seems interesting. {PLAYER} opens it on a random page..."))
+    helpwindow (HELP_GRAPES_OF_WRATH_ONE)
+    msgbox(format("Keep reading?"))
+
+    dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+	if (var(VAR_RESULT) == 0) {
+    helpwindow (HELP_GRAPES_OF_WRATH_TWO)
+    msgbox(format("{PLAYER} puts the book back in the shelf. Should get going."))
+    }
+	if (var(VAR_RESULT) == 1) {
+    release
+    }
+
+    releaseall
+}
+
 script HangerDLC {
     lock
     msgbox(format("It's just a bunch of hanged clothes."))

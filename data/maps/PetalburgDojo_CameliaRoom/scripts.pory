@@ -16,3 +16,23 @@ script CameliaRoomCamelia {
 	waitmovement (2)
     releaseall
     }
+
+
+script CenterlandPassage {
+    lock
+    msgbox(format("A novel on the shelf seems interesting. {PLAYER} opens it on a random page..."))
+    helpwindow (HELP_MIDDLEMARCH_ONE)
+    msgbox(format("Keep reading?"))
+
+    dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, "Yes", "No")
+
+	if (var(VAR_RESULT) == 0) {
+    helpwindow (HELP_MIDDLEMARCH_TWO)
+    msgbox(format("{PLAYER} puts the book back in the shelf. Should get going."))
+    }
+	if (var(VAR_RESULT) == 1) {
+    release
+    }
+
+    releaseall
+}

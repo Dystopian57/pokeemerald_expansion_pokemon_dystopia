@@ -3026,12 +3026,12 @@ const struct Item gItemsInfo[] =
 
     [ITEM_HEART_SCALE] = //porn mag / spicy magazine
     {
-        .name = ITEM_NAME("Heart Scale"),
+        .name = ITEM_NAME("Spicy Magazine"),
         .price = 100,
         .description = COMPOUND_STRING(
-            "A lovely scale.\n"
-            "It is coveted by\n"
-            "collectors."),
+            "A questionable zine.\n"
+            "no longer in print.\n"
+            "Coveted by collectors."),
         .pocket = POCKET_ITEMS,
         .sortType = ITEM_TYPE_SELLABLE,
         .type = ITEM_USE_BAG_MENU,
@@ -7586,24 +7586,6 @@ const struct Item gItemsInfo[] =
         .iconPalette = gItemIconPalette_DarkiniumZ,
     },
 
-    [ITEM_STEELIUM_Z] =
-    {
-        .name = ITEM_NAME("Steelium Z"),
-        .price = 0,
-        .holdEffect = HOLD_EFFECT_Z_CRYSTAL,
-        .description = COMPOUND_STRING(
-            "Upgrade Steel-\n"
-            "type moves into\n"
-            "Z-Moves."),
-        .pocket = POCKET_ITEMS,
-        .sortType = ITEM_TYPE_Z_CRYSTAL,
-        .type = ITEM_USE_BAG_MENU,
-        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
-        .secondaryId = TYPE_STEEL,
-        .iconPic = gItemIcon_SteeliumZ,
-        .iconPalette = gItemIconPalette_SteeliumZ,
-    },
-
     [ITEM_FAIRIUM_Z] =
     {
         .name = ITEM_NAME("Fairium Z"),
@@ -8580,8 +8562,8 @@ const struct Item gItemsInfo[] =
 
     [ITEM_CHARCOAL] =
     {
-        .name = ITEM_NAME("Fuel"),
-        .pluralName = ITEM_PLURAL_NAME("Fuels"),
+        .name = ITEM_NAME("Machine Fuel"),
+        .pluralName = ITEM_PLURAL_NAME("Machine Fuels"),
     #if I_PRICE >= GEN_9
         .price = 3000,
     #elif I_PRICE >= GEN_7
@@ -13557,19 +13539,19 @@ const struct Item gItemsInfo[] =
 
     [ITEM_ACRO_BIKE] =
     {
-        .name = ITEM_NAME("Mountain Motorbike"),
+        .name = ITEM_NAME("Mini Forklift Key"),
         .price = 0,
         .description = COMPOUND_STRING(
-            "A motorbike\n"
-            "capable of jumps\n"
-            "and wheelies."),
+            "It can contain and\n"
+            "activate a forklift.\n"
+            "Work on!"),
         .importance = 1,
         .pocket = POCKET_KEY_ITEMS,
         .type = ITEM_USE_FIELD,
         .fieldUseFunc = ItemUseOutOfBattle_Bike,
         .secondaryId = ACRO_BIKE,
-        .iconPic = gItemIcon_AcroBike,
-        .iconPalette = gItemIconPalette_AcroBike,
+        .iconPic = gItemIcon_SecretKey,
+        .iconPalette = gItemIconPalette_SecretKey,
     },
 
     [ITEM_OLD_ROD] =
@@ -14255,6 +14237,22 @@ const struct Item gItemsInfo[] =
         .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
         .iconPic = gItemIcon_CardKey,
         .iconPalette = gItemIconPalette_CardKey,
+    },
+
+    [ITEM_STEELIUM_Z] =
+    {
+        .name = ITEM_NAME("Forklift Repair Kit"),
+        .price = 0,
+        .description = COMPOUND_STRING(
+            "Used to bring new\n"
+            "life to a worker's\n"
+            "best friend."),
+        .importance = 1,
+        .pocket = POCKET_KEY_ITEMS,
+        .type = ITEM_USE_BAG_MENU,
+        .fieldUseFunc = ItemUseOutOfBattle_CannotUse,
+        .iconPic = gItemIcon_SteeliumZ,
+        .iconPalette = gItemIconPalette_SteeliumZ,
     },
 
     [ITEM_LIFT_KEY] =

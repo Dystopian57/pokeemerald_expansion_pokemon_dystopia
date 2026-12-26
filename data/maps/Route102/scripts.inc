@@ -239,27 +239,31 @@ Route102MapscriptBundle_4:
 # 128 "data/maps/Route102/scripts.pory"
 	switch VAR_RESULT
 # 129 "data/maps/Route102/scripts.pory"
-	case 0, Route102MapscriptBundle_8
+	case 0, Route102MapscriptBundle_9
 # 130 "data/maps/Route102/scripts.pory"
-	case 1, Route102MapscriptBundle_9
+	case 1, Route102MapscriptBundle_10
 # 131 "data/maps/Route102/scripts.pory"
-	case 2, Route102MapscriptBundle_10
+	case 2, Route102MapscriptBundle_11
 # 132 "data/maps/Route102/scripts.pory"
-	case 3, Route102MapscriptBundle_11
+	case 3, Route102MapscriptBundle_12
 # 133 "data/maps/Route102/scripts.pory"
-	case 4, Route102MapscriptBundle_12
+	case 4, Route102MapscriptBundle_13
 # 134 "data/maps/Route102/scripts.pory"
-	case 5, Route102MapscriptBundle_13
+	case 5, Route102MapscriptBundle_14
 # 135 "data/maps/Route102/scripts.pory"
-	case 6, Route102MapscriptBundle_14
+	case 6, Route102MapscriptBundle_15
 # 136 "data/maps/Route102/scripts.pory"
-	case 7, Route102MapscriptBundle_15
+	case 7, Route102MapscriptBundle_16
 # 137 "data/maps/Route102/scripts.pory"
-	case 8, Route102MapscriptBundle_16
+	case 8, Route102MapscriptBundle_17
 # 138 "data/maps/Route102/scripts.pory"
-	case 9, Route102MapscriptBundle_17
+	case 9, Route102MapscriptBundle_18
 # 139 "data/maps/Route102/scripts.pory"
-	case 10, Route102MapscriptBundle_18
+	case 10, Route102MapscriptBundle_19
+Route102MapscriptBundle_7:
+# 142 "data/maps/Route102/scripts.pory"
+	compare VAR_102_SCIENTIST, 4
+	goto_if_lt Route102MapscriptBundle_21
 	return
 
 Route102MapscriptBundle_2:
@@ -272,1214 +276,1238 @@ Route102MapscriptBundle_5:
 	goto Route102TVWeather
 	goto Route102MapscriptBundle_4
 
-Route102MapscriptBundle_8:
+Route102MapscriptBundle_9:
 # 129 "data/maps/Route102/scripts.pory"
 	goto Route102EndSandtorm
-	return
-
-Route102MapscriptBundle_9:
-# 130 "data/maps/Route102/scripts.pory"
-	goto Route102EndSandtorm
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_10:
-# 131 "data/maps/Route102/scripts.pory"
+# 130 "data/maps/Route102/scripts.pory"
 	goto Route102EndSandtorm
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_11:
-# 132 "data/maps/Route102/scripts.pory"
+# 131 "data/maps/Route102/scripts.pory"
 	goto Route102EndSandtorm
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_12:
-# 133 "data/maps/Route102/scripts.pory"
-	goto Route102Shade
-	return
+# 132 "data/maps/Route102/scripts.pory"
+	goto Route102EndSandtorm
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_13:
-# 134 "data/maps/Route102/scripts.pory"
+# 133 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_14:
-# 135 "data/maps/Route102/scripts.pory"
+# 134 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_15:
-# 136 "data/maps/Route102/scripts.pory"
+# 135 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_16:
-# 137 "data/maps/Route102/scripts.pory"
+# 136 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_17:
-# 138 "data/maps/Route102/scripts.pory"
+# 137 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
-	return
+	goto Route102MapscriptBundle_7
 
 Route102MapscriptBundle_18:
+# 138 "data/maps/Route102/scripts.pory"
+	goto Route102Shade
+	goto Route102MapscriptBundle_7
+
+Route102MapscriptBundle_19:
 # 139 "data/maps/Route102/scripts.pory"
 	goto Route102Shade
+	goto Route102MapscriptBundle_7
+
+Route102MapscriptBundle_20:
+# 143 "data/maps/Route102/scripts.pory"
+	clearflag researcher102
+	return
+
+Route102MapscriptBundle_21:
+# 142 "data/maps/Route102/scripts.pory"
+	goto_if_set Researcherlamentsplayerdefeat, Route102MapscriptBundle_20
 	return
 
 
 Route102TVWeather::
-# 148 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_ROUTE102_WEATHER, 0, Route102Shade
-# 149 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_ROUTE102_WEATHER, 1, Route102Sandstorm1
-# 150 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_ROUTE102_WEATHER, 2, Route102Sandstorm2
 # 151 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_ROUTE102_WEATHER, 3, Route102EndSandtorm
+	goto_if_eq VAR_ROUTE102_WEATHER, 0, Route102Shade
+# 152 "data/maps/Route102/scripts.pory"
+	goto_if_eq VAR_ROUTE102_WEATHER, 1, Route102Sandstorm1
 # 153 "data/maps/Route102/scripts.pory"
+	goto_if_eq VAR_ROUTE102_WEATHER, 2, Route102Sandstorm2
+# 154 "data/maps/Route102/scripts.pory"
+	goto_if_eq VAR_ROUTE102_WEATHER, 3, Route102EndSandtorm
+# 156 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102Shade::
-# 157 "data/maps/Route102/scripts.pory"
+# 160 "data/maps/Route102/scripts.pory"
 	setweather WEATHER_SHADE
 	return
 
 
 Route102Sandstorm1::
-# 161 "data/maps/Route102/scripts.pory"
+# 164 "data/maps/Route102/scripts.pory"
 	setweather WEATHER_SANDSTORM
-# 162 "data/maps/Route102/scripts.pory"
+# 165 "data/maps/Route102/scripts.pory"
 	setvar VAR_ROUTE102_WEATHER, 2
-# 163 "data/maps/Route102/scripts.pory"
+# 166 "data/maps/Route102/scripts.pory"
 	playbgm MUS_RUINSMUSIC, TRUE
 	return
 
 
 Route102Sandstorm2::
-# 167 "data/maps/Route102/scripts.pory"
+# 170 "data/maps/Route102/scripts.pory"
 	setweather WEATHER_SANDSTORM
-# 168 "data/maps/Route102/scripts.pory"
+# 171 "data/maps/Route102/scripts.pory"
 	setvar VAR_ROUTE102_WEATHER, 3
-# 169 "data/maps/Route102/scripts.pory"
+# 172 "data/maps/Route102/scripts.pory"
 	playbgm MUS_RUINSMUSIC, TRUE
 	return
 
 
 Route102EndSandtorm::
-# 174 "data/maps/Route102/scripts.pory"
+# 177 "data/maps/Route102/scripts.pory"
 	setvar VAR_ROUTE102_WEATHER, 0
 	return
 
 
 PopWeatherMon102::
-# 188 "data/maps/Route102/scripts.pory"
+# 191 "data/maps/Route102/scripts.pory"
 	compare VAR_ROUTE102_WEATHER, 3
 	goto_if_eq PopWeatherMon102_1
 	return
 
 PopWeatherMon102_1:
-# 189 "data/maps/Route102/scripts.pory"
+# 192 "data/maps/Route102/scripts.pory"
 	clearflag route102weathermon
 	return
 
 
 Route102ConstructionWorkerMTrapinch::
-# 195 "data/maps/Route102/scripts.pory"
-	lock
-# 196 "data/maps/Route102/scripts.pory"
-	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_0
-# 197 "data/maps/Route102/scripts.pory"
-	waitmovement 9
 # 198 "data/maps/Route102/scripts.pory"
-	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
+	lock
 # 199 "data/maps/Route102/scripts.pory"
-	msgbox Route102ConstructionWorkerMTrapinch_Text_0
+	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_0
 # 200 "data/maps/Route102/scripts.pory"
-	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_1
-# 201 "data/maps/Route102/scripts.pory"
 	waitmovement 9
+# 201 "data/maps/Route102/scripts.pory"
+	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
 # 202 "data/maps/Route102/scripts.pory"
+	msgbox Route102ConstructionWorkerMTrapinch_Text_0
+# 203 "data/maps/Route102/scripts.pory"
+	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_1
+# 204 "data/maps/Route102/scripts.pory"
+	waitmovement 9
+# 205 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102ConstructionWorkerFDiglett::
-# 206 "data/maps/Route102/scripts.pory"
-	lock
-# 207 "data/maps/Route102/scripts.pory"
-	applymovement 11, Route102ConstructionWorkerMTrapinch_Movement_0
-# 208 "data/maps/Route102/scripts.pory"
-	waitmovement 11
 # 209 "data/maps/Route102/scripts.pory"
-	playmoncry SPECIES_DIGLETT, CRY_MODE_NORMAL
+	lock
 # 210 "data/maps/Route102/scripts.pory"
-	msgbox Route102ConstructionWorkerFDiglett_Text_0
+	applymovement 11, Route102ConstructionWorkerMTrapinch_Movement_0
 # 211 "data/maps/Route102/scripts.pory"
-	applymovement 11, Route102ConstructionWorkerMTrapinch_Movement_1
-# 212 "data/maps/Route102/scripts.pory"
 	waitmovement 11
+# 212 "data/maps/Route102/scripts.pory"
+	playmoncry SPECIES_DIGLETT, CRY_MODE_NORMAL
 # 213 "data/maps/Route102/scripts.pory"
+	msgbox Route102ConstructionWorkerFDiglett_Text_0
+# 214 "data/maps/Route102/scripts.pory"
+	applymovement 11, Route102ConstructionWorkerMTrapinch_Movement_1
+# 215 "data/maps/Route102/scripts.pory"
+	waitmovement 11
+# 216 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102_ConstructionWorkerMBattle::
-# 217 "data/maps/Route102/scripts.pory"
-	trainerbattle_single TRAINER_RICKY_1, ConstructionWorkerM102_Intro, ConstructionWorkerM102_Outro, Route102_ConstructionWorkerMRegister
-# 218 "data/maps/Route102/scripts.pory"
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-# 219 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, Route102_ConstructionWorkerMRematch
 # 220 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	trainerbattle_single TRAINER_RICKY_1, ConstructionWorkerM102_Intro, ConstructionWorkerM102_Outro, Route102_ConstructionWorkerMRegister
 # 221 "data/maps/Route102/scripts.pory"
-	applymovement 1, Route102ConstructionWorkerMTrapinch_Movement_0
+	specialvar VAR_RESULT, ShouldTryRematchBattle
 # 222 "data/maps/Route102/scripts.pory"
-	msgbox Route102_ConstructionWorkerMBattle_Text_0
+	goto_if_eq VAR_RESULT, TRUE, Route102_ConstructionWorkerMRematch
 # 223 "data/maps/Route102/scripts.pory"
-	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_0
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 224 "data/maps/Route102/scripts.pory"
-	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
+	applymovement 1, Route102ConstructionWorkerMTrapinch_Movement_0
 # 225 "data/maps/Route102/scripts.pory"
-	msgbox Route102ConstructionWorkerMTrapinch_Text_0
+	msgbox Route102_ConstructionWorkerMBattle_Text_0
 # 226 "data/maps/Route102/scripts.pory"
-	applymovement 1, Route102ConstructionWorkerMTrapinch_Movement_1
+	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_0
 # 227 "data/maps/Route102/scripts.pory"
-	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_1
+	playmoncry SPECIES_TRAPINCH, CRY_MODE_NORMAL
 # 228 "data/maps/Route102/scripts.pory"
-	waitmovement 9
+	msgbox Route102ConstructionWorkerMTrapinch_Text_0
 # 229 "data/maps/Route102/scripts.pory"
+	applymovement 1, Route102ConstructionWorkerMTrapinch_Movement_1
+# 230 "data/maps/Route102/scripts.pory"
+	applymovement 9, Route102ConstructionWorkerMTrapinch_Movement_1
+# 231 "data/maps/Route102/scripts.pory"
+	waitmovement 9
+# 232 "data/maps/Route102/scripts.pory"
 	release
 	end
 
 
 Route102_ConstructionWorkerMRegister::
-# 234 "data/maps/Route102/scripts.pory"
+# 237 "data/maps/Route102/scripts.pory"
 	special PlayerFaceTrainerAfterBattle
-# 235 "data/maps/Route102/scripts.pory"
+# 238 "data/maps/Route102/scripts.pory"
 	waitmovement 1
-# 236 "data/maps/Route102/scripts.pory"
+# 239 "data/maps/Route102/scripts.pory"
 	msgbox Route102_ConstructionWorkerMRegister_Text_0
-# 240 "data/maps/Route102/scripts.pory"
+# 243 "data/maps/Route102/scripts.pory"
 	register_matchcall TRAINER_RICKY_1
-# 241 "data/maps/Route102/scripts.pory"
+# 244 "data/maps/Route102/scripts.pory"
 	release
 	end
 
 
 Route102_ConstructionWorkerMRematch::
-# 246 "data/maps/Route102/scripts.pory"
+# 249 "data/maps/Route102/scripts.pory"
 	trainerbattle_rematch TRAINER_RICKY_1, ConstructionWorkerM102_Intro2, ConstructionWorkerM102_Outro2
-# 247 "data/maps/Route102/scripts.pory"
+# 250 "data/maps/Route102/scripts.pory"
 	msgbox Route102_ConstructionWorkerMRematch_Text_0
 	end
 
 
 Route102_ConstructionWorkerFBattle::
-# 268 "data/maps/Route102/scripts.pory"
-	trainerbattle_single TRAINER_LOLA_1, ConstructionWorkerF102_Intro, ConstructionWorkerF102_Outro, Route102_ConstructionWorkerFRegister
-# 269 "data/maps/Route102/scripts.pory"
-	specialvar VAR_RESULT, ShouldTryRematchBattle
-# 270 "data/maps/Route102/scripts.pory"
-	goto_if_eq VAR_RESULT, TRUE, Route102_ConstructionWorkerFRematch
 # 271 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+	trainerbattle_single TRAINER_LOLA_1, ConstructionWorkerF102_Intro, ConstructionWorkerF102_Outro, Route102_ConstructionWorkerFRegister
 # 272 "data/maps/Route102/scripts.pory"
-	applymovement 3, Route102ConstructionWorkerMTrapinch_Movement_0
+	specialvar VAR_RESULT, ShouldTryRematchBattle
 # 273 "data/maps/Route102/scripts.pory"
-	msgbox Route102_ConstructionWorkerFBattle_Text_0
+	goto_if_eq VAR_RESULT, TRUE, Route102_ConstructionWorkerFRematch
+# 274 "data/maps/Route102/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 275 "data/maps/Route102/scripts.pory"
-	applymovement 3, Route102ConstructionWorkerMTrapinch_Movement_1
+	applymovement 3, Route102ConstructionWorkerMTrapinch_Movement_0
 # 276 "data/maps/Route102/scripts.pory"
+	msgbox Route102_ConstructionWorkerFBattle_Text_0
+# 278 "data/maps/Route102/scripts.pory"
+	applymovement 3, Route102ConstructionWorkerMTrapinch_Movement_1
+# 279 "data/maps/Route102/scripts.pory"
 	waitmovement 9
-# 277 "data/maps/Route102/scripts.pory"
+# 280 "data/maps/Route102/scripts.pory"
 	release
 	end
 
 
 Route102_ConstructionWorkerFRegister::
-# 282 "data/maps/Route102/scripts.pory"
+# 285 "data/maps/Route102/scripts.pory"
 	special PlayerFaceTrainerAfterBattle
-# 283 "data/maps/Route102/scripts.pory"
-	waitmovement 1
-# 284 "data/maps/Route102/scripts.pory"
-	msgbox Route102_ConstructionWorkerFRegister_Text_0
 # 286 "data/maps/Route102/scripts.pory"
-	register_matchcall TRAINER_LOLA_1
+	waitmovement 1
 # 287 "data/maps/Route102/scripts.pory"
+	msgbox Route102_ConstructionWorkerFRegister_Text_0
+# 289 "data/maps/Route102/scripts.pory"
+	register_matchcall TRAINER_LOLA_1
+# 290 "data/maps/Route102/scripts.pory"
 	release
 	end
 
 
 Route102_ConstructionWorkerFRematch::
-# 292 "data/maps/Route102/scripts.pory"
+# 295 "data/maps/Route102/scripts.pory"
 	trainerbattle_rematch TRAINER_LOLA_1, ConstructionWorkerF102_Intro2, ConstructionWorkerF102_Outro2
-# 293 "data/maps/Route102/scripts.pory"
+# 296 "data/maps/Route102/scripts.pory"
 	msgbox Route102_ConstructionWorkerMRematch_Text_0
 	end
 
 
 Road102BridgeItem::
-# 313 "data/maps/Route102/scripts.pory"
+# 316 "data/maps/Route102/scripts.pory"
 	lock
-# 314 "data/maps/Route102/scripts.pory"
-	finditem ITEM_HARD_STONE
 # 317 "data/maps/Route102/scripts.pory"
+	finditem ITEM_HARD_STONE
+# 320 "data/maps/Route102/scripts.pory"
 	removeobject 4
-# 318 "data/maps/Route102/scripts.pory"
+# 321 "data/maps/Route102/scripts.pory"
 	releaseall
 	return
 
 
 Route102Weathermon::
-# 324 "data/maps/Route102/scripts.pory"
-	lock
-# 325 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 326 "data/maps/Route102/scripts.pory"
-	applymovement 8, Route102ConstructionWorkerMTrapinch_Movement_0
 # 327 "data/maps/Route102/scripts.pory"
-	msgbox Route102Weathermon_Text_0
+	lock
 # 328 "data/maps/Route102/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102Weathermon_Text_1, Route102Weathermon_Text_2
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 329 "data/maps/Route102/scripts.pory"
+	applymovement 8, Route102ConstructionWorkerMTrapinch_Movement_0
 # 330 "data/maps/Route102/scripts.pory"
+	msgbox Route102Weathermon_Text_0
+# 331 "data/maps/Route102/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102Weathermon_Text_1, Route102Weathermon_Text_2
+# 333 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102Weathermon_2
 Route102Weathermon_1:
-# 351 "data/maps/Route102/scripts.pory"
+# 354 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102Weathermon_5
 Route102Weathermon_4:
-# 355 "data/maps/Route102/scripts.pory"
+# 358 "data/maps/Route102/scripts.pory"
 endsandshrewinsandstormscript:
-# 356 "data/maps/Route102/scripts.pory"
+# 359 "data/maps/Route102/scripts.pory"
 	waitmessage
-# 357 "data/maps/Route102/scripts.pory"
+# 360 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102Weathermon_2:
-# 331 "data/maps/Route102/scripts.pory"
-	waitmessage
-# 332 "data/maps/Route102/scripts.pory"
-	setwildbattle SPECIES_SANDSHREW, 3
-# 333 "data/maps/Route102/scripts.pory"
-	dowildbattle
 # 334 "data/maps/Route102/scripts.pory"
-	specialvar VAR_RESULT, GetBattleOutcome
+	waitmessage
 # 335 "data/maps/Route102/scripts.pory"
+	setwildbattle SPECIES_SANDSHREW, 3
+# 336 "data/maps/Route102/scripts.pory"
+	dowildbattle
+# 337 "data/maps/Route102/scripts.pory"
+	specialvar VAR_RESULT, GetBattleOutcome
+# 338 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_CAUGHT
 	goto_if_eq Route102Weathermon_7
-# 338 "data/maps/Route102/scripts.pory"
+# 341 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_WON
 	goto_if_eq Route102Weathermon_8
-# 342 "data/maps/Route102/scripts.pory"
+# 345 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_RAN
 	goto_if_eq Route102Weathermon_9
-# 345 "data/maps/Route102/scripts.pory"
+# 348 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, B_OUTCOME_PLAYER_TELEPORTED
 	goto_if_eq Route102Weathermon_10
 	goto Route102Weathermon_1
 
 Route102Weathermon_5:
-# 352 "data/maps/Route102/scripts.pory"
+# 355 "data/maps/Route102/scripts.pory"
 	goto endsandshrewinsandstormscript
 	goto Route102Weathermon_4
 
 Route102Weathermon_7:
-# 336 "data/maps/Route102/scripts.pory"
+# 339 "data/maps/Route102/scripts.pory"
 	setflag route102weathermon
 	goto Route102Weathermon_1
 
 Route102Weathermon_8:
-# 339 "data/maps/Route102/scripts.pory"
+# 342 "data/maps/Route102/scripts.pory"
 	goto endsandshrewinsandstormscript
-# 340 "data/maps/Route102/scripts.pory"
+# 343 "data/maps/Route102/scripts.pory"
 	setflag route102weathermon
 	goto Route102Weathermon_1
 
 Route102Weathermon_9:
-# 343 "data/maps/Route102/scripts.pory"
+# 346 "data/maps/Route102/scripts.pory"
 	goto endsandshrewinsandstormscript
 	goto Route102Weathermon_1
 
 Route102Weathermon_10:
-# 346 "data/maps/Route102/scripts.pory"
+# 349 "data/maps/Route102/scripts.pory"
 	goto endsandshrewinsandstormscript
 	goto Route102Weathermon_1
 
 
 Route103ScientistFoundTracks::
-# 361 "data/maps/Route102/scripts.pory"
-	lock
-# 362 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 364 "data/maps/Route102/scripts.pory"
-	playse SE_PIN
+	lock
 # 365 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route103ScientistFoundTracks_Movement_0
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 367 "data/maps/Route102/scripts.pory"
-	msgbox Route103ScientistFoundTracks_Text_0
+	playse SE_PIN
 # 368 "data/maps/Route102/scripts.pory"
-	closemessage
+	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route103ScientistFoundTracks_Movement_0
 # 370 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route103ScientistFoundTracks_Movement_1
+	msgbox Route103ScientistFoundTracks_Text_0
 # 371 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route103ScientistFoundTracks_Movement_1
-# 372 "data/maps/Route102/scripts.pory"
-	waitmovement OBJ_EVENT_ID_NPC_FOLLOWER
+	closemessage
+# 373 "data/maps/Route102/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Route103ScientistFoundTracks_Movement_1
 # 374 "data/maps/Route102/scripts.pory"
+	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route103ScientistFoundTracks_Movement_1
+# 375 "data/maps/Route102/scripts.pory"
+	waitmovement OBJ_EVENT_ID_NPC_FOLLOWER
+# 377 "data/maps/Route102/scripts.pory"
 	msgbox Route103ScientistFoundTracks_Text_1
-# 378 "data/maps/Route102/scripts.pory"
+# 381 "data/maps/Route102/scripts.pory"
 	setvar VAR_102_SCIENTIST, 2
-# 379 "data/maps/Route102/scripts.pory"
+# 382 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102Scientist::
-# 383 "data/maps/Route102/scripts.pory"
-	lock
-# 384 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
 # 386 "data/maps/Route102/scripts.pory"
+	lock
+# 387 "data/maps/Route102/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 389 "data/maps/Route102/scripts.pory"
 	compare VAR_102_SCIENTIST, 1
 	goto_if_eq Route102Scientist_2
 Route102Scientist_1:
-# 393 "data/maps/Route102/scripts.pory"
+# 407 "data/maps/Route102/scripts.pory"
 	compare VAR_102_SCIENTIST, 0
 	goto_if_eq Route102Scientist_5
 Route102Scientist_4:
-# 446 "data/maps/Route102/scripts.pory"
+# 464 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102Scientist_2:
-# 387 "data/maps/Route102/scripts.pory"
-	applymovement 7, Route102ConstructionWorkerMTrapinch_Movement_0
-# 388 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_0
 # 390 "data/maps/Route102/scripts.pory"
+	applymovement 7, Route102ConstructionWorkerMTrapinch_Movement_0
+# 392 "data/maps/Route102/scripts.pory"
+	goto_if_set Researcherlamentsplayerdefeat, Route102Scientist_8
+Route102Scientist_7:
+# 402 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_1
+# 404 "data/maps/Route102/scripts.pory"
 	goto scientistasksforhelp102
 	goto Route102Scientist_1
 
 Route102Scientist_5:
-# 394 "data/maps/Route102/scripts.pory"
+# 408 "data/maps/Route102/scripts.pory"
 	setvar VAR_102_SCIENTIST, 1
-# 395 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_1
-# 396 "data/maps/Route102/scripts.pory"
+# 409 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_2
+# 410 "data/maps/Route102/scripts.pory"
 	playse SE_PIN
-# 397 "data/maps/Route102/scripts.pory"
+# 411 "data/maps/Route102/scripts.pory"
 	applymovement 7, Route103ScientistFoundTracks_Movement_0
-# 398 "data/maps/Route102/scripts.pory"
+# 412 "data/maps/Route102/scripts.pory"
 	checkplayergender
-# 399 "data/maps/Route102/scripts.pory"
+# 413 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, MALE
-	goto_if_eq Route102Scientist_8
-Route102Scientist_7:
-# 402 "data/maps/Route102/scripts.pory"
-	compare VAR_RESULT, FEMALE
 	goto_if_eq Route102Scientist_11
 Route102Scientist_10:
-# 405 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_3
-# 410 "data/maps/Route102/scripts.pory"
-	applymovement 7, Route102Scientist_Movement_0
-# 412 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_4
-# 415 "data/maps/Route102/scripts.pory"
-	applymovement 7, Route102ConstructionWorkerMTrapinch_Movement_0
-# 417 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_5
-# 424 "data/maps/Route102/scripts.pory"
-scientistasksforhelp102:
-# 425 "data/maps/Route102/scripts.pory"
-	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102Scientist_Text_6, Route102Scientist_Text_7
-# 426 "data/maps/Route102/scripts.pory"
-	compare VAR_RESULT, 0
+# 416 "data/maps/Route102/scripts.pory"
+	compare VAR_RESULT, FEMALE
 	goto_if_eq Route102Scientist_14
 Route102Scientist_13:
+# 419 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_4
+# 424 "data/maps/Route102/scripts.pory"
+	applymovement 7, Route102Scientist_Movement_0
+# 426 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_5
+# 429 "data/maps/Route102/scripts.pory"
+	applymovement 7, Route102ConstructionWorkerMTrapinch_Movement_0
+# 431 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_6
 # 438 "data/maps/Route102/scripts.pory"
+scientistasksforhelp102:
+# 439 "data/maps/Route102/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102Scientist_Text_7, Route102Scientist_Text_8
+# 440 "data/maps/Route102/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq Route102Scientist_17
+Route102Scientist_16:
+# 456 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
-	goto_if_eq Route102Scientist_16
+	goto_if_eq Route102Scientist_19
 	goto Route102Scientist_4
 
 Route102Scientist_8:
+# 394 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_0
+# 399 "data/maps/Route102/scripts.pory"
+	clearflag Researcherlamentsplayerdefeat
 # 400 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_2
+	goto scientistasksforhelp102
 	goto Route102Scientist_7
 
 Route102Scientist_11:
-# 403 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_2
+# 414 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_3
 	goto Route102Scientist_10
 
 Route102Scientist_14:
-# 426 "data/maps/Route102/scripts.pory"
-	msgbox Route102Scientist_Text_8
-# 432 "data/maps/Route102/scripts.pory"
-	setfollowernpc LOCALID_102_RESEARCHER, FNPC_ALL, Route102Scientistfollowchat, 0
-# 433 "data/maps/Route102/scripts.pory"
-	removeobject 7
-# 434 "data/maps/Route102/scripts.pory"
-	setflag researcher102
-# 435 "data/maps/Route102/scripts.pory"
-	clearflag SanctumWartz
+# 417 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_3
 	goto Route102Scientist_13
 
-Route102Scientist_16:
-# 439 "data/maps/Route102/scripts.pory"
+Route102Scientist_17:
+# 440 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientist_Text_9
-# 442 "data/maps/Route102/scripts.pory"
+# 446 "data/maps/Route102/scripts.pory"
+	setfollowernpc LOCALID_102_RESEARCHER, FNPC_ALL, Route102Scientistfollowchat, 0
+# 447 "data/maps/Route102/scripts.pory"
+	removeobject 7
+# 448 "data/maps/Route102/scripts.pory"
+	setflag researcher102
+# 449 "data/maps/Route102/scripts.pory"
+	setflag Researcherlamentsplayerdefeat
+# 450 "data/maps/Route102/scripts.pory"
+	clearflag SanctumWartz
+	goto Route102Scientist_16
+
+Route102Scientist_19:
+# 457 "data/maps/Route102/scripts.pory"
+	msgbox Route102Scientist_Text_10
+# 460 "data/maps/Route102/scripts.pory"
 	setflag SanctumWartz
 	goto Route102Scientist_4
 
 
 Route102Scientistfollowchat::
-# 451 "data/maps/Route102/scripts.pory"
+# 469 "data/maps/Route102/scripts.pory"
 	lock
-# 452 "data/maps/Route102/scripts.pory"
+# 470 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ConstructionWorkerMTrapinch_Movement_0
-# 454 "data/maps/Route102/scripts.pory"
+# 472 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_0
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 5, 0, DYN_MULTICHOICE_CB_NONE, Route102Scientistfollowchat_Text_1, Route102Scientistfollowchat_Text_2, Route102Scientistfollowchat_Text_3, Route102Scientistfollowchat_Text_4, Route102Scientistfollowchat_Text_5
-# 457 "data/maps/Route102/scripts.pory"
+# 475 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102Scientistfollowchat_2
 Route102Scientistfollowchat_1:
-# 463 "data/maps/Route102/scripts.pory"
+# 481 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102Scientistfollowchat_5
 Route102Scientistfollowchat_4:
-# 491 "data/maps/Route102/scripts.pory"
+# 509 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq Route102Scientistfollowchat_8
 Route102Scientistfollowchat_7:
-# 498 "data/maps/Route102/scripts.pory"
+# 516 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq Route102Scientistfollowchat_13
 Route102Scientistfollowchat_12:
-# 515 "data/maps/Route102/scripts.pory"
+# 533 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq Route102Scientistfollowchat_16
 Route102Scientistfollowchat_15:
-# 518 "data/maps/Route102/scripts.pory"
+# 536 "data/maps/Route102/scripts.pory"
 endofscientistfollow103:
-# 519 "data/maps/Route102/scripts.pory"
+# 537 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102Scientistfollowchat_2:
-# 458 "data/maps/Route102/scripts.pory"
+# 476 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_6
 	goto Route102Scientistfollowchat_1
 
 Route102Scientistfollowchat_5:
-# 464 "data/maps/Route102/scripts.pory"
+# 482 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_7
-# 468 "data/maps/Route102/scripts.pory"
+# 486 "data/maps/Route102/scripts.pory"
 	goto_if_set FLAG_SYS_POKEDEX_GET, Route102Scientistfollowchat_10
 	goto Route102Scientistfollowchat_4
 
 Route102Scientistfollowchat_8:
-# 492 "data/maps/Route102/scripts.pory"
+# 510 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_10
 	goto Route102Scientistfollowchat_7
 
 Route102Scientistfollowchat_10:
-# 469 "data/maps/Route102/scripts.pory"
+# 487 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_8
-# 471 "data/maps/Route102/scripts.pory"
+# 489 "data/maps/Route102/scripts.pory"
 	setflag researcherin102sawdevondex
-# 472 "data/maps/Route102/scripts.pory"
+# 490 "data/maps/Route102/scripts.pory"
 	closemessage
-# 474 "data/maps/Route102/scripts.pory"
+# 492 "data/maps/Route102/scripts.pory"
 	playse SE_DEX_SCROLL
-# 475 "data/maps/Route102/scripts.pory"
+# 493 "data/maps/Route102/scripts.pory"
 	waitse
-# 476 "data/maps/Route102/scripts.pory"
+# 494 "data/maps/Route102/scripts.pory"
 	playse SE_DEX_SCROLL
-# 477 "data/maps/Route102/scripts.pory"
+# 495 "data/maps/Route102/scripts.pory"
 	waitse
-# 478 "data/maps/Route102/scripts.pory"
+# 496 "data/maps/Route102/scripts.pory"
 	playse SE_DEX_SEARCH
-# 479 "data/maps/Route102/scripts.pory"
+# 497 "data/maps/Route102/scripts.pory"
 	waitse
-# 480 "data/maps/Route102/scripts.pory"
+# 498 "data/maps/Route102/scripts.pory"
 	playse SE_DEX_PAGE
-# 481 "data/maps/Route102/scripts.pory"
+# 499 "data/maps/Route102/scripts.pory"
 	waitse
-# 483 "data/maps/Route102/scripts.pory"
+# 501 "data/maps/Route102/scripts.pory"
 	setseenmon SPECIES_WARTZ
-# 485 "data/maps/Route102/scripts.pory"
+# 503 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_9
 	goto Route102Scientistfollowchat_4
 
 Route102Scientistfollowchat_13:
-# 499 "data/maps/Route102/scripts.pory"
+# 517 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_11
-# 502 "data/maps/Route102/scripts.pory"
+# 520 "data/maps/Route102/scripts.pory"
 	closemessage
-# 504 "data/maps/Route102/scripts.pory"
+# 522 "data/maps/Route102/scripts.pory"
 	fadescreenswapbuffers FADE_TO_BLACK
-# 505 "data/maps/Route102/scripts.pory"
+# 523 "data/maps/Route102/scripts.pory"
 	destroyfollowernpc
-# 506 "data/maps/Route102/scripts.pory"
+# 524 "data/maps/Route102/scripts.pory"
 	addobject 7
-# 507 "data/maps/Route102/scripts.pory"
+# 525 "data/maps/Route102/scripts.pory"
 	clearflag researcher102
-# 508 "data/maps/Route102/scripts.pory"
+# 526 "data/maps/Route102/scripts.pory"
 	fadescreenswapbuffers FADE_FROM_BLACK
-# 509 "data/maps/Route102/scripts.pory"
+# 527 "data/maps/Route102/scripts.pory"
 	setvar VAR_102_SCIENTIST, 1
-# 510 "data/maps/Route102/scripts.pory"
+# 528 "data/maps/Route102/scripts.pory"
 	goto endofscientistfollow103
 	goto Route102Scientistfollowchat_12
 
 Route102Scientistfollowchat_16:
-# 516 "data/maps/Route102/scripts.pory"
+# 534 "data/maps/Route102/scripts.pory"
 	msgbox Route102Scientistfollowchat_Text_12
 	goto Route102Scientistfollowchat_15
 
 
 Route102ScientistNottoGreatCrater::
-# 523 "data/maps/Route102/scripts.pory"
+# 541 "data/maps/Route102/scripts.pory"
 	lock
-# 524 "data/maps/Route102/scripts.pory"
+# 542 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ConstructionWorkerMTrapinch_Movement_0
-# 525 "data/maps/Route102/scripts.pory"
+# 543 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScientistNottoGreatCrater_Text_0
-# 529 "data/maps/Route102/scripts.pory"
+# 547 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ScientistNottoGreatCrater_Movement_0
-# 530 "data/maps/Route102/scripts.pory"
+# 548 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route102ScientistNottoGreatCrater_Movement_0
-# 531 "data/maps/Route102/scripts.pory"
+# 549 "data/maps/Route102/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 532 "data/maps/Route102/scripts.pory"
+# 550 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102ScientistNottoPetalburg::
-# 536 "data/maps/Route102/scripts.pory"
+# 554 "data/maps/Route102/scripts.pory"
 	lock
-# 537 "data/maps/Route102/scripts.pory"
+# 555 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ConstructionWorkerMTrapinch_Movement_0
-# 538 "data/maps/Route102/scripts.pory"
+# 556 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScientistNottoPetalburg_Text_0
-# 541 "data/maps/Route102/scripts.pory"
+# 559 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ScientistNottoPetalburg_Movement_0
-# 542 "data/maps/Route102/scripts.pory"
+# 560 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route102ScientistNottoPetalburg_Movement_0
-# 543 "data/maps/Route102/scripts.pory"
+# 561 "data/maps/Route102/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 544 "data/maps/Route102/scripts.pory"
+# 562 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102ScientistNottoOldale::
-# 548 "data/maps/Route102/scripts.pory"
+# 566 "data/maps/Route102/scripts.pory"
 	lock
-# 549 "data/maps/Route102/scripts.pory"
+# 567 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ConstructionWorkerMTrapinch_Movement_0
-# 550 "data/maps/Route102/scripts.pory"
+# 568 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScientistNottoOldale_Text_0
-# 553 "data/maps/Route102/scripts.pory"
+# 571 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_NPC_FOLLOWER, Route102ScientistNottoOldale_Movement_0
-# 554 "data/maps/Route102/scripts.pory"
+# 572 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route102ScientistNottoOldale_Movement_0
-# 555 "data/maps/Route102/scripts.pory"
+# 573 "data/maps/Route102/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 556 "data/maps/Route102/scripts.pory"
+# 574 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102ConstructionShedSign::
-# 560 "data/maps/Route102/scripts.pory"
+# 578 "data/maps/Route102/scripts.pory"
 	lock
-# 561 "data/maps/Route102/scripts.pory"
+# 579 "data/maps/Route102/scripts.pory"
 	msgbox Route102ConstructionShedSign_Text_0
 	return
 
 
 Route102OldaleSign::
-# 565 "data/maps/Route102/scripts.pory"
+# 583 "data/maps/Route102/scripts.pory"
 	lock
-# 566 "data/maps/Route102/scripts.pory"
+# 584 "data/maps/Route102/scripts.pory"
 	msgbox Route102OldaleSign_Text_0
-# 567 "data/maps/Route102/scripts.pory"
+# 585 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102Wheelbarrow::
-# 571 "data/maps/Route102/scripts.pory"
+# 589 "data/maps/Route102/scripts.pory"
 	lock
-# 572 "data/maps/Route102/scripts.pory"
+# 590 "data/maps/Route102/scripts.pory"
 	msgbox Route102Wheelbarrow_Text_0
-# 573 "data/maps/Route102/scripts.pory"
+# 591 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
 Route102Excavator::
-# 580 "data/maps/Route102/scripts.pory"
+# 598 "data/maps/Route102/scripts.pory"
 	lock
 	checkitem ITEM_SCIZORITE
 # 0 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Route102Excavator_2
-# 587 "data/maps/Route102/scripts.pory"
+# 605 "data/maps/Route102/scripts.pory"
 	msgbox Route102Excavator_Text_1
-# 588 "data/maps/Route102/scripts.pory"
+# 606 "data/maps/Route102/scripts.pory"
 	dofieldeffectsparkle 51, 8, 9
 Route102Excavator_1:
-# 589 "data/maps/Route102/scripts.pory"
+# 607 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102Excavator_2:
-# 583 "data/maps/Route102/scripts.pory"
+# 601 "data/maps/Route102/scripts.pory"
 	msgbox Route102Excavator_Text_0
 	goto Route102Excavator_1
 
 
 Route102ExcavatorFuelScooper::
-# 598 "data/maps/Route102/scripts.pory"
+# 616 "data/maps/Route102/scripts.pory"
 	lock
-# 600 "data/maps/Route102/scripts.pory"
+# 618 "data/maps/Route102/scripts.pory"
 	goto_if_set route102excavatorfuel, Route102ExcavatorFuelScooper_2
 Route102ExcavatorFuelScooper_1:
-# 605 "data/maps/Route102/scripts.pory"
+# 623 "data/maps/Route102/scripts.pory"
 	goto_if_unset route102excavatorfuel, Route102ExcavatorFuelScooper_5
 Route102ExcavatorFuelScooper_4:
-# 725 "data/maps/Route102/scripts.pory"
+# 743 "data/maps/Route102/scripts.pory"
 endoffuelscooper3:
-# 726 "data/maps/Route102/scripts.pory"
+# 744 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102ExcavatorFuelScooper_2:
-# 602 "data/maps/Route102/scripts.pory"
+# 620 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_0
-# 603 "data/maps/Route102/scripts.pory"
+# 621 "data/maps/Route102/scripts.pory"
 	goto endoffuelscooper3
 	goto Route102ExcavatorFuelScooper_1
 
 Route102ExcavatorFuelScooper_5:
-# 609 "data/maps/Route102/scripts.pory"
+# 627 "data/maps/Route102/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 4
 	goto_if_eq Route102ExcavatorFuelScooper_8
 Route102ExcavatorFuelScooper_7:
-# 615 "data/maps/Route102/scripts.pory"
+# 633 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_2
-# 616 "data/maps/Route102/scripts.pory"
+# 634 "data/maps/Route102/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102Weathermon_Text_1, Route102Weathermon_Text_2
-# 618 "data/maps/Route102/scripts.pory"
+# 636 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102ExcavatorFuelScooper_11
 Route102ExcavatorFuelScooper_10:
-# 622 "data/maps/Route102/scripts.pory"
+# 640 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102ExcavatorFuelScooper_13
 	goto Route102ExcavatorFuelScooper_4
 
 Route102ExcavatorFuelScooper_8:
-# 610 "data/maps/Route102/scripts.pory"
+# 628 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_1
-# 613 "data/maps/Route102/scripts.pory"
+# 631 "data/maps/Route102/scripts.pory"
 	goto endoffuelscooper3
 	goto Route102ExcavatorFuelScooper_7
 
 Route102ExcavatorFuelScooper_11:
-# 619 "data/maps/Route102/scripts.pory"
+# 637 "data/maps/Route102/scripts.pory"
 	goto endoffuelscooper
 	goto Route102ExcavatorFuelScooper_10
 
 Route102ExcavatorFuelScooper_13:
-# 624 "data/maps/Route102/scripts.pory"
+# 642 "data/maps/Route102/scripts.pory"
 	closemessage
-# 626 "data/maps/Route102/scripts.pory"
+# 644 "data/maps/Route102/scripts.pory"
 	playse SE_M_GIGA_DRAIN
-# 627 "data/maps/Route102/scripts.pory"
+# 645 "data/maps/Route102/scripts.pory"
 	waitse
-# 628 "data/maps/Route102/scripts.pory"
+# 646 "data/maps/Route102/scripts.pory"
 	playse SE_M_GIGA_DRAIN
-# 629 "data/maps/Route102/scripts.pory"
+# 647 "data/maps/Route102/scripts.pory"
 	waitse
-# 632 "data/maps/Route102/scripts.pory"
+# 650 "data/maps/Route102/scripts.pory"
 	addvar VAR_FUELSCOOPERLEVEL, + 1
-# 634 "data/maps/Route102/scripts.pory"
+# 652 "data/maps/Route102/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 1
 	goto_if_eq Route102ExcavatorFuelScooper_16
 Route102ExcavatorFuelScooper_15:
-# 638 "data/maps/Route102/scripts.pory"
+# 656 "data/maps/Route102/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 2
 	goto_if_eq Route102ExcavatorFuelScooper_19
 Route102ExcavatorFuelScooper_18:
-# 642 "data/maps/Route102/scripts.pory"
+# 660 "data/maps/Route102/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 3
 	goto_if_eq Route102ExcavatorFuelScooper_22
 Route102ExcavatorFuelScooper_21:
-# 646 "data/maps/Route102/scripts.pory"
+# 664 "data/maps/Route102/scripts.pory"
 	compare VAR_FUELSCOOPERLEVEL, 4
 	goto_if_eq Route102ExcavatorFuelScooper_25
 Route102ExcavatorFuelScooper_24:
-# 651 "data/maps/Route102/scripts.pory"
-	setflag FLAG_TEMP_HIDE_FOLLOWER
-# 652 "data/maps/Route102/scripts.pory"
-	hidefollower
-# 654 "data/maps/Route102/scripts.pory"
-	clearflag route102excavatormons
-# 655 "data/maps/Route102/scripts.pory"
-	addobject 6
-# 656 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_0
-# 657 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_0
-# 658 "data/maps/Route102/scripts.pory"
-	waitmovement
-# 660 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8004, 2
-# 661 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8005, 6
-# 662 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8006, 4
-# 663 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8007, 4
-# 664 "data/maps/Route102/scripts.pory"
-	playse SE_M_DIG
-# 665 "data/maps/Route102/scripts.pory"
-	special ShakeCamera
-# 667 "data/maps/Route102/scripts.pory"
-	waitse
 # 669 "data/maps/Route102/scripts.pory"
-	addobject 2
+	setflag FLAG_TEMP_HIDE_FOLLOWER
 # 670 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_0
-# 671 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_0
+	hidefollower
 # 672 "data/maps/Route102/scripts.pory"
-	waitmovement
+	clearflag route102excavatormons
+# 673 "data/maps/Route102/scripts.pory"
+	addobject 6
 # 674 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8004, 2
+	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_0
 # 675 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8005, 6
+	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_0
 # 676 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8006, 4
-# 677 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8007, 4
-# 678 "data/maps/Route102/scripts.pory"
-	playse SE_M_DIG
-# 679 "data/maps/Route102/scripts.pory"
-	special ShakeCamera
-# 681 "data/maps/Route102/scripts.pory"
-	waitse
-# 683 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_1
-# 684 "data/maps/Route102/scripts.pory"
-	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_1
-# 685 "data/maps/Route102/scripts.pory"
 	waitmovement
+# 678 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8004, 2
+# 679 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8005, 6
+# 680 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8006, 4
+# 681 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8007, 4
+# 682 "data/maps/Route102/scripts.pory"
+	playse SE_M_DIG
+# 683 "data/maps/Route102/scripts.pory"
+	special ShakeCamera
+# 685 "data/maps/Route102/scripts.pory"
+	waitse
+# 687 "data/maps/Route102/scripts.pory"
+	addobject 2
 # 688 "data/maps/Route102/scripts.pory"
-	msgbox Route102ExcavatorFuelScooper_Text_7
+	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_0
+# 689 "data/maps/Route102/scripts.pory"
+	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_0
 # 690 "data/maps/Route102/scripts.pory"
-	playmoncry SPECIES_TRAPINCH, CRY_MODE_HIGH_PITCH
+	waitmovement
 # 692 "data/maps/Route102/scripts.pory"
-	msgbox Route102ExcavatorFuelScooper_Text_8
+	setvar VAR_0x8004, 2
+# 693 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8005, 6
 # 694 "data/maps/Route102/scripts.pory"
-	setwilddoubleflag
+	setvar VAR_0x8006, 4
 # 695 "data/maps/Route102/scripts.pory"
-	setwildbattle SPECIES_TRAPINCH, 13, ITEM_NONE, SPECIES_TRAPINCH, 13, ITEM_NONE
+	setvar VAR_0x8007, 4
 # 696 "data/maps/Route102/scripts.pory"
-	dowildbattle
-# 698 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8004, 2
+	playse SE_M_DIG
+# 697 "data/maps/Route102/scripts.pory"
+	special ShakeCamera
 # 699 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8005, 6
-# 700 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8006, 4
+	waitse
 # 701 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8007, 4
+	applymovement OBJ_EVENT_ID_PLAYER, Route102ExcavatorFuelScooper_Movement_1
 # 702 "data/maps/Route102/scripts.pory"
-	playse SE_M_DIG
+	applymovement OBJ_EVENT_ID_FOLLOWER, Route102ExcavatorFuelScooper_Movement_1
 # 703 "data/maps/Route102/scripts.pory"
-	special ShakeCamera
-# 704 "data/maps/Route102/scripts.pory"
-	removeobject 2
-# 705 "data/maps/Route102/scripts.pory"
-	waitse
-# 707 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8004, 2
+	waitmovement
+# 706 "data/maps/Route102/scripts.pory"
+	msgbox Route102ExcavatorFuelScooper_Text_7
 # 708 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8005, 6
-# 709 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8006, 4
+	playmoncry SPECIES_TRAPINCH, CRY_MODE_HIGH_PITCH
 # 710 "data/maps/Route102/scripts.pory"
-	setvar VAR_0x8007, 4
-# 711 "data/maps/Route102/scripts.pory"
-	playse SE_M_DIG
+	msgbox Route102ExcavatorFuelScooper_Text_8
 # 712 "data/maps/Route102/scripts.pory"
-	special ShakeCamera
+	setwilddoubleflag
 # 713 "data/maps/Route102/scripts.pory"
-	removeobject 6
+	setwildbattle SPECIES_TRAPINCH, 13, ITEM_NONE, SPECIES_TRAPINCH, 13, ITEM_NONE
 # 714 "data/maps/Route102/scripts.pory"
-	waitse
+	dowildbattle
 # 716 "data/maps/Route102/scripts.pory"
-	setflag route102excavatormons
+	setvar VAR_0x8004, 2
 # 717 "data/maps/Route102/scripts.pory"
-	setflag route102excavatorfuel
+	setvar VAR_0x8005, 6
+# 718 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8006, 4
 # 719 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8007, 4
+# 720 "data/maps/Route102/scripts.pory"
+	playse SE_M_DIG
+# 721 "data/maps/Route102/scripts.pory"
+	special ShakeCamera
+# 722 "data/maps/Route102/scripts.pory"
+	removeobject 2
+# 723 "data/maps/Route102/scripts.pory"
+	waitse
+# 725 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8004, 2
+# 726 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8005, 6
+# 727 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8006, 4
+# 728 "data/maps/Route102/scripts.pory"
+	setvar VAR_0x8007, 4
+# 729 "data/maps/Route102/scripts.pory"
+	playse SE_M_DIG
+# 730 "data/maps/Route102/scripts.pory"
+	special ShakeCamera
+# 731 "data/maps/Route102/scripts.pory"
+	removeobject 6
+# 732 "data/maps/Route102/scripts.pory"
+	waitse
+# 734 "data/maps/Route102/scripts.pory"
+	setflag route102excavatormons
+# 735 "data/maps/Route102/scripts.pory"
+	setflag route102excavatorfuel
+# 737 "data/maps/Route102/scripts.pory"
 	clearflag FLAG_TEMP_HIDE_FOLLOWER
 	goto Route102ExcavatorFuelScooper_4
 
 Route102ExcavatorFuelScooper_16:
-# 635 "data/maps/Route102/scripts.pory"
+# 653 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_3
 	goto Route102ExcavatorFuelScooper_15
 
 Route102ExcavatorFuelScooper_19:
-# 639 "data/maps/Route102/scripts.pory"
+# 657 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_4
 	goto Route102ExcavatorFuelScooper_18
 
 Route102ExcavatorFuelScooper_22:
-# 643 "data/maps/Route102/scripts.pory"
+# 661 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_5
 	goto Route102ExcavatorFuelScooper_21
 
 Route102ExcavatorFuelScooper_25:
-# 647 "data/maps/Route102/scripts.pory"
+# 665 "data/maps/Route102/scripts.pory"
 	playfanfare MUS_RG_PHOTO
-# 648 "data/maps/Route102/scripts.pory"
+# 666 "data/maps/Route102/scripts.pory"
 	msgbox Route102ExcavatorFuelScooper_Text_6
 	goto Route102ExcavatorFuelScooper_24
 
 
 Route102Bulldozer::
-# 736 "data/maps/Route102/scripts.pory"
+# 754 "data/maps/Route102/scripts.pory"
 	lock
 	checkitem ITEM_SCIZORITE
 # 0 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Route102Bulldozer_2
-# 744 "data/maps/Route102/scripts.pory"
+# 762 "data/maps/Route102/scripts.pory"
 	msgbox Route102Bulldozer_Text_1
-# 746 "data/maps/Route102/scripts.pory"
+# 764 "data/maps/Route102/scripts.pory"
 	dofieldeffectsparkle 40, 11, 9
 Route102Bulldozer_1:
-# 747 "data/maps/Route102/scripts.pory"
+# 765 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102Bulldozer_2:
-# 739 "data/maps/Route102/scripts.pory"
+# 757 "data/maps/Route102/scripts.pory"
 	msgbox Route102Bulldozer_Text_0
 	goto Route102Bulldozer_1
 
 
 Route102Crane::
-# 754 "data/maps/Route102/scripts.pory"
-	lock
-# 755 "data/maps/Route102/scripts.pory"
-	msgbox Route102Crane_Text_0
-# 756 "data/maps/Route102/scripts.pory"
-	release
-	return
-
-
-Route102Beams::
-# 760 "data/maps/Route102/scripts.pory"
-	lock
-# 761 "data/maps/Route102/scripts.pory"
-	msgbox Route102Beams_Text_0
-# 762 "data/maps/Route102/scripts.pory"
-	release
-	return
-
-
-Route102CautionSign::
-# 766 "data/maps/Route102/scripts.pory"
-	lock
-# 767 "data/maps/Route102/scripts.pory"
-	msgbox Route102CautionSign_Text_0
-# 768 "data/maps/Route102/scripts.pory"
-	release
-	return
-
-
-Route102Cactus::
 # 772 "data/maps/Route102/scripts.pory"
 	lock
 # 773 "data/maps/Route102/scripts.pory"
-	msgbox Route102Cactus_Text_0
+	msgbox Route102Crane_Text_0
 # 774 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
-Route102Asphalt::
+Route102Beams::
 # 778 "data/maps/Route102/scripts.pory"
 	lock
 # 779 "data/maps/Route102/scripts.pory"
-	msgbox Route102Asphalt_Text_0
+	msgbox Route102Beams_Text_0
 # 780 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 
-Route102ScammerApproach0::
-# 785 "data/maps/Route102/scripts.pory"
+Route102CautionSign::
+# 784 "data/maps/Route102/scripts.pory"
 	lock
+# 785 "data/maps/Route102/scripts.pory"
+	msgbox Route102CautionSign_Text_0
 # 786 "data/maps/Route102/scripts.pory"
-	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 787 "data/maps/Route102/scripts.pory"
-	playse SE_PIN
-# 788 "data/maps/Route102/scripts.pory"
-	applymovement 10, Route102ScammerApproach0_Movement_0
-# 789 "data/maps/Route102/scripts.pory"
-	waitmovement 10
+	release
+	return
+
+
+Route102Cactus::
 # 790 "data/maps/Route102/scripts.pory"
-	msgbox Route102ScammerApproach0_Text_0
+	lock
+# 791 "data/maps/Route102/scripts.pory"
+	msgbox Route102Cactus_Text_0
 # 792 "data/maps/Route102/scripts.pory"
+	release
+	return
+
+
+Route102Asphalt::
+# 796 "data/maps/Route102/scripts.pory"
+	lock
+# 797 "data/maps/Route102/scripts.pory"
+	msgbox Route102Asphalt_Text_0
+# 798 "data/maps/Route102/scripts.pory"
+	release
+	return
+
+
+Route102ScammerApproach0::
+# 803 "data/maps/Route102/scripts.pory"
+	lock
+# 804 "data/maps/Route102/scripts.pory"
+	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
+# 805 "data/maps/Route102/scripts.pory"
+	playse SE_PIN
+# 806 "data/maps/Route102/scripts.pory"
+	applymovement 10, Route102ScammerApproach0_Movement_0
+# 807 "data/maps/Route102/scripts.pory"
+	waitmovement 10
+# 808 "data/maps/Route102/scripts.pory"
+	msgbox Route102ScammerApproach0_Text_0
+# 810 "data/maps/Route102/scripts.pory"
 	goto route102scammerafterapproach
 	return
 
 
 Route102ScammerApproach1::
-# 797 "data/maps/Route102/scripts.pory"
+# 815 "data/maps/Route102/scripts.pory"
 	lock
-# 798 "data/maps/Route102/scripts.pory"
+# 816 "data/maps/Route102/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 799 "data/maps/Route102/scripts.pory"
+# 817 "data/maps/Route102/scripts.pory"
 	playse SE_PIN
-# 800 "data/maps/Route102/scripts.pory"
+# 818 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach0_Movement_0
-# 801 "data/maps/Route102/scripts.pory"
+# 819 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 802 "data/maps/Route102/scripts.pory"
+# 820 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerApproach0_Text_0
-# 804 "data/maps/Route102/scripts.pory"
+# 822 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach1_Movement_0
-# 805 "data/maps/Route102/scripts.pory"
+# 823 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 806 "data/maps/Route102/scripts.pory"
+# 824 "data/maps/Route102/scripts.pory"
 	goto route102scammerafterapproach
 	return
 
 
 Route102ScammerApproach2::
-# 811 "data/maps/Route102/scripts.pory"
+# 829 "data/maps/Route102/scripts.pory"
 	lock
-# 812 "data/maps/Route102/scripts.pory"
+# 830 "data/maps/Route102/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 813 "data/maps/Route102/scripts.pory"
+# 831 "data/maps/Route102/scripts.pory"
 	playse SE_PIN
-# 814 "data/maps/Route102/scripts.pory"
+# 832 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach0_Movement_0
-# 815 "data/maps/Route102/scripts.pory"
+# 833 "data/maps/Route102/scripts.pory"
 	waitmovement
-# 816 "data/maps/Route102/scripts.pory"
+# 834 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerApproach0_Text_0
-# 818 "data/maps/Route102/scripts.pory"
+# 836 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach2_Movement_0
-# 819 "data/maps/Route102/scripts.pory"
+# 837 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 820 "data/maps/Route102/scripts.pory"
+# 838 "data/maps/Route102/scripts.pory"
 	goto route102scammerafterapproach
 	return
 
 
 Route102ScammerApproach3::
-# 825 "data/maps/Route102/scripts.pory"
+# 843 "data/maps/Route102/scripts.pory"
 	lock
-# 826 "data/maps/Route102/scripts.pory"
+# 844 "data/maps/Route102/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 827 "data/maps/Route102/scripts.pory"
+# 845 "data/maps/Route102/scripts.pory"
 	playse SE_PIN
-# 828 "data/maps/Route102/scripts.pory"
+# 846 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach0_Movement_0
-# 829 "data/maps/Route102/scripts.pory"
+# 847 "data/maps/Route102/scripts.pory"
 	waitmovement
-# 830 "data/maps/Route102/scripts.pory"
+# 848 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerApproach0_Text_0
-# 832 "data/maps/Route102/scripts.pory"
+# 850 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach3_Movement_0
-# 833 "data/maps/Route102/scripts.pory"
+# 851 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 834 "data/maps/Route102/scripts.pory"
+# 852 "data/maps/Route102/scripts.pory"
 	goto route102scammerafterapproach
 	return
 
 
 Route102ScammerApproach4::
-# 839 "data/maps/Route102/scripts.pory"
+# 857 "data/maps/Route102/scripts.pory"
 	lock
-# 840 "data/maps/Route102/scripts.pory"
+# 858 "data/maps/Route102/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 841 "data/maps/Route102/scripts.pory"
+# 859 "data/maps/Route102/scripts.pory"
 	playse SE_PIN
-# 842 "data/maps/Route102/scripts.pory"
+# 860 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach0_Movement_0
-# 843 "data/maps/Route102/scripts.pory"
+# 861 "data/maps/Route102/scripts.pory"
 	waitmovement
-# 844 "data/maps/Route102/scripts.pory"
+# 862 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerApproach0_Text_0
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ScammerApproach4_Movement_0
-# 847 "data/maps/Route102/scripts.pory"
+# 865 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 848 "data/maps/Route102/scripts.pory"
+# 866 "data/maps/Route102/scripts.pory"
 	goto route102scammerafterapproach
 	return
 
 
 Route102ScammerIdle::
-# 853 "data/maps/Route102/scripts.pory"
+# 871 "data/maps/Route102/scripts.pory"
 	lock
-# 854 "data/maps/Route102/scripts.pory"
+# 872 "data/maps/Route102/scripts.pory"
 	setflag FLAG_SAFE_FOLLOWER_MOVEMENT
-# 855 "data/maps/Route102/scripts.pory"
+# 873 "data/maps/Route102/scripts.pory"
 	applymovement 10, Route102ConstructionWorkerMTrapinch_Movement_0
-# 856 "data/maps/Route102/scripts.pory"
+# 874 "data/maps/Route102/scripts.pory"
 	waitmovement 10
-# 858 "data/maps/Route102/scripts.pory"
+# 876 "data/maps/Route102/scripts.pory"
 	compare VAR_102CANDYSCAMMER, 0
 	goto_if_eq Route102ScammerIdle_2
 Route102ScammerIdle_1:
-# 917 "data/maps/Route102/scripts.pory"
+# 935 "data/maps/Route102/scripts.pory"
 	compare VAR_102CANDYSCAMMER, 1
 	goto_if_eq Route102ScammerIdle_5
 Route102ScammerIdle_4:
-# 975 "data/maps/Route102/scripts.pory"
+# 993 "data/maps/Route102/scripts.pory"
 endofroute102scammer:
-# 976 "data/maps/Route102/scripts.pory"
+# 994 "data/maps/Route102/scripts.pory"
 	release
 	return
 
 Route102ScammerIdle_2:
-# 861 "data/maps/Route102/scripts.pory"
+# 879 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerApproach0_Text_0
-# 863 "data/maps/Route102/scripts.pory"
+# 881 "data/maps/Route102/scripts.pory"
 route102scammerafterapproach:
-# 864 "data/maps/Route102/scripts.pory"
+# 882 "data/maps/Route102/scripts.pory"
 	closemessage
-# 865 "data/maps/Route102/scripts.pory"
+# 883 "data/maps/Route102/scripts.pory"
 	applymovement OBJ_EVENT_ID_PLAYER, Route102ScammerIdle_Movement_0
-# 866 "data/maps/Route102/scripts.pory"
+# 884 "data/maps/Route102/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 867 "data/maps/Route102/scripts.pory"
+# 885 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_0
-# 869 "data/maps/Route102/scripts.pory"
+# 887 "data/maps/Route102/scripts.pory"
 scammer102candybuychoice:
-# 870 "data/maps/Route102/scripts.pory"
+# 888 "data/maps/Route102/scripts.pory"
 	showmoneybox 18, 0
-# 871 "data/maps/Route102/scripts.pory"
+# 889 "data/maps/Route102/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102ScammerIdle_Text_1, Route102ScammerIdle_Text_2
-# 872 "data/maps/Route102/scripts.pory"
+# 890 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102ScammerIdle_8
 Route102ScammerIdle_7:
-# 902 "data/maps/Route102/scripts.pory"
+# 920 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102ScammerIdle_13
 	goto Route102ScammerIdle_1
 
 Route102ScammerIdle_5:
-# 920 "data/maps/Route102/scripts.pory"
+# 938 "data/maps/Route102/scripts.pory"
 	goto_if_unset confronted102candyscammer, Route102ScammerIdle_10
-# 968 "data/maps/Route102/scripts.pory"
+# 986 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_18
-# 970 "data/maps/Route102/scripts.pory"
+# 988 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_4
 
 Route102ScammerIdle_8:
-# 873 "data/maps/Route102/scripts.pory"
+# 891 "data/maps/Route102/scripts.pory"
 	checkmoney 500
-# 874 "data/maps/Route102/scripts.pory"
+# 892 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, TRUE
 	goto_if_eq Route102ScammerIdle_16
 Route102ScammerIdle_15:
-# 893 "data/maps/Route102/scripts.pory"
+# 911 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, FALSE
 	goto_if_eq Route102ScammerIdle_23
 	goto Route102ScammerIdle_7
 
 Route102ScammerIdle_10:
-# 922 "data/maps/Route102/scripts.pory"
+# 940 "data/maps/Route102/scripts.pory"
 	goto_if_unset boughtrarecandyfrom102scammer, Route102ScammerIdle_20
 Route102ScammerIdle_18:
-# 928 "data/maps/Route102/scripts.pory"
+# 946 "data/maps/Route102/scripts.pory"
 	goto_if_set boughtrarecandyfrom102scammer, Route102ScammerIdle_27
 Route102ScammerIdle_25:
-# 934 "data/maps/Route102/scripts.pory"
+# 952 "data/maps/Route102/scripts.pory"
 	goto_if_set boughtrarecandyfrom102scammer, Route102ScammerIdle_31
 	goto Route102ScammerIdle_4
 
 Route102ScammerIdle_13:
-# 903 "data/maps/Route102/scripts.pory"
+# 921 "data/maps/Route102/scripts.pory"
 	hidemoneybox
-# 904 "data/maps/Route102/scripts.pory"
+# 922 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_6
-# 905 "data/maps/Route102/scripts.pory"
+# 923 "data/maps/Route102/scripts.pory"
 	setvar VAR_102CANDYSCAMMER, 1
-# 906 "data/maps/Route102/scripts.pory"
+# 924 "data/maps/Route102/scripts.pory"
 	clearflag devonreturnstooldale
-# 907 "data/maps/Route102/scripts.pory"
+# 925 "data/maps/Route102/scripts.pory"
 	clearflag warehousemanagerandabra
-# 908 "data/maps/Route102/scripts.pory"
+# 926 "data/maps/Route102/scripts.pory"
 	setflag warehousemanchine
-# 909 "data/maps/Route102/scripts.pory"
+# 927 "data/maps/Route102/scripts.pory"
 	setflag FLAG_ITEM_WAREHOUSEMONEYBAGS
-# 910 "data/maps/Route102/scripts.pory"
+# 928 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_1
 
 Route102ScammerIdle_16:
-# 875 "data/maps/Route102/scripts.pory"
+# 893 "data/maps/Route102/scripts.pory"
 	removemoney 500
-# 876 "data/maps/Route102/scripts.pory"
+# 894 "data/maps/Route102/scripts.pory"
 	updatemoneybox
-# 877 "data/maps/Route102/scripts.pory"
+# 895 "data/maps/Route102/scripts.pory"
 	playse SE_SHOP
-# 878 "data/maps/Route102/scripts.pory"
+# 896 "data/maps/Route102/scripts.pory"
 	waitse
-# 879 "data/maps/Route102/scripts.pory"
+# 897 "data/maps/Route102/scripts.pory"
 	hidemoneybox
-# 881 "data/maps/Route102/scripts.pory"
+# 899 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_3
-# 882 "data/maps/Route102/scripts.pory"
+# 900 "data/maps/Route102/scripts.pory"
 	giveitem ITEM_EXP_CANDY_XS
-# 883 "data/maps/Route102/scripts.pory"
+# 901 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_4
-# 884 "data/maps/Route102/scripts.pory"
+# 902 "data/maps/Route102/scripts.pory"
 	setflag boughtrarecandyfrom102scammer
-# 885 "data/maps/Route102/scripts.pory"
+# 903 "data/maps/Route102/scripts.pory"
 	setvar VAR_102CANDYSCAMMER, 1
-# 886 "data/maps/Route102/scripts.pory"
+# 904 "data/maps/Route102/scripts.pory"
 	clearflag devonreturnstooldale
-# 887 "data/maps/Route102/scripts.pory"
+# 905 "data/maps/Route102/scripts.pory"
 	clearflag warehousemanagerandabra
-# 888 "data/maps/Route102/scripts.pory"
+# 906 "data/maps/Route102/scripts.pory"
 	setflag warehousemanchine
-# 889 "data/maps/Route102/scripts.pory"
+# 907 "data/maps/Route102/scripts.pory"
 	setflag FLAG_ITEM_WAREHOUSEMONEYBAGS
-# 890 "data/maps/Route102/scripts.pory"
+# 908 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_15
 
 Route102ScammerIdle_19:
-# 924 "data/maps/Route102/scripts.pory"
+# 942 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_7
-# 925 "data/maps/Route102/scripts.pory"
+# 943 "data/maps/Route102/scripts.pory"
 	goto scammer102candybuychoice
 	goto Route102ScammerIdle_18
 
@@ -1491,16 +1519,16 @@ Route102ScammerIdle_20:
 	goto Route102ScammerIdle_18
 
 Route102ScammerIdle_23:
-# 894 "data/maps/Route102/scripts.pory"
+# 912 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_5
-# 897 "data/maps/Route102/scripts.pory"
+# 915 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_7
 
 Route102ScammerIdle_26:
-# 930 "data/maps/Route102/scripts.pory"
+# 948 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_8
-# 931 "data/maps/Route102/scripts.pory"
+# 949 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_25
 
@@ -1512,15 +1540,15 @@ Route102ScammerIdle_27:
 	goto Route102ScammerIdle_25
 
 Route102ScammerIdle_30:
-# 936 "data/maps/Route102/scripts.pory"
+# 954 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_9
-# 937 "data/maps/Route102/scripts.pory"
+# 955 "data/maps/Route102/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102ScammerIdle_Text_10, Route102ScammerIdle_Text_11
-# 938 "data/maps/Route102/scripts.pory"
+# 956 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102ScammerIdle_35
 Route102ScammerIdle_34:
-# 959 "data/maps/Route102/scripts.pory"
+# 977 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102ScammerIdle_37
 	goto Route102ScammerIdle_4
@@ -1533,174 +1561,174 @@ Route102ScammerIdle_31:
 	goto Route102ScammerIdle_4
 
 Route102ScammerIdle_35:
-# 940 "data/maps/Route102/scripts.pory"
+# 958 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_12
-# 941 "data/maps/Route102/scripts.pory"
+# 959 "data/maps/Route102/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, Route102ScammerIdle_Text_13, Route102ScammerIdle_Text_14
-# 942 "data/maps/Route102/scripts.pory"
+# 960 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq Route102ScammerIdle_40
 Route102ScammerIdle_39:
-# 952 "data/maps/Route102/scripts.pory"
+# 970 "data/maps/Route102/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq Route102ScammerIdle_42
 	goto Route102ScammerIdle_34
 
 Route102ScammerIdle_37:
-# 960 "data/maps/Route102/scripts.pory"
+# 978 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_17
-# 961 "data/maps/Route102/scripts.pory"
+# 979 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_4
 
 Route102ScammerIdle_40:
-# 943 "data/maps/Route102/scripts.pory"
+# 961 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_15
-# 949 "data/maps/Route102/scripts.pory"
+# 967 "data/maps/Route102/scripts.pory"
 	setflag confronted102candyscammer
-# 950 "data/maps/Route102/scripts.pory"
+# 968 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_39
 
 Route102ScammerIdle_42:
-# 953 "data/maps/Route102/scripts.pory"
+# 971 "data/maps/Route102/scripts.pory"
 	msgbox Route102ScammerIdle_Text_16
-# 954 "data/maps/Route102/scripts.pory"
+# 972 "data/maps/Route102/scripts.pory"
 	goto endofroute102scammer
 	goto Route102ScammerIdle_34
 
 
-# 196 "data/maps/Route102/scripts.pory"
+# 199 "data/maps/Route102/scripts.pory"
 Route102ConstructionWorkerMTrapinch_Movement_0:
-# 196 "data/maps/Route102/scripts.pory"
+# 199 "data/maps/Route102/scripts.pory"
 	face_player
 	step_end
 
-# 200 "data/maps/Route102/scripts.pory"
+# 203 "data/maps/Route102/scripts.pory"
 Route102ConstructionWorkerMTrapinch_Movement_1:
-# 200 "data/maps/Route102/scripts.pory"
+# 203 "data/maps/Route102/scripts.pory"
 	face_down
 	step_end
 
-# 365 "data/maps/Route102/scripts.pory"
+# 368 "data/maps/Route102/scripts.pory"
 Route103ScientistFoundTracks_Movement_0:
-# 365 "data/maps/Route102/scripts.pory"
+# 368 "data/maps/Route102/scripts.pory"
 	face_player
-# 365 "data/maps/Route102/scripts.pory"
+# 368 "data/maps/Route102/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 370 "data/maps/Route102/scripts.pory"
+# 373 "data/maps/Route102/scripts.pory"
 Route103ScientistFoundTracks_Movement_1:
-# 370 "data/maps/Route102/scripts.pory"
+# 373 "data/maps/Route102/scripts.pory"
 	walk_up
-# 370 "data/maps/Route102/scripts.pory"
+# 373 "data/maps/Route102/scripts.pory"
 	walk_up
-# 370 "data/maps/Route102/scripts.pory"
+# 373 "data/maps/Route102/scripts.pory"
 	walk_up
-# 370 "data/maps/Route102/scripts.pory"
+# 373 "data/maps/Route102/scripts.pory"
 	face_right
 	step_end
 
-# 410 "data/maps/Route102/scripts.pory"
+# 424 "data/maps/Route102/scripts.pory"
 Route102Scientist_Movement_0:
-# 410 "data/maps/Route102/scripts.pory"
+# 424 "data/maps/Route102/scripts.pory"
 	face_away_player
 	step_end
 
-# 529 "data/maps/Route102/scripts.pory"
+# 547 "data/maps/Route102/scripts.pory"
 Route102ScientistNottoGreatCrater_Movement_0:
-# 529 "data/maps/Route102/scripts.pory"
+# 547 "data/maps/Route102/scripts.pory"
 	walk_up
 	step_end
 
-# 541 "data/maps/Route102/scripts.pory"
+# 559 "data/maps/Route102/scripts.pory"
 Route102ScientistNottoPetalburg_Movement_0:
-# 541 "data/maps/Route102/scripts.pory"
+# 559 "data/maps/Route102/scripts.pory"
 	walk_right
 	step_end
 
-# 553 "data/maps/Route102/scripts.pory"
+# 571 "data/maps/Route102/scripts.pory"
 Route102ScientistNottoOldale_Movement_0:
-# 553 "data/maps/Route102/scripts.pory"
+# 571 "data/maps/Route102/scripts.pory"
 	walk_left
 	step_end
 
-# 656 "data/maps/Route102/scripts.pory"
+# 674 "data/maps/Route102/scripts.pory"
 Route102ExcavatorFuelScooper_Movement_0:
-# 656 "data/maps/Route102/scripts.pory"
+# 674 "data/maps/Route102/scripts.pory"
 	face_left
 	step_end
 
-# 683 "data/maps/Route102/scripts.pory"
+# 701 "data/maps/Route102/scripts.pory"
 Route102ExcavatorFuelScooper_Movement_1:
-# 683 "data/maps/Route102/scripts.pory"
+# 701 "data/maps/Route102/scripts.pory"
 	face_right
 	step_end
 
-# 788 "data/maps/Route102/scripts.pory"
+# 806 "data/maps/Route102/scripts.pory"
 Route102ScammerApproach0_Movement_0:
-# 788 "data/maps/Route102/scripts.pory"
+# 806 "data/maps/Route102/scripts.pory"
 	emote_exclamation_mark
 	step_end
 
-# 804 "data/maps/Route102/scripts.pory"
+# 822 "data/maps/Route102/scripts.pory"
 Route102ScammerApproach1_Movement_0:
-# 804 "data/maps/Route102/scripts.pory"
+# 822 "data/maps/Route102/scripts.pory"
 	walk_down
 	step_end
 
-# 818 "data/maps/Route102/scripts.pory"
+# 836 "data/maps/Route102/scripts.pory"
 Route102ScammerApproach2_Movement_0:
-# 818 "data/maps/Route102/scripts.pory"
+# 836 "data/maps/Route102/scripts.pory"
 	walk_down
-# 818 "data/maps/Route102/scripts.pory"
+# 836 "data/maps/Route102/scripts.pory"
 	walk_down
 	step_end
 
-# 832 "data/maps/Route102/scripts.pory"
+# 850 "data/maps/Route102/scripts.pory"
 Route102ScammerApproach3_Movement_0:
-# 832 "data/maps/Route102/scripts.pory"
+# 850 "data/maps/Route102/scripts.pory"
 	walk_down
-# 832 "data/maps/Route102/scripts.pory"
+# 850 "data/maps/Route102/scripts.pory"
 	walk_down
-# 832 "data/maps/Route102/scripts.pory"
+# 850 "data/maps/Route102/scripts.pory"
 	walk_down
 	step_end
 
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 Route102ScammerApproach4_Movement_0:
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 	walk_down
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 	walk_down
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 	walk_down
-# 846 "data/maps/Route102/scripts.pory"
+# 864 "data/maps/Route102/scripts.pory"
 	walk_down
 	step_end
 
-# 865 "data/maps/Route102/scripts.pory"
+# 883 "data/maps/Route102/scripts.pory"
 Route102ScammerIdle_Movement_0:
-# 865 "data/maps/Route102/scripts.pory"
+# 883 "data/maps/Route102/scripts.pory"
 	face_up
 	step_end
 
 Route102ConstructionWorkerMTrapinch_Text_0:
-# 199 "data/maps/Route102/scripts.pory"
+# 202 "data/maps/Route102/scripts.pory"
 	.string "Traaaa!$"
 
 Route102ConstructionWorkerFDiglett_Text_0:
-# 210 "data/maps/Route102/scripts.pory"
+# 213 "data/maps/Route102/scripts.pory"
 	.string "Di-diiiig!$"
 
 Route102_ConstructionWorkerMBattle_Text_0:
-# 222 "data/maps/Route102/scripts.pory"
+# 225 "data/maps/Route102/scripts.pory"
 	.string "Thanks for listening to my drama. Let's\n"
 	.string "talk again sometime.$"
 
 Route102_ConstructionWorkerMRegister_Text_0:
-# 236 "data/maps/Route102/scripts.pory"
+# 239 "data/maps/Route102/scripts.pory"
 	.string "Everything went downhill after I tried\n"
 	.string "to gift this “Turtwig” to my son…\p"
 	.string "He shunned me, my wife divorced me, I\n"
@@ -1712,11 +1740,11 @@ Route102_ConstructionWorkerMRegister_Text_0:
 	.string "helped. Let's do this again.$"
 
 Route102_ConstructionWorkerMRematch_Text_0:
-# 247 "data/maps/Route102/scripts.pory"
+# 250 "data/maps/Route102/scripts.pory"
 	.string "TEST.$"
 
 Route102_ConstructionWorkerFBattle_Text_0:
-# 273 "data/maps/Route102/scripts.pory"
+# 276 "data/maps/Route102/scripts.pory"
 	.string "Rebels kept vandalizing the bridge and\n"
 	.string "harrasing us builders.\p"
 	.string "It was costly for Devon, so they\n"
@@ -1726,31 +1754,31 @@ Route102_ConstructionWorkerFBattle_Text_0:
 	.string "job.$"
 
 Route102_ConstructionWorkerFRegister_Text_0:
-# 284 "data/maps/Route102/scripts.pory"
+# 287 "data/maps/Route102/scripts.pory"
 	.string "This was way too short a distraction.\n"
 	.string "Let's prolong it a bit with some...\p"
 	.string "Devon Profile exchange!$"
 
 Route102Weathermon_Text_0:
-# 327 "data/maps/Route102/scripts.pory"
+# 330 "data/maps/Route102/scripts.pory"
 	.string "The Sandshrew is just enjoying the\n"
 	.string "sandstorm. Battle it?$"
 
 Route102Weathermon_Text_1:
-# 328 "data/maps/Route102/scripts.pory"
+# 331 "data/maps/Route102/scripts.pory"
 	.string "Yes$"
 
 Route102Weathermon_Text_2:
-# 328 "data/maps/Route102/scripts.pory"
+# 331 "data/maps/Route102/scripts.pory"
 	.string "No$"
 
 Route103ScientistFoundTracks_Text_0:
-# 367 "data/maps/Route102/scripts.pory"
+# 370 "data/maps/Route102/scripts.pory"
 	.string "Halt a moment, my dear fellow! Those\n"
 	.string "marks on the ground...$"
 
 Route103ScientistFoundTracks_Text_1:
-# 374 "data/maps/Route102/scripts.pory"
+# 377 "data/maps/Route102/scripts.pory"
 	.string "As I thought... they are the\n"
 	.string "unmistakable footprints of a Keckleon!\p"
 	.string "Certainly not the Pokémon we are\n"
@@ -1761,23 +1789,34 @@ Route103ScientistFoundTracks_Text_1:
 	.string "lead us to a yet uncharted spot.$"
 
 Route102Scientist_Text_0:
-# 388 "data/maps/Route102/scripts.pory"
+# 394 "data/maps/Route102/scripts.pory"
+	.string "My young helper - are you alright? That\n"
+	.string "was quite a vicious encounter.\p"
+	.string "This area is much more perilous than I\n"
+	.string "envisioned. Which makes your\l"
+	.string "assistance all the more necessary.\p"
+	.string "I trust this little incident has not\n"
+	.string "discouraged you from aiding my\l"
+	.string "scientific endeavor?$"
+
+Route102Scientist_Text_1:
+# 402 "data/maps/Route102/scripts.pory"
 	.string "You are returned, which fills my heart\n"
 	.string "with renewed hope!\p"
 	.string "Will you assist me with the search of\n"
 	.string "the to-be-Safened Pokémon?$"
 
-Route102Scientist_Text_1:
-# 395 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_2:
+# 409 "data/maps/Route102/scripts.pory"
 	.string "Where is it, where is it...?$"
 
-Route102Scientist_Text_2:
-# 400 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_3:
+# 414 "data/maps/Route102/scripts.pory"
 	.string "Oh, hello there lad. I thought they had\n"
 	.string "enclosed the road for me...$"
 
-Route102Scientist_Text_3:
-# 405 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_4:
+# 419 "data/maps/Route102/scripts.pory"
 	.string "But this is most fortunate. You see, I\n"
 	.string "work for Devon Co.'s Safemon\l"
 	.string "Department.\p"
@@ -1788,14 +1827,14 @@ Route102Scientist_Text_3:
 	.string "Only thing is, this specimen possesses\n"
 	.string "telepathic powers.$"
 
-Route102Scientist_Text_4:
-# 412 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_5:
+# 426 "data/maps/Route102/scripts.pory"
 	.string "I theorize it's reading in my mind the\n"
 	.string "desire to capture and study it, and\l"
 	.string "thus giving me a wide berth.$"
 
-Route102Scientist_Text_5:
-# 417 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_6:
+# 431 "data/maps/Route102/scripts.pory"
 	.string "Luckily, according to my theory, if I\n"
 	.string "were to follow someone who harbors no\l"
 	.string "such desire...\p"
@@ -1810,16 +1849,16 @@ Route102Scientist_Text_5:
 	.string "I would duly compensate you for your\n"
 	.string "time, of course. What do you say?$"
 
-Route102Scientist_Text_6:
-# 425 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_7:
+# 439 "data/maps/Route102/scripts.pory"
 	.string "Help$"
 
-Route102Scientist_Text_7:
-# 425 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_8:
+# 439 "data/maps/Route102/scripts.pory"
 	.string "Don't help$"
 
-Route102Scientist_Text_8:
-# 426 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_9:
+# 440 "data/maps/Route102/scripts.pory"
 	.string "That's splendid! Together we shall take\n"
 	.string "the next step to make Hoenn a safer\l"
 	.string "place.\p"
@@ -1833,8 +1872,8 @@ Route102Scientist_Text_8:
 	.string "conclude its lair must be in a secret\l"
 	.string "enclave I am yet to discover.$"
 
-Route102Scientist_Text_9:
-# 439 "data/maps/Route102/scripts.pory"
+Route102Scientist_Text_10:
+# 457 "data/maps/Route102/scripts.pory"
 	.string "Ah, most unfortunate... but I\n"
 	.string "understand.\p"
 	.string "You must be in a hurry, or have moral\n"
@@ -1846,31 +1885,31 @@ Route102Scientist_Text_9:
 	.string "rendezvous here anew. Take care.$"
 
 Route102Scientistfollowchat_Text_0:
-# 454 "data/maps/Route102/scripts.pory"
+# 472 "data/maps/Route102/scripts.pory"
 	.string "Yes? What is it, my young helper?$"
 
 Route102Scientistfollowchat_Text_1:
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	.string "Where to?$"
 
 Route102Scientistfollowchat_Text_2:
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	.string "Which Pokémon is it?$"
 
 Route102Scientistfollowchat_Text_3:
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	.string "All good?$"
 
 Route102Scientistfollowchat_Text_4:
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	.string "I'm leaving$"
 
 Route102Scientistfollowchat_Text_5:
-# 456 "data/maps/Route102/scripts.pory"
+# 474 "data/maps/Route102/scripts.pory"
 	.string "Nevermind$"
 
 Route102Scientistfollowchat_Text_6:
-# 458 "data/maps/Route102/scripts.pory"
+# 476 "data/maps/Route102/scripts.pory"
 	.string "I wish I could offer such guidance. All I\n"
 	.string "can say is I have examined all the spots\l"
 	.string "where Pokémon live in the vicinity.\p"
@@ -1880,7 +1919,7 @@ Route102Scientistfollowchat_Text_6:
 	.string "oversight...?$"
 
 Route102Scientistfollowchat_Text_7:
-# 464 "data/maps/Route102/scripts.pory"
+# 482 "data/maps/Route102/scripts.pory"
 	.string "Of course, how oblivious of me... the\n"
 	.string "Pokémon I am looking for is a Ralts.\p"
 	.string "I have been told certain specimens of\n"
@@ -1889,19 +1928,19 @@ Route102Scientistfollowchat_Text_7:
 	.string "is of the utmost priority.$"
 
 Route102Scientistfollowchat_Text_8:
-# 469 "data/maps/Route102/scripts.pory"
+# 487 "data/maps/Route102/scripts.pory"
 	.string "I see you possess a Devon Dex. Let me\n"
 	.string "register the Pokémon's visual data in\l"
 	.string "it.$"
 
 Route102Scientistfollowchat_Text_9:
-# 485 "data/maps/Route102/scripts.pory"
+# 503 "data/maps/Route102/scripts.pory"
 	.string "You should be able to see it now. Entry\n"
 	.string "98. It may prove paramount in the\l"
 	.string "search.$"
 
 Route102Scientistfollowchat_Text_10:
-# 492 "data/maps/Route102/scripts.pory"
+# 510 "data/maps/Route102/scripts.pory"
 	.string "Ah, it's kind of you to worry about me.\n"
 	.string "Possibly on account of my age?\p"
 	.string "They warned me of the... “contrarian”\n"
@@ -1913,7 +1952,7 @@ Route102Scientistfollowchat_Text_10:
 	.string "us continue our search.$"
 
 Route102Scientistfollowchat_Text_11:
-# 499 "data/maps/Route102/scripts.pory"
+# 517 "data/maps/Route102/scripts.pory"
 	.string "Truly? That's most regrettable... I felt\n"
 	.string "we were quite close to our goal.\p"
 	.string "I appreciate your time nonetheless. If\n"
@@ -1921,12 +1960,12 @@ Route102Scientistfollowchat_Text_11:
 	.string "where we first met.$"
 
 Route102Scientistfollowchat_Text_12:
-# 516 "data/maps/Route102/scripts.pory"
+# 534 "data/maps/Route102/scripts.pory"
 	.string "Pray do not dispair. We shall find the\n"
 	.string "specimen in time.$"
 
 Route102ScientistNottoGreatCrater_Text_0:
-# 525 "data/maps/Route102/scripts.pory"
+# 543 "data/maps/Route102/scripts.pory"
 	.string "My young helper, this way is to the\n"
 	.string "Great Crater!\p"
 	.string "A novel habitat worthy of research, to\n"
@@ -1938,7 +1977,7 @@ Route102ScientistNottoGreatCrater_Text_0:
 	.string "thoroughly.$"
 
 Route102ScientistNottoPetalburg_Text_0:
-# 538 "data/maps/Route102/scripts.pory"
+# 556 "data/maps/Route102/scripts.pory"
 	.string "My young helper, this way is to\n"
 	.string "Petalburg City!\p"
 	.string "The chances to find our specimen there\n"
@@ -1948,7 +1987,7 @@ Route102ScientistNottoPetalburg_Text_0:
 	.string "thoroughly.$"
 
 Route102ScientistNottoOldale_Text_0:
-# 550 "data/maps/Route102/scripts.pory"
+# 568 "data/maps/Route102/scripts.pory"
 	.string "My young helper, this way is to Oldale\n"
 	.string "Town!\p"
 	.string "The chances to find our specimen there\n"
@@ -1958,142 +1997,142 @@ Route102ScientistNottoOldale_Text_0:
 	.string "thoroughly.$"
 
 Route102ConstructionShedSign_Text_0:
-# 561 "data/maps/Route102/scripts.pory"
+# 579 "data/maps/Route102/scripts.pory"
 	.string "Road 002 Construction Shed.\n"
 	.string "{COLOR RED}Authorized Personnel Only.$"
 
 Route102OldaleSign_Text_0:
-# 566 "data/maps/Route102/scripts.pory"
+# 584 "data/maps/Route102/scripts.pory"
 	.string "{RIGHT_ARROW} East - Oldale Town.$"
 
 Route102Wheelbarrow_Text_0:
-# 572 "data/maps/Route102/scripts.pory"
+# 590 "data/maps/Route102/scripts.pory"
 	.string "A wheelbarrow that's been left behind.$"
 
 Route102Excavator_Text_0:
-# 583 "data/maps/Route102/scripts.pory"
+# 601 "data/maps/Route102/scripts.pory"
 	.string "An excavating machine. The elements\n"
 	.string "have began to damage the paintjob.$"
 
 Route102Excavator_Text_1:
-# 587 "data/maps/Route102/scripts.pory"
+# 605 "data/maps/Route102/scripts.pory"
 	.string "This vehicle might have fuel... but this\n"
 	.string "is not the spot to scoop it from.$"
 
 Route102ExcavatorFuelScooper_Text_0:
-# 602 "data/maps/Route102/scripts.pory"
+# 620 "data/maps/Route102/scripts.pory"
 	.string "Already scoped fuel from this vehicle.\n"
 	.string "Its tank is empty.$"
 
 Route102ExcavatorFuelScooper_Text_1:
-# 610 "data/maps/Route102/scripts.pory"
+# 628 "data/maps/Route102/scripts.pory"
 	.string "This vehicle might have fuel... but the\n"
 	.string "{COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}'s tank is full!\p"
 	.string "I should take this to the manager of\n"
 	.string "{COLOR GREEN}Petalburg's Hardware Store.$"
 
 Route102ExcavatorFuelScooper_Text_2:
-# 615 "data/maps/Route102/scripts.pory"
+# 633 "data/maps/Route102/scripts.pory"
 	.string "This vehicle might have fuel...\n"
 	.string "Use the {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY}?$"
 
 Route102ExcavatorFuelScooper_Text_3:
-# 635 "data/maps/Route102/scripts.pory"
+# 653 "data/maps/Route102/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now a quarter\n"
 	.string "full!$"
 
 Route102ExcavatorFuelScooper_Text_4:
-# 639 "data/maps/Route102/scripts.pory"
+# 657 "data/maps/Route102/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now half full!$"
 
 Route102ExcavatorFuelScooper_Text_5:
-# 643 "data/maps/Route102/scripts.pory"
+# 661 "data/maps/Route102/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now three\n"
 	.string "quarters full!$"
 
 Route102ExcavatorFuelScooper_Text_6:
-# 648 "data/maps/Route102/scripts.pory"
+# 666 "data/maps/Route102/scripts.pory"
 	.string "The {COLOR GREEN}Fuel Scooper{COLOR DARK_GRAY} tank is now completely\n"
 	.string "full!$"
 
 Route102ExcavatorFuelScooper_Text_7:
-# 688 "data/maps/Route102/scripts.pory"
+# 706 "data/maps/Route102/scripts.pory"
 	.string "Two Trapinch were nestling under the\n"
 	.string "excavator!$"
 
 Route102ExcavatorFuelScooper_Text_8:
-# 692 "data/maps/Route102/scripts.pory"
+# 710 "data/maps/Route102/scripts.pory"
 	.string "Disturbed by the noise, they attack!$"
 
 Route102Bulldozer_Text_0:
-# 739 "data/maps/Route102/scripts.pory"
+# 757 "data/maps/Route102/scripts.pory"
 	.string "A bulldozer. There's no surrounding\n"
 	.string "tracks - must have been stil for some\l"
 	.string "time.$"
 
 Route102Bulldozer_Text_1:
-# 744 "data/maps/Route102/scripts.pory"
+# 762 "data/maps/Route102/scripts.pory"
 	.string "This vehicle might have fuel...\p"
 	.string "But there's no way to reach the fuel\n"
 	.string "cap and check.$"
 
 Route102Crane_Text_0:
-# 755 "data/maps/Route102/scripts.pory"
+# 773 "data/maps/Route102/scripts.pory"
 	.string "A mobile crane. It's somewhat sinked in\n"
 	.string "the sand.$"
 
 Route102Beams_Text_0:
-# 761 "data/maps/Route102/scripts.pory"
+# 779 "data/maps/Route102/scripts.pory"
 	.string "A tower of construction beams. A\n"
 	.string "promise undelivered.$"
 
 Route102CautionSign_Text_0:
-# 767 "data/maps/Route102/scripts.pory"
+# 785 "data/maps/Route102/scripts.pory"
 	.string "A caution sign. It serves no purpose\n"
 	.string "now.$"
 
 Route102Cactus_Text_0:
-# 773 "data/maps/Route102/scripts.pory"
+# 791 "data/maps/Route102/scripts.pory"
 	.string "A cactus. It seems to be thriving in the\n"
 	.string "arid route.$"
 
 Route102Asphalt_Text_0:
-# 779 "data/maps/Route102/scripts.pory"
+# 797 "data/maps/Route102/scripts.pory"
 	.string "Seems like some spilled asphalt that\n"
 	.string "has solidified.$"
 
 Route102ScammerApproach0_Text_0:
-# 790 "data/maps/Route102/scripts.pory"
+# 808 "data/maps/Route102/scripts.pory"
 	.string "Woah there friend! Where are you going\n"
 	.string "so fast?\p"
 	.string "Settle down, enjoy life a little!$"
 
 Route102ScammerIdle_Text_0:
-# 867 "data/maps/Route102/scripts.pory"
+# 885 "data/maps/Route102/scripts.pory"
 	.string "Say, what about a Rare Candy to\n"
 	.string "sweeten your day?\p"
 	.string "It'll make your Pokémon stronger! 500¥\n"
 	.string "each!$"
 
 Route102ScammerIdle_Text_1:
-# 871 "data/maps/Route102/scripts.pory"
+# 889 "data/maps/Route102/scripts.pory"
 	.string "Buy one$"
 
 Route102ScammerIdle_Text_2:
-# 871 "data/maps/Route102/scripts.pory"
+# 889 "data/maps/Route102/scripts.pory"
 	.string "Don't buy$"
 
 Route102ScammerIdle_Text_3:
-# 881 "data/maps/Route102/scripts.pory"
+# 899 "data/maps/Route102/scripts.pory"
 	.string "Thank you for your purchase - here you\n"
 	.string "go!$"
 
 Route102ScammerIdle_Text_4:
-# 883 "data/maps/Route102/scripts.pory"
+# 901 "data/maps/Route102/scripts.pory"
 	.string "Let me know how your Pokémon like it!$"
 
 Route102ScammerIdle_Text_5:
-# 894 "data/maps/Route102/scripts.pory"
+# 912 "data/maps/Route102/scripts.pory"
 	.string "What... you don't even have 500¥ on you\n"
 	.string "pal?\p"
 	.string "Sucks to be you! Hey, free advice: I\n"
@@ -2102,48 +2141,48 @@ Route102ScammerIdle_Text_5:
 	.string "Maybe you can get a job there!$"
 
 Route102ScammerIdle_Text_6:
-# 904 "data/maps/Route102/scripts.pory"
+# 922 "data/maps/Route102/scripts.pory"
 	.string "You're going to let this chance pass\n"
 	.string "by? Well... your loss!$"
 
 Route102ScammerIdle_Text_7:
-# 924 "data/maps/Route102/scripts.pory"
+# 942 "data/maps/Route102/scripts.pory"
 	.string "Hey hey, you changed your mind pal?\n"
 	.string "Candy is still only 500¥ each!$"
 
 Route102ScammerIdle_Text_8:
-# 930 "data/maps/Route102/scripts.pory"
+# 948 "data/maps/Route102/scripts.pory"
 	.string "You still have that candy on you eh?\n"
 	.string "Saving it for a special occassion?$"
 
 Route102ScammerIdle_Text_9:
-# 936 "data/maps/Route102/scripts.pory"
+# 954 "data/maps/Route102/scripts.pory"
 	.string "Hm? What's wrong? You look\n"
 	.string "disappointed.$"
 
 Route102ScammerIdle_Text_10:
-# 937 "data/maps/Route102/scripts.pory"
+# 955 "data/maps/Route102/scripts.pory"
 	.string "You're a scammer!$"
 
 Route102ScammerIdle_Text_11:
-# 937 "data/maps/Route102/scripts.pory"
+# 955 "data/maps/Route102/scripts.pory"
 	.string "It's nothing$"
 
 Route102ScammerIdle_Text_12:
-# 940 "data/maps/Route102/scripts.pory"
+# 958 "data/maps/Route102/scripts.pory"
 	.string "Woah there pal - that's some serious\n"
 	.string "accusation! What do you mean!?$"
 
 Route102ScammerIdle_Text_13:
-# 941 "data/maps/Route102/scripts.pory"
+# 959 "data/maps/Route102/scripts.pory"
 	.string "It only healed 1 HP$"
 
 Route102ScammerIdle_Text_14:
-# 941 "data/maps/Route102/scripts.pory"
+# 959 "data/maps/Route102/scripts.pory"
 	.string "Forget about it$"
 
 Route102ScammerIdle_Text_15:
-# 943 "data/maps/Route102/scripts.pory"
+# 961 "data/maps/Route102/scripts.pory"
 	.string "1 HP? And what is an “HP” exactly?\n"
 	.string "What? “Health Points” you say?\p"
 	.string "Listen kid, I don't have the foggiest of\n"
@@ -2158,50 +2197,50 @@ Route102ScammerIdle_Text_15:
 	.string "candies!$"
 
 Route102ScammerIdle_Text_16:
-# 953 "data/maps/Route102/scripts.pory"
+# 971 "data/maps/Route102/scripts.pory"
 	.string "Bah, stop messing around, I have no time\n"
 	.string "for jokes!$"
 
 Route102ScammerIdle_Text_17:
-# 960 "data/maps/Route102/scripts.pory"
+# 978 "data/maps/Route102/scripts.pory"
 	.string "Well, then be on your way. I'm on the\n"
 	.string "lookout for customers!$"
 
 Route102ScammerIdle_Text_18:
-# 968 "data/maps/Route102/scripts.pory"
+# 986 "data/maps/Route102/scripts.pory"
 	.string "You slandered my candies and my\n"
 	.string "honesty, so I don't want to do more\l"
 	.string "business with you.\p"
 	.string "That includes refunds!$"
 
 ConstructionWorkerM102_Intro::
-# 252 "data/maps/Route102/scripts.pory"
+# 255 "data/maps/Route102/scripts.pory"
 	.string "I wanted to buy my son a Turtwig for his \nbirthday...\pAnd a con artist sold me a Trapinch\ndisguised as a Turtwig!\pLet me see if it can at least fight!$"
 
 ConstructionWorkerM102_Outro::
-# 256 "data/maps/Route102/scripts.pory"
+# 259 "data/maps/Route102/scripts.pory"
 	.string "Guess that's a no...$"
 
 ConstructionWorkerM102_Intro2::
-# 259 "data/maps/Route102/scripts.pory"
+# 262 "data/maps/Route102/scripts.pory"
 	.string "There you are - I've been preparing\nmy counterattack! CHAAARGE!$"
 
 ConstructionWorkerM102_Outro2::
-# 262 "data/maps/Route102/scripts.pory"
+# 265 "data/maps/Route102/scripts.pory"
 	.string "... I surrender. Again.$"
 
 ConstructionWorkerF102_Intro::
-# 298 "data/maps/Route102/scripts.pory"
+# 301 "data/maps/Route102/scripts.pory"
 	.string "Another day with nothing to do... just\nwhen is construction resuming!? \pPlease battle me, or I'll die of\nboredom!$"
 
 ConstructionWorkerF102_Outro::
-# 302 "data/maps/Route102/scripts.pory"
+# 305 "data/maps/Route102/scripts.pory"
 	.string "Well, that was some short-lived fun.\nCouldn't you beat me more slowly?$"
 
 ConstructionWorkerF102_Intro2::
-# 305 "data/maps/Route102/scripts.pory"
+# 308 "data/maps/Route102/scripts.pory"
 	.string "There you are - I've been preparing\nmy counterattack! CHAAARGE!$"
 
 ConstructionWorkerF102_Outro2::
-# 308 "data/maps/Route102/scripts.pory"
+# 311 "data/maps/Route102/scripts.pory"
 	.string "... I surrender. Again.$"

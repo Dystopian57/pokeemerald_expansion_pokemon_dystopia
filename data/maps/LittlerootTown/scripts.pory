@@ -2078,7 +2078,7 @@ releaseall
 
 script Littleroot_Bycicle {
 lock
-msgbox (format("It's a rusty Mach bike. It has seen better days."))
+msgbox (format("It's a rusty Mach bike. The brand name “RYDEL BIKES” is printed all over the frame."))
 releaseall
 }
 

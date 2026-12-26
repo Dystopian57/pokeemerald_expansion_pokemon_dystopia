@@ -144,8 +144,8 @@
 #define VAR_FLASHBACK_DREAM                              0x407D // Unused Var
 #define VAR_FLASHBACK_WAKEUPLOCATION                     0x407E // Unused Var
 #define VAR_HARBORDELIVEREDBOXCOUNT                               0x407F // Unused Var
-#define VAR_HARBORCANTEXITWITHTROLLEY                               0x4080 // Unused Var
-#define VAR_ROUTE134_STATE                               0x4081 // Unused Var
+#define VAR_HARBORCANTEXITDURINGCARGOQUEST                               0x4080 // Unused Var
+#define VAR_PLAYERREFLEXES                               0x4081 // Unused Var
 #define VAR_LITTLEROOT_HOUSES_STATE_MAY                  0x4082
 #define VAR_PETALBURG_PHASE                                0x4083 // Unused Var
 #define VAR_BIRCH_LAB_STATE                              0x4084

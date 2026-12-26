@@ -5333,8 +5333,9 @@ Littleroot_Boxpillar_Text_0:
 
 Littleroot_Bycicle_Text_0:
 # 2081 "data/maps/LittlerootTown/scripts.pory"
-	.string "It's a rusty Mach bike. It has seen\n"
-	.string "better days.$"
+	.string "It's a rusty Mach bike. The brand name\n"
+	.string "“RYDEL BIKES” is printed all over the\l"
+	.string "frame.$"
 
 Littleroot_Car_Text_0:
 # 2089 "data/maps/LittlerootTown/scripts.pory"

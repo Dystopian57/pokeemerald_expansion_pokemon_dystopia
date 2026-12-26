@@ -1583,145 +1583,181 @@ BookshelfDLC::
 	return
 
 
-HangerDLC::
+BluksofWrathPassage::
 # 894 "data/maps/DLC/scripts.pory"
 	lock
 # 895 "data/maps/DLC/scripts.pory"
-	msgbox HangerDLC_Text_0
+	msgbox BluksofWrathPassage_Text_0
 # 896 "data/maps/DLC/scripts.pory"
+	helpwindow HELP_GRAPES_OF_WRATH_ONE
+# 897 "data/maps/DLC/scripts.pory"
+	msgbox BluksofWrathPassage_Text_1
+# 899 "data/maps/DLC/scripts.pory"
+	dynmultichoice 0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE, LittleKidDLC_Text_2, LittleKidDLC_Text_3
+# 901 "data/maps/DLC/scripts.pory"
+	compare VAR_RESULT, 0
+	goto_if_eq BluksofWrathPassage_2
+BluksofWrathPassage_1:
+# 905 "data/maps/DLC/scripts.pory"
+	compare VAR_RESULT, 1
+	goto_if_eq BluksofWrathPassage_5
+BluksofWrathPassage_4:
+# 909 "data/maps/DLC/scripts.pory"
+	releaseall
+	return
+
+BluksofWrathPassage_2:
+# 902 "data/maps/DLC/scripts.pory"
+	helpwindow HELP_GRAPES_OF_WRATH_TWO
+# 903 "data/maps/DLC/scripts.pory"
+	msgbox BluksofWrathPassage_Text_2
+	goto BluksofWrathPassage_1
+
+BluksofWrathPassage_5:
+# 906 "data/maps/DLC/scripts.pory"
+	release
+	goto BluksofWrathPassage_4
+
+
+HangerDLC::
+# 913 "data/maps/DLC/scripts.pory"
+	lock
+# 914 "data/maps/DLC/scripts.pory"
+	msgbox HangerDLC_Text_0
+# 915 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 
 BookPileDLC::
-# 901 "data/maps/DLC/scripts.pory"
+# 920 "data/maps/DLC/scripts.pory"
 	lock
-# 902 "data/maps/DLC/scripts.pory"
+# 921 "data/maps/DLC/scripts.pory"
 	msgbox BookPileDLC_Text_0
-# 903 "data/maps/DLC/scripts.pory"
+# 922 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 
 MauvillePosterDLC::
-# 907 "data/maps/DLC/scripts.pory"
+# 926 "data/maps/DLC/scripts.pory"
 	lock
-# 908 "data/maps/DLC/scripts.pory"
+# 927 "data/maps/DLC/scripts.pory"
 	msgbox MauvillePosterDLC_Text_0
-# 910 "data/maps/DLC/scripts.pory"
+# 929 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 
 TVDLC::
-# 914 "data/maps/DLC/scripts.pory"
+# 933 "data/maps/DLC/scripts.pory"
 	lock
-# 915 "data/maps/DLC/scripts.pory"
+# 934 "data/maps/DLC/scripts.pory"
 	msgbox TVDLC_Text_0
-# 919 "data/maps/DLC/scripts.pory"
+# 938 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 
 DLCSealedBox::
-# 923 "data/maps/DLC/scripts.pory"
+# 942 "data/maps/DLC/scripts.pory"
 	lockall
-# 924 "data/maps/DLC/scripts.pory"
+# 943 "data/maps/DLC/scripts.pory"
 	msgbox DLCSealedBox_Text_0
-# 925 "data/maps/DLC/scripts.pory"
+# 944 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 
 MoneyTipBook::
-# 930 "data/maps/DLC/scripts.pory"
+# 949 "data/maps/DLC/scripts.pory"
 	lock
-# 931 "data/maps/DLC/scripts.pory"
+# 950 "data/maps/DLC/scripts.pory"
 	showmonpic SPECIES_BASCULIN_BLUE_STRIPED, 10, 3
-# 932 "data/maps/DLC/scripts.pory"
+# 951 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_0
-# 933 "data/maps/DLC/scripts.pory"
+# 952 "data/maps/DLC/scripts.pory"
 moneychapterselection:
-# 934 "data/maps/DLC/scripts.pory"
+# 953 "data/maps/DLC/scripts.pory"
 	showmonpic SPECIES_BASCULIN_BLUE_STRIPED, 10, 3
-# 936 "data/maps/DLC/scripts.pory"
+# 955 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_1
-# 937 "data/maps/DLC/scripts.pory"
+# 956 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	dynmultichoice 0, 0, TRUE, 6, 0, DYN_MULTICHOICE_CB_NONE, MoneyTipBook_Text_2, MoneyTipBook_Text_3, MoneyTipBook_Text_4, MoneyTipBook_Text_5, MoneyTipBook_Text_6, MoneyTipBook_Text_7
-# 941 "data/maps/DLC/scripts.pory"
+# 960 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 0
 	goto_if_eq MoneyTipBook_2
 MoneyTipBook_1:
-# 951 "data/maps/DLC/scripts.pory"
+# 970 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 1
 	goto_if_eq MoneyTipBook_5
 MoneyTipBook_4:
-# 964 "data/maps/DLC/scripts.pory"
+# 983 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 2
 	goto_if_eq MoneyTipBook_8
 MoneyTipBook_7:
-# 975 "data/maps/DLC/scripts.pory"
+# 994 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 3
 	goto_if_eq MoneyTipBook_11
 MoneyTipBook_10:
-# 985 "data/maps/DLC/scripts.pory"
+# 1004 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 4
 	goto_if_eq MoneyTipBook_14
 MoneyTipBook_13:
-# 997 "data/maps/DLC/scripts.pory"
+# 1016 "data/maps/DLC/scripts.pory"
 	compare VAR_RESULT, 5
 	goto_if_eq MoneyTipBook_17
 MoneyTipBook_16:
-# 999 "data/maps/DLC/scripts.pory"
+# 1018 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 1000 "data/maps/DLC/scripts.pory"
+# 1019 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 MoneyTipBook_2:
-# 942 "data/maps/DLC/scripts.pory"
+# 961 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 943 "data/maps/DLC/scripts.pory"
+# 962 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_8
-# 948 "data/maps/DLC/scripts.pory"
+# 967 "data/maps/DLC/scripts.pory"
 	goto moneychapterselection
 	goto MoneyTipBook_1
 
 MoneyTipBook_5:
-# 952 "data/maps/DLC/scripts.pory"
+# 971 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 953 "data/maps/DLC/scripts.pory"
+# 972 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_9
-# 961 "data/maps/DLC/scripts.pory"
+# 980 "data/maps/DLC/scripts.pory"
 	goto moneychapterselection
 	goto MoneyTipBook_4
 
 MoneyTipBook_8:
-# 965 "data/maps/DLC/scripts.pory"
+# 984 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 966 "data/maps/DLC/scripts.pory"
+# 985 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_10
-# 972 "data/maps/DLC/scripts.pory"
+# 991 "data/maps/DLC/scripts.pory"
 	goto moneychapterselection
 	goto MoneyTipBook_7
 
 MoneyTipBook_11:
-# 976 "data/maps/DLC/scripts.pory"
+# 995 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 977 "data/maps/DLC/scripts.pory"
+# 996 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_11
-# 982 "data/maps/DLC/scripts.pory"
+# 1001 "data/maps/DLC/scripts.pory"
 	goto moneychapterselection
 	goto MoneyTipBook_10
 
 MoneyTipBook_14:
-# 986 "data/maps/DLC/scripts.pory"
+# 1005 "data/maps/DLC/scripts.pory"
 	hidemonpic
-# 987 "data/maps/DLC/scripts.pory"
+# 1006 "data/maps/DLC/scripts.pory"
 	msgbox MoneyTipBook_Text_12
-# 994 "data/maps/DLC/scripts.pory"
+# 1013 "data/maps/DLC/scripts.pory"
 	goto moneychapterselection
 	goto MoneyTipBook_13
 
@@ -1730,23 +1766,23 @@ MoneyTipBook_17:
 
 
 DLCTrashBin::
-# 1005 "data/maps/DLC/scripts.pory"
+# 1024 "data/maps/DLC/scripts.pory"
 	lock
-# 1006 "data/maps/DLC/scripts.pory"
+# 1025 "data/maps/DLC/scripts.pory"
 	goto_if_unset FLAG_ITEM_DLC_TRASHBIN, DLCTrashBin_2
-# 1013 "data/maps/DLC/scripts.pory"
+# 1032 "data/maps/DLC/scripts.pory"
 	msgbox DLCTrashBin_Text_1
 DLCTrashBin_1:
-# 1014 "data/maps/DLC/scripts.pory"
+# 1033 "data/maps/DLC/scripts.pory"
 	releaseall
 	return
 
 DLCTrashBin_2:
-# 1009 "data/maps/DLC/scripts.pory"
+# 1028 "data/maps/DLC/scripts.pory"
 	msgbox DLCTrashBin_Text_0
-# 1010 "data/maps/DLC/scripts.pory"
+# 1029 "data/maps/DLC/scripts.pory"
 	givedecoration DECOR_WYNAUT_DOLL
-# 1011 "data/maps/DLC/scripts.pory"
+# 1030 "data/maps/DLC/scripts.pory"
 	setflag FLAG_ITEM_DLC_TRASHBIN
 	goto DLCTrashBin_1
 
@@ -2573,23 +2609,37 @@ BookshelfDLC_Text_0:
 	.string "It's full of books and magazines\n"
 	.string "published by Devon Co.$"
 
-HangerDLC_Text_0:
+BluksofWrathPassage_Text_0:
 # 895 "data/maps/DLC/scripts.pory"
+	.string "A novel on the shelf seems interesting.\n"
+	.string "{PLAYER} opens it on a random page...$"
+
+BluksofWrathPassage_Text_1:
+# 897 "data/maps/DLC/scripts.pory"
+	.string "Keep reading?$"
+
+BluksofWrathPassage_Text_2:
+# 903 "data/maps/DLC/scripts.pory"
+	.string "{PLAYER} puts the book back in the\n"
+	.string "shelf. Should get going.$"
+
+HangerDLC_Text_0:
+# 914 "data/maps/DLC/scripts.pory"
 	.string "It's just a bunch of hanged clothes.$"
 
 BookPileDLC_Text_0:
-# 902 "data/maps/DLC/scripts.pory"
+# 921 "data/maps/DLC/scripts.pory"
 	.string "A pile of textbooks about Safemon.$"
 
 MauvillePosterDLC_Text_0:
-# 908 "data/maps/DLC/scripts.pory"
+# 927 "data/maps/DLC/scripts.pory"
 	.string "Finished using the PC? Turn it off, and\n"
 	.string "save electricity!\p"
 	.string "Let's take care of Hoenn together.\n"
 	.string "{COLOR BLUE}New Mauville Nuclear Plant.{COLOR DARK_GRAY}$"
 
 TVDLC_Text_0:
-# 915 "data/maps/DLC/scripts.pory"
+# 934 "data/maps/DLC/scripts.pory"
 	.string "The TV is playing a documentary on\n"
 	.string "Safemon on a loop.\p"
 	.string "“Before leaving Devon laboratories, all\n"
@@ -2601,44 +2651,44 @@ TVDLC_Text_0:
 	.string "“Change can be dangerous!”$"
 
 DLCSealedBox_Text_0:
-# 924 "data/maps/DLC/scripts.pory"
+# 943 "data/maps/DLC/scripts.pory"
 	.string "It's a sealed box. Better not to open it.$"
 
 MoneyTipBook_Text_0:
-# 932 "data/maps/DLC/scripts.pory"
+# 951 "data/maps/DLC/scripts.pory"
 	.string "The book cover reads: “Money, Post-war\n"
 	.string "Hoenn and You.”$"
 
 MoneyTipBook_Text_1:
-# 936 "data/maps/DLC/scripts.pory"
+# 955 "data/maps/DLC/scripts.pory"
 	.string "Which chapter to read?$"
 
 MoneyTipBook_Text_2:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "1) Devon Relief$"
 
 MoneyTipBook_Text_3:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "2) Foraging$"
 
 MoneyTipBook_Text_4:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "3) Object Spotter$"
 
 MoneyTipBook_Text_5:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "4) Borrowing?$"
 
 MoneyTipBook_Text_6:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "5) Pawning and Gambling$"
 
 MoneyTipBook_Text_7:
-# 938 "data/maps/DLC/scripts.pory"
+# 957 "data/maps/DLC/scripts.pory"
 	.string "None$"
 
 MoneyTipBook_Text_8:
-# 943 "data/maps/DLC/scripts.pory"
+# 962 "data/maps/DLC/scripts.pory"
 	.string "If you're reading this, it must be for\n"
 	.string "one reason only. You are BROKE.\p"
 	.string "Don't worry, I've been there. In the\n"
@@ -2651,7 +2701,7 @@ MoneyTipBook_Text_8:
 	.string "It won't be much, but it's a start.$"
 
 MoneyTipBook_Text_9:
-# 953 "data/maps/DLC/scripts.pory"
+# 972 "data/maps/DLC/scripts.pory"
 	.string "Mother nature does not provide as much\n"
 	.string "as it used to, but with some luck, it\l"
 	.string "won't be drained dry by the time you\l"
@@ -2671,7 +2721,7 @@ MoneyTipBook_Text_9:
 	.string "bad girls for a fortune!$"
 
 MoneyTipBook_Text_10:
-# 966 "data/maps/DLC/scripts.pory"
+# 985 "data/maps/DLC/scripts.pory"
 	.string "Now this is where the real money flows\n"
 	.string "in!\p"
 	.string "It's only been a year since the war, and\n"
@@ -2690,7 +2740,7 @@ MoneyTipBook_Text_10:
 	.string "investment!$"
 
 MoneyTipBook_Text_11:
-# 977 "data/maps/DLC/scripts.pory"
+# 996 "data/maps/DLC/scripts.pory"
 	.string "If you're reading this far, you must be\n"
 	.string "a greedy bastard. And I like that.\p"
 	.string "Sadly, you can only get so far playing\n"
@@ -2705,7 +2755,7 @@ MoneyTipBook_Text_11:
 	.string "So whatever you do, do NOT... {COLOR LIGHT_GRAY}{SHADOW WHITE}not{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY} do it...!$"
 
 MoneyTipBook_Text_12:
-# 987 "data/maps/DLC/scripts.pory"
+# 1006 "data/maps/DLC/scripts.pory"
 	.string "Be warned - this last money-making\n"
 	.string "method is only for the boldest of the\l"
 	.string "bold.\p"
@@ -2731,10 +2781,10 @@ MoneyTipBook_Text_12:
 	.string "that's a loser's mentality.$"
 
 DLCTrashBin_Text_0:
-# 1009 "data/maps/DLC/scripts.pory"
+# 1028 "data/maps/DLC/scripts.pory"
 	.string "Seems like someone has discarded some\n"
 	.string "books...$"
 
 DLCTrashBin_Text_1:
-# 1013 "data/maps/DLC/scripts.pory"
+# 1032 "data/maps/DLC/scripts.pory"
 	.string "The trash can is empty.$"

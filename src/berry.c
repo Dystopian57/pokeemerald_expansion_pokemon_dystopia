@@ -2220,6 +2220,11 @@ void Bag_ChooseScrapMaterial(void)
     SetMainCallback2(CB2_ChooseScrapMaterial);
 }
 
+void Bag_ChooseForkliftKey(void)
+{
+    SetMainCallback2(CB2_ChooseForkliftKey);
+}
+
 void ObjectEventInteractionPlantBerryTree(void)
 {
     u8 berry = ItemIdToBerryType(gSpecialVar_ItemId);

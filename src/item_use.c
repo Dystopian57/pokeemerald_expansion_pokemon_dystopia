@@ -63,7 +63,7 @@ static void CheckForHiddenItemsInMapConnection(u8);
 static void Task_OpenRegisteredPokeblockCase(u8);
 static void Task_AccessPokemonBoxLink(u8);
 //static void ItemUseOutOfBattle_Wristwatch(void); //NEW
-static void ItemUseOnFieldCB_Bike(u8);
+void ItemUseOnFieldCB_Bike(u8);
 static void ItemUseOnFieldCB_Rod(u8);
 static void ItemUseOnFieldCB_Itemfinder(u8);
 static void ItemUseOnFieldCB_Berry(u8);
@@ -299,7 +299,7 @@ void ItemUseOutOfBattle_Bike(u8 taskId)
     }
 }
 
-static void ItemUseOnFieldCB_Bike(u8 taskId)
+void ItemUseOnFieldCB_Bike(u8 taskId)
 {
     if (GetItemSecondaryId(gSpecialVar_ItemId) == MACH_BIKE)
         GetOnOffBike(PLAYER_AVATAR_FLAG_MACH_BIKE);

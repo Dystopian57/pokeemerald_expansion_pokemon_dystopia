@@ -221,6 +221,7 @@ static void ConfirmSell(u8);
 static void CancelSell(u8);
 static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId);
 static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId);
+static void Task_FadeAndCloseBagMenuIfForkliftKey(u8 taskId);
 
 static const u8 sText_Var1CantBeHeldHere[] = _("The {STR_VAR_1} can't be held\nhere.");
 static const u8 sText_DepositHowManyVar1[] = _("Deposit how many\n{STR_VAR_1}?");
@@ -391,6 +392,7 @@ static const TaskFunc sContextMenuFuncs[] = {
     [ITEMMENULOCATION_PCBOX] =                  Task_ItemContext_GiveToPC,
     [ITEMMENULOCATION_BERRY_TREE_MULCH] =       Task_FadeAndCloseBagMenuIfMulch,
     [ITEMMENULOCATION_SCRAP_MATERIAL] =       Task_FadeAndCloseBagMenuIfScrapMaterial,
+    [ITEMMENULOCATION_FORKLIFT] =       Task_FadeAndCloseBagMenuIfForkliftKey,
     [ITEMMENULOCATION_CRAFTING] =               Task_ItemContext_Craft,
 };
 
@@ -649,6 +651,11 @@ void CB2_ChooseScrapMaterial(void)
     GoToBagMenu(ITEMMENULOCATION_SCRAP_MATERIAL, POCKET_ITEMS, CB2_ReturnToFieldContinueScript);
 }
 
+void CB2_ChooseForkliftKey(void)
+{
+    GoToBagMenu(ITEMMENULOCATION_FORKLIFT, POCKET_KEY_ITEMS, CB2_ReturnToFieldContinueScript);
+}
+
 // Choosing berry for Berry Blender or Berry Crush
 void ChooseBerryForMachine(MainCallback exitCallback)
 {
@@ -702,9 +709,10 @@ void GoToBagMenu(u8 location, u8 pocket, MainCallback exitCallback)
             gBagPosition.pocket = pocket;
         if (gBagPosition.location == ITEMMENULOCATION_BERRY_TREE ||
             gBagPosition.location == ITEMMENULOCATION_BERRY_BLENDER_CRUSH ||
-            gBagPosition.location == ITEMMENULOCATION_SCRAP_MATERIAL ||
+            //gBagPosition.location == ITEMMENULOCATION_FORKLIFT ||
             gBagPosition.location == ITEMMENULOCATION_BERRY_TREE_MULCH)
             gBagMenu->pocketSwitchDisabled = TRUE;
+            
         gBagMenu->newScreenCallback = NULL;
         gBagMenu->toSwapPos = NOT_SWAPPING;
         gBagMenu->pocketScrollArrowsTask = TASK_NONE;
@@ -1170,6 +1178,24 @@ static void Task_FadeAndCloseBagMenuIfMulch(u8 taskId)
     }
     DisplayDadsAdviceCannotUseItemMessage(taskId, FALSE);
 }
+
+
+
+static void Task_FadeAndCloseBagMenuIfForkliftKey(u8 taskId)
+{
+    if (gSpecialVar_ItemId == ITEM_ACRO_BIKE)
+    {
+        //RemoveBagItem(gSpecialVar_ItemId, 1);
+        PlaySE (SE_VEND);
+        ShakeBagSprite();
+        Task_FadeAndCloseBagMenu(taskId);
+        return;
+    }
+
+    DisplayDadsAdviceCannotUseItemMessage(taskId, FALSE);
+
+}
+
 
 static void Task_FadeAndCloseBagMenuIfScrapMaterial(u8 taskId)
 {

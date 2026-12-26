@@ -1346,7 +1346,28 @@ static const struct CraftRecipeList gCraftRecipes[ITEMS_COUNT] =
         .count = 1,
     },
 
+    [ITEM_STEELIUM_Z] = //FORKLIFT REPAIR QUIT
+    {
+        .recipes = (const struct CraftRecipe[])
+        {
+            {
+                .pattern =
+                {
+                    {ITEM_BLUE_SHARD, ITEM_BLUE_SHARD, ITEM_BLUE_SHARD},
+                    {ITEM_RED_SHARD, ITEM_RED_SHARD, ITEM_YELLOW_SHARD},
+                },
+                .resultQuantity = 1,
+                .unlockFlag = forkliftrepairkitrecipe,
+                //.unlockFlag = FLAG_ITEM_ROUTE_102_POTION,
+            },
+
+        },
+        .count = 1,
+    },
+
 };
+
+
 
 static const u16 gCraftRecipeCount = ARRAY_COUNT(gCraftRecipes);
 

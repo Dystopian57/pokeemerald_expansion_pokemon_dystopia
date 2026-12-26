@@ -7,7 +7,7 @@
   "requires_flash": false,
   "weather": "WEATHER_NONE",
   "map_type": "MAP_TYPE_NONE",
-  "allow_cycling": false,
+  "allow_cycling": true,
   "allow_escaping": false,
   "allow_running": true,
   "show_map_name": true,
@@ -137,7 +137,7 @@
     },
     {
       "graphics_id": "OBJ_EVENT_GFX_SMALLWHITEBOX",
-      "x": 2,
+      "x": 0,
       "y": 22,
       "elevation": 0,
       "movement_type": "MOVEMENT_TYPE_NONE",
@@ -199,6 +199,19 @@
       "trainer_sight_or_berry_tree_id": "0",
       "script": "RebelHarborLoadBox2",
       "flag": "rebelharborboxs"
+    },
+    {
+      "graphics_id": "OBJ_EVENT_GFX_BIG_RHYDON_DOLL",
+      "x": 7,
+      "y": 23,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "RebelHarborCargoBayForklift",
+      "flag": "harborforklift"
     }
   ],
   "warp_events": [
@@ -229,6 +242,13 @@
       "elevation": 0,
       "dest_map": "MAP_PETALBURG_BEACH",
       "dest_warp_id": "8"
+    },
+    {
+      "x": 7,
+      "y": 22,
+      "elevation": 0,
+      "dest_map": "MAP_REBEL_HARBOUR_CARGO_BAY",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [
@@ -237,36 +257,54 @@
       "x": 1,
       "y": 18,
       "elevation": 0,
-      "var": "VAR_HARBORCANTEXITWITHTROLLEY",
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
       "var_value": "1",
-      "script": "RebelHarborCartQuestPlayerLeaves"
+      "script": "RebelHarborCartQuestPlayerLeavesLeft"
     },
     {
       "type": "trigger",
       "x": 1,
       "y": 19,
       "elevation": 0,
-      "var": "VAR_HARBORCANTEXITWITHTROLLEY",
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
       "var_value": "1",
-      "script": "RebelHarborCartQuestPlayerLeaves"
+      "script": "RebelHarborCartQuestPlayerLeavesLeft"
     },
     {
       "type": "trigger",
       "x": 0,
       "y": 20,
       "elevation": 0,
-      "var": "VAR_HARBORCANTEXITWITHTROLLEY",
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
       "var_value": "1",
-      "script": "RebelHarborCartQuestPlayerLeaves"
+      "script": "RebelHarborCartQuestPlayerLeavesLeft"
     },
     {
       "type": "trigger",
       "x": 0,
       "y": 17,
       "elevation": 0,
-      "var": "VAR_HARBORCANTEXITWITHTROLLEY",
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
       "var_value": "1",
-      "script": "RebelHarborCartQuestPlayerLeaves"
+      "script": "RebelHarborCartQuestPlayerLeavesLeft"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 18,
+      "elevation": 0,
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
+      "var_value": "1",
+      "script": "RebelHarborCartQuestPlayerLeavesRight"
+    },
+    {
+      "type": "trigger",
+      "x": 9,
+      "y": 19,
+      "elevation": 0,
+      "var": "VAR_HARBORCANTEXITDURINGCARGOQUEST",
+      "var_value": "1",
+      "script": "RebelHarborCartQuestPlayerLeavesRight"
     }
   ],
   "bg_events": [
@@ -277,14 +315,6 @@
       "elevation": 0,
       "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
       "script": "RebelHarborCargoBaySign"
-    },
-    {
-      "type": "sign",
-      "x": 1,
-      "y": 22,
-      "elevation": 0,
-      "player_facing_dir": "BG_EVENT_PLAYER_FACING_ANY",
-      "script": "RebelHarborCargoBayForklift"
     }
   ]
 }

@@ -400,6 +400,8 @@ gSpecials::
 	def_special IsFavorLadyThresholdMet
 	def_special FavorLadyGetPrize
 	def_special SwitchCharacters
+	def_special GetOnOffBike
+	def_special ItemUseOnFieldCB_Bike
 	def_special SetFavorLadyState_Complete
 	def_special GetQuizLadyState
 	def_special GetQuizAuthor
@@ -561,6 +563,7 @@ gSpecials::
 	def_special PlayerHasScrapMaterial
 	def_special Bag_ChooseMulch
 	def_special Bag_ChooseScrapMaterial
+	def_special Bag_ChooseForkliftKey
 	def_special ObjectEventInteractionApplyMulch
 	def_special ObjectEventInteractionPullBerryWeed
 	def_special ObjectEventInteractionClearBerryPests

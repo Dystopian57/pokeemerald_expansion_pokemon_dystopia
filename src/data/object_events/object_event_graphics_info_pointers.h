@@ -350,6 +350,7 @@ extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_musashi;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_ventfan;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_moneybags;
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_backpack;
+extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_maleforklift;
 
 // Begin pokemon event objects
 extern const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_PokeBall;
@@ -714,6 +715,7 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_MONEYBAGS] =                  &gObjectEventGraphicsInfo_moneybags,
     [OBJ_EVENT_GFX_MUSASHI] =                  &gObjectEventGraphicsInfo_musashi,
     [OBJ_EVENT_GFX_BACKPACK] =                  &gObjectEventGraphicsInfo_backpack,
+    [OBJ_EVENT_GFX_MALEFORKLIFT] =                  &gObjectEventGraphicsInfo_maleforklift,
 };
 
 const struct ObjectEventGraphicsInfo *const gMauvilleOldManGraphicsInfoPointers[] = {

@@ -135,6 +135,81 @@ script JimmyMcGligarSewersIdle {
         }
 
         startJimmyStoreidle:
+
+			if (checkitem (ITEM_HEART_SCALE, 1)  == TRUE)
+			{
+            playse (SE_PIN)
+            applymovement (5, moves (emote_exclamation_mark))
+            waitmovement (5)
+
+            if (!flag(JimmySpicyMagTradeIntro))
+
+            {  
+
+            msgbox(format("Wait a minute... is that a Spicy Magazine I see sticking out your bag?
+            \pAnd it's a rare one to boot... an issue of “Jotho Lasses”!\pThe DLCs have banned
+            these on account of being “unsafe”... bah!
+            \pI'm a collector of… rare prints like these. Would you part with it for 1000¥?")) }
+
+            else {
+            msgbox(format("I see you have a Spicy Magazine on you... can I have it for 1000¥?"))
+            }
+
+		    dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+            "Yes",
+            "No")
+
+                if (var(VAR_RESULT) == 1) {
+                msgbox(format("Grr... you're a good bargainer. How about 3000¥? Last offer!"))
+
+                    dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+                    "Yes",
+                    "No")
+                        if (var(VAR_RESULT) == 0) {
+                        showmoneybox (18, 0)
+                        msgbox(format("Excellent! Pleasure doing business with you!"))
+                        addmoney (3000)
+                        updatemoneybox
+                        playse (SE_SHOP)
+                        waitse
+                        hidemoneybox
+                        removeitem (ITEM_HEART_SCALE)
+
+                        if (!flag(JimmySpicyMagTradeIntro))
+
+                        { 
+                        msgbox(format("Now, don't you go thinking ill of me...
+                        \pYou know how hard it is to bring a lady home, living in the sewers!?
+                        \pOf course, this is temporary... I'm just saving for my Devon
+                        Breeder license.
+                        \pThen I'll have as much fun as the parents of these eggs! He-he-he..."))
+                         }
+
+                        msgbox(format("If you find any more of these, I'll get them off
+                        your hands! Now..."))
+                        }
+
+                        if (var(VAR_RESULT) == 1) {
+                        msgbox(format("Grr... well, I can't spend anymore on this.
+                        \pKeep it to yourself, then! I guess you're at that age."))
+                        }
+                }
+
+                if (var(VAR_RESULT) == 0) {
+                showmoneybox (18, 0)
+                msgbox(format("Excellent! Pleasure doing business with you!"))
+				addmoney (1000)
+                updatemoneybox
+				playse (SE_SHOP)
+				waitse
+				hidemoneybox
+                removeitem (ITEM_HEART_SCALE)
+                }
+                
+            msgbox(format("Well, with that out of the way..."))
+
+            }
+
         msgbox(format("Welcome to Jimmy's Egg Store - Where Happiness Hatches!
         \pWhat can I do for you, oh dear customer?"))
 
@@ -326,6 +401,32 @@ script JimmyMcGligarSewersIdle {
         closemessage
 
         fadescreenswapbuffers (FADE_TO_BLACK)
+
+
+            if (!flag(BADGEBOOSTSPEED))
+            {
+            addvar (VAR_PLAYERREFLEXES, +1)
+            }
+
+        if(var(VAR_PLAYERREFLEXES) == 5){
+
+            addvar (VAR_PLAYERREFLEXES, +1)
+
+            msgbox(format("{COLOR GREEN}After playing games over time, {PLAYER}'s reflexes have improved"))
+			playfanfare (MUS_OBTAIN_B_POINTS)
+			setflag (BADGEBOOSTSPEED)
+
+            checkplayergender
+            if(var(VAR_RESULT) == MALE){
+            msgbox(format("{COLOR GREEN}{PLAYER} can command his Pokémon quicker now! Their speed will
+            be increased slightly in battle."))                
+            }
+
+            if(var(VAR_RESULT) == FEMALE){
+            msgbox(format("{COLOR GREEN}{PLAYER} can command her Pokémon quicker now! Their speed will
+            be increased slightly in battle."))                 
+            }
+        }
 
         //hide decorations to make room for thimbleregg
         setflag (thimbleregghideobjects)

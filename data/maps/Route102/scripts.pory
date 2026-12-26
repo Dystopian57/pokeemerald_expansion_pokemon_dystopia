@@ -139,6 +139,9 @@ script Route102MapscriptBundle {
 		case 10: goto (Route102Shade)
 		}
 
+	if (var(VAR_102_SCIENTIST) < 4 && flag(Researcherlamentsplayerdefeat))
+	{clearflag (researcher102)}
+
 
 
 }
@@ -385,6 +388,17 @@ script Route102Scientist {
 
         if(var(VAR_102_SCIENTIST) == 1){
         applymovement (7, moves(face_player))
+
+		if (flag(Researcherlamentsplayerdefeat))
+		{
+		msgbox(format("My young helper - are you alright? That was quite a vicious encounter.
+		\pThis area is much more perilous than I envisioned. Which makes your assistance all
+		the more necessary.
+		\pI trust this little incident has not discouraged you from
+		aiding my scientific endeavor?"))
+		clearflag (Researcherlamentsplayerdefeat)
+		goto (scientistasksforhelp102)
+		}
         msgbox(format("You are returned, which fills my heart with renewed hope!\pWill you assist me
 		with the search of the to-be-Safened Pokémon?"))
 		goto (scientistasksforhelp102)
@@ -432,8 +446,12 @@ script Route102Scientist {
 		setfollowernpc (LOCALID_102_RESEARCHER, FNPC_ALL, Route102Scientistfollowchat, 0)
         removeobject (7)
         setflag (researcher102)
+		setflag (Researcherlamentsplayerdefeat)
 		clearflag (SanctumWartz)
 		}
+
+
+
 
         if(var(VAR_RESULT) == 1){
         msgbox(format("Ah, most unfortunate... but I understand.\p You must be in a hurry, or have

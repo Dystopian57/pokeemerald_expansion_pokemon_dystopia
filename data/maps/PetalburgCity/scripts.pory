@@ -1904,6 +1904,24 @@ script PetalburgMartialArtsSensei {
 								\pBut if you do, and feel yourself in need of even more training...
 								\pI would be happy to be your teacher. Now, take care out there."))
 
+								msgbox(format("{COLOR GREEN}After the battle, {PLAYER} understands the
+								basics of self-defense better..."))
+
+								playfanfare (MUS_OBTAIN_B_POINTS)
+								setflag (BADGEBOOSTDEFS)
+
+								checkplayergender
+								if(var(VAR_RESULT) == MALE){
+								msgbox(format("{COLOR GREEN}{PLAYER} can command his Pokémon more
+								strategically now! Their Defense and Special Defense will be increased
+								in battle."))
+								}
+
+								if(var(VAR_RESULT) == FEMALE){
+								msgbox(format("{COLOR GREEN}{PLAYER} can command her Pokémon more
+								strategically now! Their Defense and Special Defense will be increased
+								in battle."))
+								}
 
 
 						}	
@@ -2644,3 +2662,4 @@ script PetalburgWildZoneNPC {
 	release
 
 	}
+

@@ -1372,7 +1372,7 @@ script WallyPartTimeDaily {
 
         msgbox(format("That's all the Pokémon that needed treatment... should go inform Wally."))
         closemessage
-        setflag (completedwallyparttimequest)
+        setvar (VAR_WALLYBERRYQUEST, 7)
             gettimeofday
 
             if (var(VAR_0x8000) == TIME_NIGHT)
@@ -1484,24 +1484,41 @@ script WallyIdle {
             if (var(VAR_WALLYBERRYQUEST) == 1) 
             {
             msgbox(format("Berry quest not done.")) 
-            //WHEN DONE, IN SANCTUM, setvar (VAR_WALLYBERRYQUEST, 2)
-            }      
+            setvar (VAR_WALLYBERRYQUEST, 2)
+            //WHEN DONE, IN SANCTUM, setvar (VAR_WALLYBERRYQUEST, 3)
+            }  
 
             if (var(VAR_WALLYBERRYQUEST) == 2) 
             {
-            msgbox(format("You brought berry. Nice.")) 
-            setvar (VAR_WALLYBERRYQUEST, 3)
-            }   
-
+            msgbox(format("You done quest or nah?.")) 
+            }          
 
             if (var(VAR_WALLYBERRYQUEST) == 3) 
             {
+            msgbox(format("You brought berry. Nice. But where did you find these?
+            An area on Road 102 that was spared both the war and the road construction...?
+            \pI can see how berries would still grow there. Thank you, PLAYER. We can make a
+            potent antidoe with this berry, with which to heal this man.
+            \pFrom now on, if you find any more berries you have no use for, we would appreciate
+            if you donated them to X over there.
+            \pIf you wish to help more directly, I could also use an assistant in primary care.
+            \pWould you be interested? Yes / Some other time. Great. You really are as kind as your parents.
+            Now, let's see..."))
+            msgbox(format("As a former soldier, you must have had solid first-aid training, right?")) 
+            setvar (VAR_WALLYBERRYQUEST, 4)
+            goto (saidyestowallydailyhelppostquest) 
+
+            }   
+
+            if (var(VAR_WALLYBERRYQUEST) == 4) 
+            {
 
             msgbox(format("Ah, you wish to help in the clinic? Hmm...")) 
-
             msgbox(format("As a former soldier, you must have had solid first-aid training, right?")) 
+            saidyestowallydailyhelppostquest:
 
-            msgbox(format("You could be a great help for certain cases, on the Pokémon side of things.")) 
+
+            msgbox(format("We have some cases of Pokémon with mild ailments that you should be able to manage.")) 
 
             msgbox(format("Sadly, we can only offer you some surplus medicine as payment."))
 
@@ -1523,35 +1540,42 @@ script WallyIdle {
                 
                 {
                 msgbox(format("I am very glad to hear that. You are as kind as your parents, {PLAYER}."))    
-                setvar (VAR_WALLYBERRYQUEST, 4)
+                setvar (VAR_WALLYBERRYQUEST, 5)
                 goto (wallyparttimequeststart)  
                 }
 
 
             }  
 
-            if (var(VAR_WALLYBERRYQUEST) <= 4 && !flag(acceptedwallyparttimequest))
+
+
+            if (var(VAR_WALLYBERRYQUEST) == 5)
             { 
             wallyparttimequeststart:   
                 msgbox(format("There is a Pokémon in need of treatment, on the bed behind you.
                 \pOnce you treat it, there's two more in the Pokéball tray next to the bed."))     
 
-                msgbox(format("Do your best to help them!"))   
+                msgbox(format("Do your best to help them."))   
                 goto (endofwallyidle) 
-                setflag (acceptedwallyparttimequest)       
+                setvar (VAR_WALLYBERRYQUEST, 6)      
             }
 
-            if (var(VAR_WALLYBERRYQUEST) <= 4 && flag(acceptedwallyparttimequest))
+            if (var(VAR_WALLYBERRYQUEST) == 6)
             { 
 
-                if (!flag(completedwallyparttimequest))
-                {
                 msgbox(format("Don't be afraid, {PLAYER}. I know you can help the Pokémon
                 on that bed."))     
-                }
+            }
 
-                if (flag(completedwallyparttimequest))
-                {
+            if (var(VAR_WALLYBERRYQUEST) == 7)
+            { 
+
+                    if (flag(dailywallyparttimequest))
+                    {
+                    msgbox(format("You were a great help today, {PLAYER}."))  
+
+                    msgbox(format("Come back tomorrow - we will surely need your assistance again."))  
+                    }
 
                     if (!flag(dailywallyparttimequest))
                     {
@@ -1665,19 +1689,10 @@ script WallyIdle {
                     clearflag (thirdwallypatientcured)
                     setflag (dailywallyparttimequest)
                     }
-
-                    if (flag(dailywallyparttimequest))
-                    {
-                    msgbox(format("You were a great help today, {PLAYER}."))  
-
-                    msgbox(format("Come back tomorrow - we will surely need your assistance again."))  
-                    }
    
-                }
             goto (endofwallyidle)
             }
     
-
         }
 	
 		if (var(VAR_RESULT) == 2) 
@@ -1741,7 +1756,7 @@ script WallyIdle {
 
 
                         if(var(VAR_RESULT) == FEMALE){
-                        msgbox(format("As for your leg... I'm afraid there's little to do for it,
+                        msgbox(format("As for your arm... I'm afraid there's little to do for it,
                         training or no."))
                         }
 
@@ -1779,6 +1794,13 @@ script WallyIdle {
                 applymovement (1, moves(walk_in_place_down * 1))
                 applymovement (8, moves(walk_in_place_down * 1))
                 waitmovement (8)
+
+
+                if (var(VAR_FLASHBACK_DREAM) == 8)
+                {
+                msgbox(format("Given the circumstances, I believe your mental state is
+                quite good.")) 
+                }
 
                 if (var(VAR_FLASHBACK_DREAM) == 0)
                 {
@@ -1847,7 +1869,7 @@ script WallyIdle {
 
                         if (var(VAR_RESULT) == 0)
                         {
-                        msgbox(format("I see... of course, Norman is a person worthy of respect.")) 
+                        msgbox(format("I see... of course, Norman is a person worthy of admiration.")) 
 
                         checkplayergender
                         if(var(VAR_RESULT) == MALE){
@@ -1863,7 +1885,7 @@ script WallyIdle {
 
                         msgbox(format("So I share your respect, and I am grateful to him.
                         But... he is your grandfather.
-                        \pOne would expect something other than respect in such a bond.
+                        \pOne would expect something more than respect in such a bond.
                         \pPerhaps you two should spend some time together, while you are
                         in Petalburg.
                         \pFamily can prove a great support network.")) }
@@ -1950,7 +1972,7 @@ script WallyIdle {
 
                         msgbox(format("Not unlike you, the war has affected her on a mental level.
                         \pBut in her case, it's come with a certain level of psychosis.\pAnd unlike
-                        you, who has friends and family... she is on his own.
+                        you, who has friends and family... she is on her own.
                         \pI hope you can lend her a hand, when the time comes.")) 
                         }
 
@@ -1977,8 +1999,9 @@ script WallyIdle {
                         conflict's aftermath."))
 
                         msgbox(format("But you should not envy this. The longer she suffers from his
-                        delusions, the harder it will be for her to process his trauma.\pIt will all
-                        come crashing down on her. I hope you can help her when the time comes."))
+                        delusions, the harder it will be for her to process his trauma.\pOne day,
+                        the reality of our present will all
+                        come crashing down on her.\pI hope you can help her when the time comes."))
                         }
 
                         if(var(VAR_RESULT) == FEMALE){
@@ -1990,9 +2013,10 @@ script WallyIdle {
                         \pBeing so, he does not need to confront said moments, nor the losses of the
                         conflict's aftermath."))
 
-                        msgbox(format("But you should not envy this. The longer he suffers from his
-                        delusions, the harder it will be for him to process his trauma.\pIt will all
-                        come crashing down on him. I hope you can help him when the time comes."))
+                        msgbox(format("But you should not envy this. The longer she suffers from his
+                        delusions, the harder it will be for her to process his trauma.\pOne day,
+                        the reality of our present will all
+                        come crashing down on him.\pI hope you can help him when the time comes."))
                         }
 
                         }
@@ -2004,11 +2028,11 @@ script WallyIdle {
                         msgbox(format("You fear her? Well... it's true she is rather unpredictable
                         from what I saw in your memories..."))
 
-                        msgbox(format("But she sees you as a comrade, doesn't he? You of all should
+                        msgbox(format("But she sees you as a comrade, doesn't she? You of all should
                         be safe."))
 
                         msgbox(format("Now, in all seriousness... I think you should stop her
-                        from doing things he might regret later on.
+                        from doing things she might regret later on.
                         \pHad your roles been reversed, {RIVAL} might have done that for you, don't you think?"))
                         }
 
@@ -2036,7 +2060,32 @@ script WallyIdle {
                         msgbox(format("What's certain is that both of you share many things in common."))
 
                         msgbox(format("If nothing else, you may become friends. Partners in healing.
-                        You could give it a thought."))
+                        You could give that a thought."))
+                        }
+
+                        msgbox(format("I believe we should leave it here. I hope this chat helped your sort
+                        out your feelings.
+                        \pIf you ever feel distressed again, or if you wish to discuss things such as dreams,
+                        I would be happy to assist. "))
+
+                        if (var(VAR_WALLYBERRYQUEST) >= 4)
+                        {msgbox(format("It's the least I can do for all your help. Now, take care."))}
+
+                        setvar (VAR_FLASHBACK_DREAM, 8)
+
+						msgbox(format("{COLOR GREEN}After the chat with Wally, {PLAYER}'s mind is more at ease..."))
+						playfanfare (MUS_OBTAIN_B_POINTS)
+						setflag (BADGEBOOSTATKS)
+
+                        checkplayergender
+                        if(var(VAR_RESULT) == MALE){
+        				msgbox(format("{COLOR GREEN}{PLAYER} now less afraid when commanding his Pokémon!
+                        Their attack will be increased slightly in battle."))                
+                        }
+
+                        if(var(VAR_RESULT) == FEMALE){
+        				msgbox(format("{COLOR GREEN}{PLAYER} now less afraid when commanding her Pokémon!
+                        Their attack will be increased slightly in battle."))                
                         }
 
                         }
@@ -2044,8 +2093,6 @@ script WallyIdle {
                         }
                         
         
-        
-
     endofwallyidle:
 
     applymovement (1, moves(face_left))

@@ -38,9 +38,38 @@ script RebelHarbourCargoBayMapscriptBundle {
 		
 		}
 
+							
+		if (flag(harborforklift))
+		{special (ItemUseOnFieldCB_Bike)}	
+
 goto (DayNightNPC)}
 
-script RebelHarborCartQuestPlayerLeaves {
+
+	script TryForceBike {
+		msgbox(format("Forcing Bike."))
+		//setflag (PLAYER_AVATAR_FLAG_ACRO_BIKE)
+		special (ItemUseOnFieldCB_Bike)
+		special (SwitchCharacters)
+		closemessage
+		//special (DoPlayerAvatarTransition)
+		//special (PlayerAvatarTransition_AcroBike)	
+
+	}
+
+	script TrySwitchCharacters {
+		msgbox(format("Changing characters."))
+		closemessage
+		//setflag (PLAYER_AVATAR_FLAG_ACRO_BIKE)
+		special (SwitchCharacters)
+		//warpsilent (MAP_REBEL_HARBOUR_CARGO_BAY, 4)
+		//special (DoPlayerAvatarTransition)
+		//special (PlayerAvatarTransition_AcroBike)	
+
+	}
+
+
+
+script RebelHarborCartQuestPlayerLeavesLeft {
 	lock
 	msgbox(format("Hey, where are you going!? There's no boxes over there.
 	\pUnless you want to call it quits?"))
@@ -53,16 +82,41 @@ script RebelHarborCartQuestPlayerLeaves {
 
 					if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 0)
 					{
-					msgbox(format("Well, you haven't delivered anything, so there's no money for you.
-					\pJust leave that trolley over there. Someone will get more use off it."))
-					fadescreenswapbuffers (FADE_TO_BLACK)
+					msgbox(format("Well, you haven't delivered anything, so there's no money for you."))
+
+						if (flag(harborexampletrolley))
+						{
+						msgbox(format("Just leave that trolley over there. Someone will get more use off it."))
+						}
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE)
+						{
+						msgbox(format("Next time, I hope you make better use of that forklift I gave you!"))
+						}
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == TRUE)
+						{
+						msgbox(format("Next time, I hope you make better use of that forklift I gave you!"))
+						}
+
+						fadescreenswapbuffers (FADE_TO_BLACK)
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE)
+						{
+						special (ItemUseOnFieldCB_Bike)
+						}
+
 					clearflag (harborcartquestaccepted)
 					destroyfollowernpc
-					clearflag (harborexampletrolley)
+					clearflag (harborforklift)
 					addobject (5)
-					setvar (VAR_HARBORCANTEXITWITHTROLLEY, 0)
+					clearflag (harborexampletrolley)
+					addobject (15)
+					setflag (FLAG_SYS_B_DASH)
+					setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 0)
 					setvar (VAR_HARBORDELIVEREDBOXCOUNT, 0)
 					fadescreenswapbuffers (FADE_FROM_BLACK)
+					goto (endofharborquestquitattempt)
 					}
 
 					if (var(VAR_HARBORDELIVEREDBOXCOUNT) > 0)
@@ -83,14 +137,159 @@ script RebelHarborCartQuestPlayerLeaves {
 		release
 	}
 
+
+script RebelHarborCartQuestPlayerLeavesRight {
+	lock
+	msgbox(format("Hey, where are you going!? There's no boxes over there.
+	\pUnless you want to call it quits?"))
+
+		dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+		"Yes",
+		"No")
+
+			if (var(VAR_RESULT) == 0) {
+
+					if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 0)
+					{
+					msgbox(format("Well, you haven't delivered anything, so there's no money for you."))
+
+						if (flag(harborexampletrolley))
+						{
+						msgbox(format("Just leave that trolley over there. Someone will get more use off it."))
+						}
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE)
+						{
+						msgbox(format("Next time, I hope you make better use of that forklift I gave you!"))
+						}
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == TRUE)
+						{
+						msgbox(format("Next time, I hope you make better use of that forklift I gave you!"))
+						}
+
+						fadescreenswapbuffers (FADE_TO_BLACK)
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE)
+						{
+						special (ItemUseOnFieldCB_Bike)
+						}
+
+					clearflag (harborcartquestaccepted)
+					destroyfollowernpc
+					clearflag (harborforklift)
+					addobject (5)
+					clearflag (harborexampletrolley)
+					addobject (15)
+					setflag (FLAG_SYS_B_DASH)
+					setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 0)
+					setvar (VAR_HARBORDELIVEREDBOXCOUNT, 0)
+					fadescreenswapbuffers (FADE_FROM_BLACK)
+					goto (endofharborquestquitattempt)
+					}
+
+					if (var(VAR_HARBORDELIVEREDBOXCOUNT) > 0)
+					{
+					msgbox(format("Well, you've done some work, so come here so I can tally it
+					and give you your pay."))
+					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_left * 1))
+					waitmovement (OBJ_EVENT_ID_PLAYER)
+					}
+
+			}
+			if (var(VAR_RESULT) == 1) {
+					msgbox(format("Then get back to work. You can take a break once you're done!"))
+					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_left * 1))
+					waitmovement (OBJ_EVENT_ID_PLAYER)
+			}
+
+		endofharborquestquitattempt:
+		release
+	}
+
+
+script RebelHarborCargoBayForklift {
+	lock
+
+	if (flag(harborforkliftrepaired))
+	{msgbox(format("The forklift is in a good state now."))
+	goto (endofharborforkliftcheck)
+	}
+
+	if (!flag(forkliftrepairkitrecipe))
+	{msgbox(format("This forklift shows signs of great misuse."))
+	}
+
+	if (flag(forkliftrepairkitrecipe))
+	{
+		if (checkitem (ITEM_STEELIUM_Z, 1)  == FALSE)
+		{
+		msgbox(format("This forklift is not fit for driving, but it could be repaired with a
+		Forklift Repair Kit."))
+		}
+
+		if (checkitem (ITEM_STEELIUM_Z, 1)  == TRUE)
+		{
+		playse (SE_PIN)
+		applymovement (3, moves(emote_exclamation_mark))
+		msgbox(format("That's... a Forklift Repair Kit! You're a life saver!"))
+		goto (foundforkliftrepairkit)
+		}
+
+	}
+		endofharborforkliftcheck:
+		release
+	}
+
+
 script RebelHarborCartQuestWorker {
 	lock
+
+		if (flag(forkliftrepairkitrecipe) && checkitem (ITEM_STEELIUM_Z)  == TRUE)
+		{
+		playse (SE_PIN)
+		applymovement (3, moves(emote_exclamation_mark))
+		waitmovement (3)
+		msgbox(format("That's... a Forklift Repair Kit! You're a life saver!"))
+		foundforkliftrepairkit:
+		applymovement (3, moves(walk_in_place_down * 1))
+		applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_in_place_down * 1))
+		waitmovement (OBJ_EVENT_ID_PLAYER)
+
+		msgbox(format("Give me a hand, and let's repair this beauty right away!"))
+
+		fadescreenswapbuffers (FADE_TO_BLACK)
+		fadeoutbgm (1)
+		playse (SE_ELEVATOR)
+		waitse
+		playse (SE_SWITCH)
+		waitse
+		playse (SE_SWITCH)
+		waitse
+		fadeinbgm (1)
+		fadescreenswapbuffers (FADE_FROM_BLACK)
+
+		removeitem (ITEM_STEELIUM_Z, 1)
+
+		playfanfare (MUS_OBTAIN_B_POINTS)
+
+		msgbox(format("{COLOR GREEN}The Mini Forklift is now repaired!"))
+
+		applymovement (3, moves(walk_in_place_left * 1))
+		applymovement (OBJ_EVENT_ID_PLAYER, moves(walk_in_place_right * 1))
+		waitmovement (OBJ_EVENT_ID_PLAYER)
+
+		msgbox(format("Good job, kid! You're handy for your age!
+		\pNow you can use this next time you work for us! Can't thank you enough."))
+		setflag (harborforkliftrepaired)
+		goto (endofharborcartquestworker)
+
+		}
 
 		if (flag(harborcartquestdailydone))
 		{msgbox(format("Come back tomorrow - we'll likely need some help again."))
 		goto (endofharborcartquestworker)
 		}
-
 
 		if (flag(harborcartquestaccepted))
 		{	
@@ -104,7 +303,7 @@ script RebelHarborCartQuestWorker {
 
 						if (var(VAR_HARBORCARTBOXCOUNT) == 0)
 						{
-						msgbox(format("... the trolley is empty. Are you okay?"))
+						msgbox(format("... you don't have any boxes. Are you okay?"))
 						goto (endofharborcartquestworker)
 						}
 
@@ -120,15 +319,18 @@ script RebelHarborCartQuestWorker {
 
 						if (var(VAR_HARBORCARTBOXCOUNT) == 3)
 						{
-						msgbox(format("Three boxes? Now that's a hard worker."))
+						msgbox(format("Three boxes at once? Now that's a hard worker."))
         				addvar (VAR_HARBORDELIVEREDBOXCOUNT, + 3)}
 
-						destroyfollowernpc
+
+
+						if (flag (harborexampletrolley))
+						{destroyfollowernpc
 						clearflag (rebelharborcart)
 						addobject (1)
 						applymovement (1, moves(face_right))
 						setobjectxy (1, 6, 22)
-						setfollowernpc (LOCALID_REBELHARBOR_EMPTYCART, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)	
+						setfollowernpc (LOCALID_REBELHARBOR_EMPTYCART, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)}	
 
 							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 1)
 							{	
@@ -140,14 +342,30 @@ script RebelHarborCartQuestWorker {
 							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 3)
 							{msgbox(format("That's three boxes delivered. Getting there!"))}	
 
+							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 4)
+							{	
+							msgbox(format("That's four boxes delivered. More than half-way there!"))}		
+
+							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 5)
+							{msgbox(format("That's five boxes delivered. Just two more to go."))}
+
+							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 6)
+							{msgbox(format("That's six boxes delivered. Only one more left!"))}
+
+							if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 7)
+							{msgbox(format("That's seven boxes delivered. Pretty sure that's all of them."))
+							setvar (VAR_HARBORCARTBOXCOUNT, 0)
+							goto (harborletstallywork)}
+
+
 						setvar (VAR_HARBORCARTBOXCOUNT, 0)
 						
 						goto (endofharborcartquestworker)
 						
-
 					}
 
 					if (var(VAR_RESULT) == 1) {
+					harborletstallywork:
 					msgbox(format("Alright, let's tally how much work you've done..."))
 					showmoneybox (18, 0)
 
@@ -157,7 +375,15 @@ script RebelHarborCartQuestWorker {
 
 						hidemoneybox
 
+						if (flag(harborexampletrolley))
+						{
 						msgbox(format("Give me that back, and come back when you grow up."))
+						}
+
+						else {
+						msgbox(format("I hope you make better use of that forklift in the future!"))
+						}
+
 						}
 
 						if (var(VAR_HARBORDELIVEREDBOXCOUNT) == 1)
@@ -233,18 +459,122 @@ script RebelHarborCartQuestWorker {
 							playse (SE_RG_SHOP)
 							waitse
 							hidemoneybox
-							msgbox(format("Damn, I've never seen the cargo bay so organized.
-							Way to go, kid!\pCome back tomorrow, we'll likely need some more
-							help."))
+
+							msgbox(format("Damn, I've never seen this place so organized. Way to go, kid!"))
+
+							if (flag(forkliftrepairkitrecipe) && !flag(harborforkliftrepaired))
+
+							{
+							applymovement (3, moves(face_down))
+							msgbox(format("It's a shame we still haven't been able to find a Forklift
+							Repair Kit for this beauty."))
+							applymovement (3, moves(face_left))
+							msgbox(format("They don't have any at the Hardware Store. And Devon won't sell us any.
+							\pThere might not be a single one in the Rebel Zone, unless someone were to make it.
+							\pBut no one around is THAT handy... too much to hope for, hey?"))
+							}
+
+
+							if (!flag(forkliftrepairkitrecipe))
+
+							{msgbox(format("You're a natural at this. If you had a forklift, that'd be
+							a sight..."))
+
+							applymovement (3, moves(face_down))
+							applymovement (OBJ_EVENT_ID_PLAYER, moves(face_down))
+							waitmovement (OBJ_EVENT_ID_PLAYER)
+							msgbox(format("But, as you can see, our only one here is busted."))
+
+							playse (SE_M_SWAGGER2)
+							applymovement (3, moves (emote_double_exclamation_mark))
+							waitmovement (3)
+							msgbox(format("One of those stupid grunts was racing with it, and slammed it
+							against a wall."))
+
+							applymovement (3, moves(face_left))
+							waitmovement (3)
+							msgbox(format("We'd need a Forklift Repair Kit to get it back in order, and..."))
+
+							msgbox(format("{COLOR GREEN}{PLAYER} observes the broken forklift..."))
+							playfanfare (MUS_OBTAIN_B_POINTS)
+							msgbox(format("{COLOR GREEN}{PLAYER} figures out how to craft a
+							{COLOR RED}Forklift Repair Kit!"))
+							setflag (forkliftrepairkitrecipe)
+
+							applymovement (3, moves(emote_question_mark))
+							playse (SE_M_METRONOME)
+
+							msgbox(format("... hey, are you listening to me? You can go. Shift is over."))
+
+							applymovement (OBJ_EVENT_ID_PLAYER, moves(face_right))
+							waitmovement (OBJ_EVENT_ID_PLAYER)
+							msgbox(format("But we could really use your help again tomorrow. Take care now!"))
+						}
 						}
 
+
+					setflag (FLAG_SYS_B_DASH)
 					clearflag (harborcartquestaccepted)
 					destroyfollowernpc
+
+					if (flag(harborexampletrolley)){
 					clearflag (harborexampletrolley)
-					addobject (5)
+					addobject (5)}
+
+					if (checkitem (ITEM_ACRO_BIKE)  == FALSE)
+					{
+					fadescreenswapbuffers (FADE_TO_BLACK)
+					fadeoutbgm (1)
+					playse (SE_BALL_OPEN)
+					waitse
+					clearflag (harborforklift)
+					addobject (15)
+					applymovement (15, moves(face_left))
+					waitmovement (15)
+					fadeinbgm (1)
+					fadescreenswapbuffers (FADE_FROM_BLACK)
+					special (ItemUseOnFieldCB_Bike)
+					}
+	
+
 					setvar (VAR_HARBORDELIVEREDBOXCOUNT, 0)
-					setvar (VAR_HARBORCANTEXITWITHTROLLEY, 0)
+					setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 0)
 					setflag (harborcartquestdailydone)
+					
+
+
+						if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE &&
+						!flag(pawnedforklift))
+						{
+						
+						msgbox(format("Before you go...
+						I know this is an odd request, but... 
+						\pI want you to keep this for me."))
+
+							//applymovement (3, moves(walk_in_place_down * 1))
+							//waitmovement (3)
+							removeitem (15)
+							setflag (harborforklift)
+
+						giveitem (ITEM_ACRO_BIKE)
+
+						msgbox(format("This key has Pokéball technology - it'll keep the forklift inside,
+						like balls do with Pokémon."))
+
+						applymovement (3, moves(walk_in_place_down * 1))
+						waitmovement (3)
+
+						msgbox(format("It's sad to see it go... but if we keep it here,
+						those good-for-nothing grunts will
+						just use it to race again, next time I'm not looking."))
+
+						applymovement (3, moves(walk_in_place_left * 1))
+						waitmovement (3)
+
+						msgbox(format("It'll be safer with you. In exchange, make sure you drop by
+						as often as possible to lend a hand, you hear me?"))
+						}
+
 
 					goto (endofharborcartquestworker)
 
@@ -265,41 +595,161 @@ script RebelHarborCartQuestWorker {
 			"What kind of work?")
 
 
-				if (var(VAR_RESULT) == 0) {
-					if (!flag(harborcartquestintro)){
-					msgbox(format("That's the spirit - and they say folks your age are lazy!"))
+				if (var(VAR_RESULT) == 2) {
 
-					msgbox(format("It's simple. You see, unlike in Devon facilities like Oldale 
+					if (flag(harborcartquestintro)){
+					msgbox(format("It's the same I already explained - clean your ears!"))}
+
+					msgbox(format("You see, unlike in Devon facilities like Oldale 
 					Warehouse...
-					\pWe don't have Pokémon specialized in carrying stuff here."))
+					\pWe don't have Pokémon specialized in organizing cargo here.
+					\pAnd not many Rebels want to do this “boring work”. So we're understaffed."))
 
-					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_in_place_left))
-
-					applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_in_place_left))
-					waitmovement (OBJ_EVENT_ID_FOLLOWER)
-
-					msgbox(format("We normally use that forklift over there - but
-					it's broken now."))
-
-					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_in_place_right))
-
-					applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_in_place_right))
-					waitmovement (OBJ_EVENT_ID_FOLLOWER)
+					if (flag(harborforkliftrepaired))
+					{
+					msgbox(format("But now that the forklift is repaired, none of those things are a problem!
+					\pWhy don't you get on it and get some work done? It'll be fun and profitable!"))
+					goto (harborquestchoice)
+					}
 
 					applymovement (3, moves(face_right))
 					waitmovement (3)
 					msgbox(format("I need you to use this trolley and bring some of the
 					white boxes around."))
+					applymovement (3, moves(face_down))
+					waitmovement (3)
+					msgbox(format("We also have this forklift, but it's broken right now."))
 					applymovement (3, moves(face_left))
 					waitmovement (3)
-					msgbox(format("Alright, here's the trolley!"))
+					msgbox(format("So, are you down for some good work?"))
 					setflag (harborcartquestintro)
-					goto (giventrolley)}
+					goto (harborquestchoice)
+
+					}
+
+
+				if (var(VAR_RESULT) == 1) {
+					msgbox(format("Too bad. Clear the area, then."))
+					goto (endofharborcartquestworker)
+				}
+
+				if (var(VAR_RESULT) == 0) {
+					if (!flag(harborcartquestintro)){
+					
+					msgbox(format("That's the spirit - and they say folks your age are lazy!"))
+					msgbox(format("It's simple. You see, unlike in Devon facilities like Oldale 
+					Warehouse...
+					\pWe don't have Pokémon specialized in organizing cargo here.
+					\pAnd not many Rebels want to do this “boring work”. So we're understaffed."))
+
+					applymovement (3, moves(face_right))
+					waitmovement (3)
+					msgbox(format("I need you to use this trolley and bring some of the
+					white boxes around."))
+					applymovement (3, moves(face_down))
+					waitmovement (3)
+					msgbox(format("We also have this forklift, but it's broken right now."))
+					applymovement (3, moves(face_left))
+					waitmovement (3)
+					msgbox(format("Now, with that out of the way... here's the trolley!"))
+					setflag (harborcartquestintro)
+					goto (doneharborquestintro)
+					}
+
+					//first forklift drive after it's repaired
+					if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE &&
+					!flag(pawnedforklift))
+					{
+					msgbox(format("Great - it's time to test the newly repaired forklift then! Here's
+					the key!"))
+					giveitem (ITEM_ACRO_BIKE)	
+					msgbox(format("Get it into the ignition, and have a drive!"))
+
+					retryenteringforklift:
+					special (Bag_ChooseForkliftKey)
+					waitstate
+						if(var(VAR_ITEM_ID) == 0){
+						msgbox(format("What are you doing? Just get the key in the ignition! Don't
+						be scared now!"))	
+						goto (retryenteringforklift)		
+						}
+
+						if(var(VAR_ITEM_ID) == ITEM_ACRO_BIKE)
+						{
+						setobjectxy (15, 0, 0)
+						removeitem (15)
+						setflag (harborforklift)
+						special (ItemUseOnFieldCB_Bike)
+						removeitem (ITEM_ACRO_BIKE)
+						}
+
+						setflag (harborcartquestaccepted)
+						setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
+						goto (endofharborcartquestworker)
+
+					}
+
+					//player has pawned forklift
+					if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == FALSE &&
+					flag(pawnedforklift))
+					{
+					
+					msgbox(format("Wait - where's that forklift I gave you? I hope you have just left it
+					back home...\pWell, guess you'll have to use the hand trolley then. Here it is!"))
+					setflag (harborcartquestaccepted)
+
+					setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
+					goto (doneharborquestintro)
+					}
+
+					if (flag(harborforkliftrepaired) && checkitem (ITEM_ACRO_BIKE)  == TRUE)
+					{
+
+					msgbox(format("Great - I guess you'll use that forklift I gave you?"))
+
+					dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+					"Yes, I'll drive the forklift",
+					"No, I'll use the hand trolley")
+
+						if (var(VAR_RESULT) == 0) {
+						msgbox(format("That's what I wanted to here - get in then!"))
+						closemessage
+
+						retryenteringownforklift:
+						special (Bag_ChooseForkliftKey)
+						waitstate
+
+							if(var(VAR_ITEM_ID) == 0){
+							msgbox(format("What are you doing? Just get the key in the ignition! Don't
+							be scared now!"))	
+							goto (retryenteringownforklift)		
+							}
+
+							if(var(VAR_ITEM_ID) == ITEM_ACRO_BIKE)
+							{
+							special (ItemUseOnFieldCB_Bike)
+							}
+							setflag (harborcartquestaccepted)
+							setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
+							goto (endofharborcartquestworker)
+
+						}
+
+						if (var(VAR_RESULT) == 1) {
+						msgbox(format("Really? Well, guess it's good to exercise once in a while.
+						Here it is!"))
+						setflag (harborcartquestaccepted)
+						setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
+						goto (doneharborquestintro)
+						}
+
+					}
 
 					else {
-					msgbox(format("Good - you know how it works. Here's the trolley!"))
+					msgbox(format("Good - you know how it goes. Here's the trolley!"))
 					}
-					giventrolley:
+
+					doneharborquestintro:
 					hidefollower
 					setflag (harborexampletrolley)
 					removeobject (5)
@@ -309,62 +759,17 @@ script RebelHarborCartQuestWorker {
 					setfollowernpc (LOCALID_REBELHARBOR_EMPTYCART, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
 					playfanfare (MUS_OBTAIN_ITEM)
 					msgbox(format("{COLOR GREEN}{PLAYER} is now using a Transport Trolley!"))
-
+					clearflag (FLAG_SYS_B_DASH)
 					msgbox(format("Load the boxes on that and bring them to me.
 					\pIt's 200¥ per delivered box, non-negotiable! Get on with it!"))
 
 					setflag (harborcartquestaccepted)
-					setvar (VAR_HARBORCANTEXITWITHTROLLEY, 1)
+					setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
 					goto (endofharborcartquestworker)
 									
 				}
-
-				if (var(VAR_RESULT) == 1) {
-					msgbox(format("Too bad. Clear the area then."))
-					goto (endofharborcartquestworker)
 				}
 
-				if (var(VAR_RESULT) == 2) {
-
-					if (!flag(harborcartquestintro)){
-					explainharborcartquest:
-					msgbox(format("It's simple. You see, unlike in Devon facilities like Oldale 
-					Warehouse...
-					\pWe don't have Pokémon specialized in carrying stuff here."))
-
-					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_in_place_left))
-
-					applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_in_place_left))
-					waitmovement (OBJ_EVENT_ID_FOLLOWER)
-
-					msgbox(format("We normally use that forklift over there - but
-					it's broken now."))
-
-					applymovement(OBJ_EVENT_ID_PLAYER, moves(walk_in_place_right))
-
-					applymovement (OBJ_EVENT_ID_FOLLOWER, moves(walk_in_place_right))
-					waitmovement (OBJ_EVENT_ID_FOLLOWER)
-
-					applymovement (3, moves(face_right))
-					waitmovement (3)
-					msgbox(format("I need you to use this trolley and bring some of the
-					white boxes around."))
-					msgbox(format("So, you in?
-					\nIt's 200¥ per box delivered."))
-					setflag (harborcartquestintro)
-					goto (harborquestchoice)
-					}
-
-					if (flag(harborcartquestintro)){
-					msgbox(format("I already explained it..."))
-					goto (explainharborcartquest)
-					}
-
-
-				}
-
-
-	}
 
 	endofharborcartquestworker:
 	release
@@ -373,8 +778,6 @@ script RebelHarborCartQuestWorker {
 
 script RebelHarborCartFollow {
 	lock
-
-
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 0)
 	{
@@ -413,49 +816,58 @@ script RebelHarborLoadBox1 {
 
 	else {
 
+		if (var(VAR_HARBORCARTBOXCOUNT) == 0)
+		{
+		removeobject (6)
+		setflag (rebelharborbox1)
 
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_left))
+			setobjectxy (2, 2, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+			}
 
-	if (var(VAR_HARBORCARTBOXCOUNT) == 0)
-	{
-    removeobject (6)
-    setflag (rebelharborbox1)
-	addobject (2)
-	applymovement (2, moves(face_left))
-    setobjectxy (2, 2, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
-	}
+		if (var(VAR_HARBORCARTBOXCOUNT) == 1)
+		{
+		removeobject (6)
+		setflag (rebelharborbox1)
 
-	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
-	{
-    removeobject (6)
-    setflag (rebelharborbox1)
-	addobject (8)
-	applymovement (8, moves(face_left))
-    setobjectxy (8, 2, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
-	}
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_left))
+			setobjectxy (8, 2, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+			}
 
-	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
-	{
-    removeobject (6)
-    setflag (rebelharborbox1)
-	addobject (9)
-	applymovement (9, moves(face_left))
-    setobjectxy (9, 2, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
-	}
+		if (var(VAR_HARBORCARTBOXCOUNT) == 2)
+		{
+			removeobject (6)
+			setflag (rebelharborbox1)
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_left))
+			setobjectxy (9, 2, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}}
 
-	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
-	{
-	msgbox(format("Can't carry any more boxes... should bring them back to the boss."))
-	goto (endofloadbox2)
-	}
+		if (var(VAR_HARBORCARTBOXCOUNT) == 3)
+		{
+		msgbox(format("Can't carry any more boxes... should bring them back to the boss."))
+		goto (endofloadbox2)
+		}
 
-    addvar (VAR_HARBORCARTBOXCOUNT, + 1)
-	}
+		addvar (VAR_HARBORCARTBOXCOUNT, + 1)
+		}
+
 
     release
 
@@ -477,33 +889,49 @@ script RebelHarborLoadBox2 {
 	{
     removeobject (14)
     setflag (rebelharborboxs)
-	addobject (2)
-	applymovement (2, moves(face_right))
-    setobjectxy (2, 8, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
-	}
+
+			if (flag(harborexampletrolley))
+			{
+
+			addobject (2)
+			applymovement (2, moves(face_right))
+			setobjectxy (2, 8, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+		}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
-    removeobject (14)
-    setflag (rebelharborboxs)
-	addobject (8)
-	applymovement (8, moves(face_right))
-    setobjectxy (8, 8, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+	removeobject (14)
+	setflag (rebelharborboxs)
+
+			if (flag(harborexampletrolley))
+			{
+
+
+			addobject (8)
+			applymovement (8, moves(face_right))
+			setobjectxy (8, 8, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
     removeobject (14)
     setflag (rebelharborboxs)
-	addobject (9)
-	applymovement (9, moves(face_right))
-    setobjectxy (9, 8, 12)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_right))
+			setobjectxy (9, 8, 12)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+	
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -537,33 +965,46 @@ script RebelHarborLoadBox3 {
 	{
     removeobject (7)
     setflag (rebelharborboxt)
-	addobject (2)
-	applymovement (2, moves(face_right))
-    setobjectxy (2, 6, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_right))
+			setobjectxy (2, 6, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
     removeobject (7)
     setflag (rebelharborboxt)
-	addobject (8)
-	applymovement (8, moves(face_right))
-    setobjectxy (8, 6, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_right))
+			setobjectxy (8, 6, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+	
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
     removeobject (7)
     setflag (rebelharborboxt)
-	addobject (9)
-	applymovement (9, moves(face_right))
-    setobjectxy (9, 6, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_right))
+			setobjectxy (9, 6, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -598,33 +1039,46 @@ script RebelHarborLoadBox4 {
 	{
 	removeobject (11)
     setflag (rebelharborboxf)
-	addobject (2)
-	applymovement (2, moves(face_left))
-    setobjectxy (2, 3, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_left))
+			setobjectxy (2, 3, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
 	removeobject (11)
     setflag (rebelharborboxf)
-	addobject (8)
-	applymovement (8, moves(face_left))
-    setobjectxy (8, 3, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_left))
+			setobjectxy (8, 3, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
 	removeobject (11)
     setflag (rebelharborboxf)
-	addobject (9)
-	applymovement (9, moves(face_left))
-    setobjectxy (9, 3, 15)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_left))
+			setobjectxy (9, 3, 15)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+	
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -652,39 +1106,50 @@ script RebelHarborLoadBox5 {
 	else {
 
 
-
-
 	if (var(VAR_HARBORCARTBOXCOUNT) == 0)
 	{
 	removeobject (10)
     setflag (rebelharborboxv)
-	addobject (2)
-	applymovement (2, moves(face_left))
-    setobjectxy (2, 4, 22)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_left))
+			setobjectxy (2, 2, 22)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
 	removeobject (10)
     setflag (rebelharborboxv)
-	addobject (8)
-	applymovement (8, moves(face_left))
-    setobjectxy (8, 4, 22)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_left))
+			setobjectxy (8, 2, 22)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+	
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
 	removeobject (10)
     setflag (rebelharborboxv)
-	addobject (9)
-	applymovement (9, moves(face_left))
-    setobjectxy (9, 4, 22)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_left))
+			setobjectxy (9, 2, 22)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -710,40 +1175,50 @@ script RebelHarborLoadBox6 {
 
 	else {
 
-
-
-
 	if (var(VAR_HARBORCARTBOXCOUNT) == 0)
 	{
 	removeobject (12)
     setflag (rebelharborboxx)
-	addobject (2)
-	applymovement (2, moves(face_left))
-    setobjectxy (2, 3, 25)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_left))
+			setobjectxy (2, 3, 25)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
+	
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
 	removeobject (12)
     setflag (rebelharborboxx)
-	addobject (8)
-	applymovement (8, moves(face_left))
-    setobjectxy (8, 3, 25)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_left))
+			setobjectxy (8, 3, 25)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
 	removeobject (12)
     setflag (rebelharborboxx)
-	addobject (9)
-	applymovement (9, moves(face_left))
-    setobjectxy (9, 3, 25)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_left))
+			setobjectxy (9, 3, 25)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -769,40 +1244,49 @@ script RebelHarborLoadBox7 {
 
 	else {
 
-
-
-
 	if (var(VAR_HARBORCARTBOXCOUNT) == 0)
 	{
 	removeobject (13)
     setflag (rebelharborboxx)
-	addobject (2)
-	applymovement (2, moves(face_right))
-    setobjectxy (2, 8, 24)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (2)
+			applymovement (2, moves(face_right))
+			setobjectxy (2, 8, 24)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX1, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 1)
 	{
 	removeobject (13)
     setflag (rebelharborboxx)
-	addobject (8)
-	applymovement (8, moves(face_right))
-    setobjectxy (8, 8, 24)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (8)
+			applymovement (8, moves(face_right))
+			setobjectxy (8, 8, 24)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX2, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 2)
 	{
 	removeobject (13)
     setflag (rebelharborboxx)
-	addobject (9)
-	applymovement (9, moves(face_right))
-    setobjectxy (9, 8, 24)
-    destroyfollowernpc
-    setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+
+			if (flag(harborexampletrolley))
+			{
+			addobject (9)
+			applymovement (9, moves(face_right))
+			setobjectxy (9, 8, 24)
+			destroyfollowernpc
+			setfollowernpc (LOCALID_REBELHARBOR_CARTBOX3, FNPC_ALL, RebelHarborCartFollow, PARTNER_RIVAL_FEMALE)
+			}
 	}
 
 	if (var(VAR_HARBORCARTBOXCOUNT) == 3)
@@ -858,19 +1342,41 @@ script RebelHarborCargoBaySign {
 	release
 	}
 
-script RebelHarborCargoBayForklift {
-    lock
 
+	script trash {
+					//else {
+					//doneharborquestintro:
+					msgbox(format("Will you use a trolley, or a forklift?"))	
+					dynmultichoice(0, 0, TRUE, 2, 0, DYN_MULTICHOICE_CB_NONE,
+					"I'll use a trolley",
+					"I'll use a forklift")	
 
-    if (checkitem (ITEM_SCIZORITE)  == FALSE)
-	{	msgbox(format("It's a forklift - suspiciously similar to the ones in Oldale Warehouse...")) }
+						//if (var(VAR_RESULT) == 0) {
+							msgbox(format("A hard-worker, hey? That's what I like to see. Here's the trolley!"))
+							//goto (giventrolley)			
+						//}
+						//if (var(VAR_RESULT) == 1) {
+							if (checkitem (ITEM_CHARCOAL, 1)  == FALSE)
+							{msgbox(format("Hmm... but I don't see any Machine Fuel on you.
+							\pIt's becoming hard to find - I think that greedy pair at the Hardware
+							Store is hoarding all of it.
+							\pWell, you'll have to do some exercise then. Here's the trolley!"))
+							//goto (giventrolley)
+							}
+							if (checkitem (ITEM_CHARCOAL, 1)  == TRUE)
+							{
+							removeitem (ITEM_CHARCOAL, 1)
+							msgbox(format("Great, you brought some Machine Fuel. I'll pour it in the forklift -
+							you get in!"))
+							special (SwitchCharacters)
 
-
-	else
-	{
-    msgbox(format("The forklift could have fuel to scoop, but there's no way to reach the fuel cap."))
+							setflag (harborforklift)
+							setflag (harborcartquestaccepted)
+							setvar (VAR_HARBORCANTEXITDURINGCARGOQUEST, 1)
+							warpsilent (MAP_REBEL_HARBOUR_CARGO_BAY, 4)
+							special (ItemUseOnFieldCB_Bike)
+							goto (endofharborcartquestworker)
+							}
+						//}	
+					//}
 	}
-
-
-    releaseall
-    }
